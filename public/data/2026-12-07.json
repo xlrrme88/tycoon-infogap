@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T11:01:40Z",
+ "items": [
+  {
+   "fact": "<b>LG新能源</b>遭网络攻击后全球<b>15座电池厂</b>全部停产，12月7日下午美国<b>7座工厂</b>率先复产，其余8座仍在安检——储能电池库存偏低，冲击更直接。",
+   "importance": "high",
+   "link": "https://www.ajupress.com//view/20261207155313187",
+   "signal": "电池供应链遇网攻",
+   "source": "Aju Press"
+  },
+  {
+   "fact": "<b>OpenAI</b> 11月底<b>年化收入约500亿美元</b>，与9月底持平，较内部目标低近20%；<b>GPT-6.2</b>反响冷淡，而算力承诺已达约<b>7500亿美元</b>。",
+   "importance": "high",
+   "link": "https://www.tradingview.com/news/tradingview:f86839e8b094b:0-openai-misses-internal-revenue-targets-reigniting-fears-over-ai-spending-boom/",
+   "signal": "变现跑输算力豪赌",
+   "source": "TradingView"
+  },
+  {
+   "fact": "<b>英伟达</b>因财务内控<b>重大缺陷</b>推迟提交季报，为2006年以来首次；董事会自11月8日起调查黄仁勋，11月股价跌<b>25%</b>。",
+   "importance": "high",
+   "link": "https://www.israeldefense.co.il/en/node/73669",
+   "signal": "英伟达陷治理风暴",
+   "source": "Israel Defense"
+  },
+  {
+   "fact": "<b>Anthropic</b>将于12月21日纳入<b>纳斯达克100指数</b>，适用新股快速通道；消息推动股价涨8.28%创纪录，指数基金或被动买入逾<b>120亿美元</b>。",
+   "importance": "high",
+   "link": "https://dealroom.co/news/179105-anthropic-to-join-nasdaq-100-triggering-up-to-12b-in-buying/",
+   "signal": "新贵极速入指数",
+   "source": "Dealroom"
+  },
+  {
+   "fact": "<b>摩尔线程</b>完成<b>2万片MTT S5000</b>单集群交付，全部上架通电，主供大模型训练；公司前三季度营收<b>32.89亿元</b>、同比增319%。",
+   "importance": "high",
+   "link": "https://www.digitimes.com/news/a20261207VL213/moore-threads-revenue-market-gpu-data.html",
+   "signal": "国产万卡集群落地",
+   "source": "Digitimes"
+  },
+  {
+   "fact": "中国公安部网安局通报：超六成受检企业训练数据不合规，<b>200余款AI服务</b>未落实等级保护；基础模型备案<b>不能豁免</b>下游应用的独立注册义务。",
+   "importance": "high",
+   "link": "https://agenccy.ai/news/china-s-police-fault-over-60-of-inspected-ai-firms-without-saying-how-many/",
+   "signal": "AI合规转向追责",
+   "source": "Agenccy"
+  },
+  {
+   "fact": "<b>AWS</b>与<b>OpenAI</b>扩大合作：模型可经AI Factories部署到客户本地数据中心，联合派驻工程师，并为关键行业提供最高<b>2500万美元</b>抵扣额度。",
+   "importance": "normal",
+   "link": "https://thedatatechtimes.com/ai-ml/aws-and-openai-expand-deal-prem-models-and-joint-engineers",
+   "signal": "模型走向本地化",
+   "source": "The Datatech Times"
+  },
+  {
+   "fact": "<b>美联储</b>12月9日料加息<b>25个基点</b>至4.00%–4.25%，路透调查93位经济学家一致预期；11月非农意外减6000人，美元指数创3月以来新高。",
+   "importance": "high",
+   "link": "https://marketradarpk.com/news/fed-rate-hike-december-9-25bp-oxford-economics-loo/",
+   "signal": "加息定价看点阵图",
+   "source": "MarketRadar"
+  },
+  {
+   "fact": "<b>SpaceX</b> 12月8日将有<b>7.976亿股</b>解禁，约合1100亿美元；提前解禁条件未达成，规模高于原计划，马斯克约64亿股仍锁定至2027年6月。",
+   "importance": "normal",
+   "link": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026",
+   "signal": "解禁迎供给考验",
+   "source": "Regards of Wall Street"
+  },
+  {
+   "fact": "<b>台积电</b>亚利桑那第五厂动工，将生产全球首批<b>1.4纳米</b>芯片，特朗普出席仪式；在美投资总额仍为<b>2650亿美元</b>，园区规划扩至12座工厂。",
+   "importance": "normal",
+   "link": "https://coinpaper.com/39933/trump-backs-tsmc-s-fifth-us-chip-factory-amid-nvidia-and-amd-export-probe",
+   "signal": "美造芯1.4纳米",
+   "source": "CoinPaper"
+  },
+  {
+   "fact": "<b>Snowflake</b>三季度产品收入<b>16.8亿美元</b>、同比增45%，全年指引上调至62.32亿美元；同时承诺五年内向微软Azure投入数十亿美元。",
+   "importance": "normal",
+   "link": "https://business-news-today.com/snowflake-targets-6-23bn-in-product-revenue-as-multibillion-dollar-microsoft-deal-exposes-new-ai-margin-challenge/",
+   "signal": "数据平台押注微软",
+   "source": "Business News Today"
+  },
+  {
+   "fact": "<b>FDA</b>加速批准小野制药<b>替拉布替尼</b>，为首个针对原发性中枢神经系统淋巴瘤的药物，适用于至少接受过一线大剂量甲氨蝶呤治疗的成人患者。",
+   "importance": "normal",
+   "link": "https://www.chemdiv.com/company/media/pharma-news/2026/fda-approves-first-drug-specifically-for-primary-cns-lymphoma/",
+   "signal": "罕见脑癌迎首药",
+   "source": "ChemDiv"
+  },
+  {
+   "fact": "<b>Dr. Reddy's</b>两款地舒单抗生物类似药获<b>FDA</b>批准，分别对标安进Prolia与Xgeva；公司将通过自有体系在美国直接销售，上市日期未定。",
+   "importance": "normal",
+   "link": "https://www.kalkine.co.in/article/healthcare/dr-reddys-laboratories-limited-nsedrreddy-receives-us-fda-approval-for-denosumab-biosimilars-sybdensi-and-fidoncy",
+   "signal": "印度药企直销美国",
+   "source": "Kalkine"
+  },
+  {
+   "fact": "<b>币安</b>转出保护基金最后<b>7500枚比特币</b>，改持5亿美元USDC以满足监管要求；基金自2022年设立以来的比特币成分彻底清零。",
+   "importance": "normal",
+   "link": "https://6ic.com/news/binance-moves-remaining-bitcoin-from-emergency-fund-to-usdc",
+   "signal": "储备全面转稳定币",
+   "source": "6IC News"
+  },
+  {
+   "fact": "<b>DeepMind</b>以261页论文证明1984年<b>Cohen–Lenstra猜想</b>，由未公开的Gemini 4多智能体框架与一名人类合作完成，并经Lean 4验证。",
+   "importance": "normal",
+   "link": "https://observatory.mgorsky.net/archive/596/",
+   "signal": "AI攻入纯数学",
+   "source": "The Observatory"
+  },
+  {
+   "fact": "<b>Motional</b>与优步在拉斯维加斯推出全无人驾驶出租车，采用<b>L4级</b>现代Ioniq 5车队，标志服务从试点进入商业化运营阶段。",
+   "importance": "normal",
+   "link": "https://robottoday.com/industry-briefing?source=ap-news",
+   "signal": "无人出租车扩城",
+   "source": "RobotToday"
+  },
+  {
+   "fact": "<b>中国电信</b>发布星辰4.1-Preview，总参数<b>2850亿</b>、激活170亿，支持百万token上下文，在<b>8192片昇腾</b>芯片上训练完成。",
+   "importance": "normal",
+   "link": "https://observatory.mgorsky.net/archive/596/",
+   "signal": "国产算力炼大模型",
+   "source": "The Observatory"
+  },
+  {
+   "fact": "第40届<b>NeurIPS 2026</b>在悉尼开幕，持续至<b>12月12日</b>，为全球最大AI学术会议；正值模型评估与安全议题升温，学界与产业界在此交锋。",
+   "importance": "normal",
+   "link": "https://kimkj.com/en/ai-board-en/?mod=document&uid=24056",
+   "signal": "AI顶会聚焦安全",
+   "source": "KIMKJ.COM"
+  },
+  {
+   "fact": "中国正起草<b>人形机器人</b>伦理标准，要求不得诱导用户<b>情感依赖</b>；亚马逊亦收紧AI聊天玩具上架，须获批准并符合儿童隐私法规。",
+   "importance": "normal",
+   "link": "https://sasadaily.com/articles/ai-1-ai-ai-2026-12-05?lang=en",
+   "signal": "具身智能先立伦理",
+   "source": "SasaDaily"
+  },
+  {
+   "fact": "<b>数字科技集团</b>签约包头绿电算力园，投资约<b>47.15亿元</b>（不含服务器）；西部绿电正成为数据中心新选址逻辑。",
+   "importance": "normal",
+   "link": "https://observatory.mgorsky.net/archive/596/",
+   "signal": "绿电算力向西延伸",
+   "source": "The Observatory"
+  }
+ ],
+ "deepdive": {
+  "title": "为什么 OpenAI 收入停滞 500 亿美元很重要？",
+  "summary": "全球最头部的 AI 实验室收入在两个月内原地踏步，而它到 2030 年的算力账单已达 7500 亿美元——收入曲线与支出曲线正在分叉，AI 淘金热第一次被迫回答“钱从哪来”。",
+  "points": [
+   {
+    "heading": "原理拆解",
+    "body": "OpenAI 的年化收入是订阅收入加近期产品用量的年化推算，并非已实现销售额；9 月 GPT-6 曾带动一波增长，但 11 月 GPT-6.2 反响冷淡，消费与企业支出增速双双低于预期，叠加 Anthropic 分流，增长自三季度末起停滞。与此同时，OpenAI 已签下约 7500 亿美元算力承诺至 2030 年，相当于当前年化收入的 15 倍、2027 年收入预测的 7 倍。"
+   },
+   {
+    "heading": "信息差在哪里",
+    "body": "多数人把消息读成“OpenAI 不行了”，真正的变量是增长停滞的时点与算力账单的期限错配——收入是当下的年化口径，承诺是未来五年的刚性支出；只要下一代模型重新点燃付费意愿，缺口可以收窄，但若连续两个季度无改善，云厂商的资本开支与债券融资链将最先承压。12 月 4 日甲骨文跌 9.5%、Arm 跌 9%，已是这种传导的预演。"
+   },
+   {
+    "heading": "产业链影响",
+    "body": "上游，芯片与服务器厂商的订单能见度取决于 OpenAI 们是否继续履约付款；中游，甲骨文在手 6640 亿美元订单中 OpenAI 占比高达约 3000 亿美元，其债务融资成本直接挂钩这一客户的信用；下游，企业客户反而受益——模型降价与竞争加剧压低了推理成本，Anthropic 年化收入已达约 810 亿美元并反超，模型层的议价权正在转移。"
+   }
+  ],
+  "flow": [
+   {
+    "label": "9月 GPT-6拉动增长",
+    "sub": "GPT-6 发布后销售大增，年化收入冲至约 500 亿美元"
+   },
+   {
+    "label": "11月 GPT-6.2遇冷",
+    "sub": "新模型反响冷淡，消费与企业支出增速双双低于预期"
+   },
+   {
+    "label": "12月3日 增长停滞曝光",
+    "sub": "华尔街日报披露年化收入仍约 500 亿美元，较内部目标低近 20%"
+   },
+   {
+    "label": "12月4日 抛售传导",
+    "sub": "甲骨文跌 9.5%、Arm 跌 9%，市场开始为 7500 亿美元算力账单定价"
+   }
+  ],
+  "compare": {
+   "a": {
+    "title": "此前",
+    "lines": [
+     "模型越强收入自然越涨",
+     "算力承诺被视为增长背书",
+     "OpenAI 是 AI 收入的绝对龙头"
+    ]
+   },
+   "b": {
+    "title": "之后",
+    "lines": [
+     "GPT-6.2 遇冷，收入两个月原地踏步",
+     "7500 亿美元账单变成期限错配风险",
+     "Anthropic 年化收入约 810 亿美元实现反超"
+    ]
+   }
+  }
+ },
+ "takeaway": "判断 AI 叙事要分清三层：模型能力、收入兑现、资本开支承诺；能力领先不等于收入跟上，收入跟上也不等于能覆盖已签的算力账单——看一家 AI 公司的健康度，先看年化收入增速，再看承诺支出是收入的几倍，最后看它的最大客户是谁。"
+}
