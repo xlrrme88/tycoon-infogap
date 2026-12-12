@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T10:58:29Z",
+  "items": [
+    {
+      "fact": "<b>OpenAI</b>发布<b>GPT-6.3 Astra</b>，上下文<b>105万token</b>，持续推理可跨工具跑<b>24小时</b>——智能体从答题转向按天交付。",
+      "signal": "智能体按天干活",
+      "importance": "high",
+      "source": "DecryptingTech（引OpenAI/Reuters）",
+      "link": "https://decryptingtech.com/daily-briefing-12-december-2026/"
+    },
+    {
+      "fact": "<b>华为</b>称2026年<b>昇腾</b>出货超<b>100万台</b>，全年规模有望首破<b>1万亿元</b>——国产算力从替代走向规模放量，供给仍是主要约束。",
+      "signal": "国产算力放量",
+      "importance": "high",
+      "source": "Bloomberg（转引）",
+      "link": "https://gptonline.ai/huawei-ascend-shipments-1-million-2026/"
+    },
+    {
+      "fact": "据报道<b>Netflix</b>约<b>38亿美元</b>拿下<b>2030/2034世界杯</b>美国版权，官方未确认——顶级直播转入流媒体。",
+      "signal": "直播进流媒体",
+      "importance": "high",
+      "source": "CNBC（转引）",
+      "link": "https://celsmar.com/en/news/2026/12/netflix-wins-us-rights-to-the-2030-and-2034-men-s-world-cups-for-about-3-800"
+    },
+    {
+      "fact": "<b>礼来</b>口服GLP-1 <b>orforglipron</b>获FDA批准治<b>2型糖尿病</b>，每日一次不受进食限制——口服化再扩围。",
+      "signal": "口服药再扩围",
+      "importance": "high",
+      "source": "East-West Bio Brief（引礼来）",
+      "link": "https://eastwestbiobrief.com/briefings/2026-12-12/"
+    },
+    {
+      "fact": "<b>Anthropic</b>将前沿模型<b>预训练推迟至少六周</b>，强化<b>权重安全</b>——安全成本开始改写前沿实验室的训练排期与节奏。",
+      "signal": "安全改写排期",
+      "importance": "high",
+      "source": "DecryptingTech（引Anthropic）",
+      "link": "https://decryptingtech.com/daily-briefing-12-december-2026/"
+    },
+    {
+      "fact": "美国<b>BIS</b>新规管制<b>氦制冷</b>、低温EDA与<b>背面供电</b>软件，12月15日生效——管制从成品芯片伸向量子与先进封装的使能技术。",
+      "signal": "管制扩至量子",
+      "importance": "high",
+      "source": "DecryptingTech（引BIS/Reuters）",
+      "link": "https://decryptingtech.com/daily-briefing-12-december-2026/"
+    },
+    {
+      "fact": "<b>Factorial</b>再签前十车企共研<b>Solstice固态电池</b>，目标<b>450Wh/kg</b>，合作方扩至六家——拼整车验证。",
+      "signal": "固态拼验证",
+      "importance": "normal",
+      "source": "中关村在线",
+      "link": "https://auto.zol.com.cn/1282/12826880.html"
+    },
+    {
+      "fact": "<b>微软</b>称<b>IIS漏洞CVE-2026-142748</b>遭在野利用，催装带外补丁——存量互联网服务器成为批量攻击的优先靶心。",
+      "signal": "存量成靶心",
+      "importance": "normal",
+      "source": "DecryptingTech（引微软/CERT-EU）",
+      "link": "https://decryptingtech.com/daily-briefing-12-december-2026/"
+    },
+    {
+      "fact": "<b>MiniMax</b>内测<b>MIM</b>，保留M4受限能力且<b>限中国籍</b>申请——前沿能力开始按身份与场景分级释放，访问门槛抬高。",
+      "signal": "能力分级释放",
+      "importance": "high",
+      "source": "KimKJ简报（引新浪科技）",
+      "link": "https://kimkj.com/en/ai-board-en/?mod=document&uid=24865"
+    },
+    {
+      "fact": "<b>Karman</b>融资<b>3.2亿美元</b>扩产10MW冷却系统，谷歌微软参投，需求称超<b>3GW</b>——冷却从配套件变成决定交付的算力瓶颈。",
+      "signal": "冷却成瓶颈",
+      "importance": "normal",
+      "source": "DecryptingTech（引Karman/Axios）",
+      "link": "https://decryptingtech.com/daily-briefing-12-december-2026/"
+    },
+    {
+      "fact": "<b>Chainalysis</b>据报约<b>1亿美元股票</b>收购<b>Gen Labs</b>，补<b>AI智能体支付</b>的链上基础设施与风控能力。",
+      "signal": "智能体支付基建",
+      "importance": "normal",
+      "source": "Silicon Report（引CTech）",
+      "link": "https://www.siliconreport.com/chainalysis-buys-gen-labs-in-100m-stock-deal-ctech-reports"
+    },
+    {
+      "fact": "<b>Zeta Global</b>以<b>5.25亿美元</b>完成收购<b>Tealium</b>，另约2亿美元挂钩业绩——数据平台整合加速。",
+      "signal": "数据平台整合",
+      "importance": "normal",
+      "source": "Techmeme（转引）",
+      "link": "https://rss.lukenbaugh.com/i/?a=reader&get=f_2&rid=6b114ced33d30&sort=id&order=DESC"
+    },
+    {
+      "fact": "台湾批准<b>高通</b>约<b>7800万美元</b>收购眼动商<b>Ganzin</b>——智能眼镜的眼动感知环节被进一步补齐，可穿戴入口升温。",
+      "signal": "眼动补感知",
+      "importance": "normal",
+      "source": "Techmeme（引Taiwan News）",
+      "link": "https://rss.lukenbaugh.com/i/?a=reader&get=f_2&rid=6b114ced33d30&sort=id&order=DESC"
+    },
+    {
+      "fact": "马来西亚称<b>MSFusion</b>未获数据中心批准，其柔佛<b>21公顷</b>园区规划<b>300MW</b>——东南亚算力合规从名单落到本地许可。",
+      "signal": "算力许可收紧",
+      "importance": "normal",
+      "source": "DecryptingTech（引CNA/Reuters）",
+      "link": "https://decryptingtech.com/daily-briefing-12-december-2026/"
+    },
+    {
+      "fact": "<b>宇泛智能</b>发布空间安全模型<b>广目安澜</b>，四足机器人已进办公楼与水厂巡检——机器人先学会看懂现场安全再谈通用作业。",
+      "signal": "机器人看安全",
+      "importance": "normal",
+      "source": "KimKJ简报（引贝壳财经）",
+      "link": "https://kimkj.com/en/ai-board-en/?mod=document&uid=24865"
+    },
+    {
+      "fact": "<b>Oncoinvent</b>将放射疗法<b>Radspherin</b>大中华区权利授广药，最高<b>1.2亿美元</b>——核药引进加速。",
+      "signal": "核药引进加速",
+      "importance": "normal",
+      "source": "East-West Bio Brief（引Oncoinvent）",
+      "link": "https://eastwestbiobrief.com/briefings/2026-12-12/"
+    },
+    {
+      "fact": "<b>Niroda</b>完成<b>1.95亿美元</b>融资，腾讯参投，<b>Nav1.8</b>非阿片镇痛药进二期——非阿片镇痛赛道融资与临床同步升温。",
+      "signal": "非阿片镇痛升温",
+      "importance": "normal",
+      "source": "East-West Bio Brief（引Fierce Biotech）",
+      "link": "https://eastwestbiobrief.com/briefings/2026-12-12/"
+    },
+    {
+      "fact": "<b>Quantum Space</b>开发在轨机动与<b>加注</b>航天器，明年演示——卫星延寿需求催生在轨服务与轨道物流层。",
+      "signal": "轨道物流兴起",
+      "importance": "normal",
+      "source": "Bloomberg（转引）",
+      "link": "https://signalpro.markets/news/quantum-space-ceo-on-the-next-space-race-bfej6"
+    },
+    {
+      "fact": "<b>奇瑞、蔚来、江淮</b>拟设合营企业，各持约<b>20%</b>，做电车研发与供应链——车企从单打独斗转向共建供应链与软件底座。",
+      "signal": "车企共建底座",
+      "importance": "normal",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/040/955.htm"
+    },
+    {
+      "fact": "<b>美联储</b>官员放鹰、美元<b>七周连涨</b>，布油单日跌约<b>6%</b>至84.77美元——高利率预期与油价回落对估值反向拉扯。",
+      "signal": "鹰派遇油价跌",
+      "importance": "normal",
+      "source": "BH观察站早报",
+      "link": "https://www.bihai123.com/observe/hotspot/48215.html"
+    }
+  ],
+  "deepdive": {
+    "title": "为什么智能体“按天干活”很重要？",
+    "summary": "GPT-6.3 Astra把单次任务从分钟级问答拉长到24小时持续执行，竞争单位从每token价格变成每个可交付结果的成本与可靠性。",
+    "points": [
+      {
+        "heading": "原理拆解",
+        "body": "长上下文保存任务状态，持续推理在工具调用、代码执行与自检之间循环，输出上限12.8万token支撑长报告与大型代码改动；代价是推理时长、监控与失败重试成本同步上升。"
+      },
+      {
+        "heading": "信息差在哪里",
+        "body": "市场仍按模型榜单定价，真正的分水岭是完成率：任务跑得越久，错误累积、权限边界与中途纠偏越关键。能提供沙箱、审计与叫停机制的一方，才拿得到企业高价值任务。"
+      },
+      {
+        "heading": "产业链影响",
+        "body": "上游算力与电力被长任务持续占用，云厂商利用率上升；中游智能体安全、身份与可观测工具成刚需；下游软件按席位收费将向按结果或按任务收费迁移。"
+      }
+    ],
+    "flow": [
+      {
+        "label": "分钟问答",
+        "sub": "单轮生成"
+      },
+      {
+        "label": "工具调用",
+        "sub": "多步执行"
+      },
+      {
+        "label": "持续推理",
+        "sub": "最长24小时"
+      },
+      {
+        "label": "结果交付",
+        "sub": "按任务计费"
+      }
+    ],
+    "compare": {
+      "a": {
+        "title": "此前",
+        "lines": [
+          "单轮问答为主",
+          "按token比价",
+          "人盯每一步"
+        ]
+      },
+      "b": {
+        "title": "之后",
+        "lines": [
+          "长任务自主执行",
+          "按结果算账",
+          "系统负责监控纠偏"
+        ]
+      }
+    },
+    "takeaway": "判断智能体价值不看演示时长，看三件事：长任务完成率、失败可恢复性、单位结果总成本（含监控与重试）。三者同时过关，长推理才从噱头变成可采购的生产力。"
+  }
+}
