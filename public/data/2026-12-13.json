@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T11:00:25Z",
+  "items": [
+    {
+      "fact": "<b>英伟达</b>对区域云改<b>以租代售</b>，保留<b>Vera Rubin</b>系统所有权并核验GPU位置——卖芯片变成管资产，合规成本同步上升。",
+      "signal": "芯片改租赁",
+      "importance": "high",
+      "source": "格隆汇",
+      "link": "https://tw.tradingview.com/news/gelonghui:1243ad1a7acdf:0/"
+    },
+    {
+      "fact": "据报道<b>DeepSeek</b>拟以<b>2500亿美元</b>目标估值冲<b>科创板</b>，公司未回应——待核实，国模估值锚待定，估值仍随市场与审核变化。",
+      "signal": "国模冲上市",
+      "importance": "high",
+      "source": "Wiregazette（待核实）",
+      "link": "https://wiregazette.com/articles/deepseek-targets-250-billion-shanghai-ipo-nearly-tripling-valuation-in-months-w3ev"
+    },
+    {
+      "fact": "<b>多部门</b>部署明年工作，扩内需居首，续发<b>超长期特别国债</b>，并加快<b>通信网与算力网</b>建设，政策协同成为明年主线。",
+      "signal": "扩内需建算力",
+      "importance": "high",
+      "source": "经济参考网",
+      "link": "http://www.jjckb.cn/20261213/ac7e990180594c63b5a2aae44c0df483/c.html"
+    },
+    {
+      "fact": "<b>Anthropic</b>将于<b>12月21日</b>加入<b>纳指100</b>，CoreWeave被剔除——被动资金开始为AI龙头定价，被动买盘规模待观察。",
+      "signal": "AI进指数",
+      "importance": "high",
+      "source": "Nasdaq",
+      "link": "https://www.tradingview.com/news/globenewswire:efb3f1469094b:0-nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index/"
+    },
+    {
+      "fact": "<b>OpenAI</b>合入<b>12篇</b>数学手稿，MIT回放<b>2008个Lean模块</b>全过——机器证明仍待同行评审，声明等价性仍需人工核对。",
+      "signal": "证明待评审",
+      "importance": "high",
+      "source": "AI信号日报",
+      "link": "https://signal.aihes.dev/news/2026-12-13/"
+    },
+    {
+      "fact": "<b>博通</b>季度AI收入<b>223亿美元</b>增245%，上调财年目标至<b>1250亿美元</b>——定制芯片加速放量，客户集中度值得跟踪。",
+      "signal": "定制芯放量",
+      "importance": "high",
+      "source": "456X简报",
+      "link": "https://456xresearch.substack.com/p/broadcom-lifts-fy2027-ai-revenue"
+    },
+    {
+      "fact": "<b>Nscale</b>暂停数据中心，牵连<b>446亿美元</b>协议；AI数据中心债达<b>3690亿美元</b>——融资开始分化，订单能见度被重新定价。",
+      "signal": "算力融资裂",
+      "importance": "high",
+      "source": "格隆汇",
+      "link": "https://tw.tradingview.com/news/gelonghui:b9589d4c4acdf:0/"
+    },
+    {
+      "fact": "<b>吉利德</b>的<b>anito-cel</b>骨髓瘤响应率<b>96%</b>、完全响应76%——CAR-T向更深缓解进阶，审批结果是下个节点。",
+      "signal": "CAR-T进阶",
+      "importance": "normal",
+      "source": "GenFlow（引NEJM）",
+      "link": "https://www.genflow.online/en/medicine/2026-12-13-dimineata/"
+    },
+    {
+      "fact": "<b>月之暗面</b>的<b>Kimi K3.1 Pro</b>达<b>2.8万亿参数</b>，完成昇腾超节点训练推理优化，国产栈进入全流程验证。",
+      "signal": "国模配国芯",
+      "importance": "normal",
+      "source": "金京镇AI研究所",
+      "link": "https://kimkj.com/en/ai-board-en/?mod=document&uid=24931"
+    },
+    {
+      "fact": "<b>宇树科技</b>开源<b>RobotSkills</b>，智能体无需重训练即可指挥机器人——技能开始像应用分发，开发生态门槛随之下降。",
+      "signal": "机器人技能化",
+      "importance": "normal",
+      "source": "金京镇AI研究所",
+      "link": "https://kimkj.com/en/ai-board-en/?mod=document&uid=24931"
+    },
+    {
+      "fact": "<b>3GPP</b>采纳中国主导的<b>3项6G核心网</b>方案为基线——标准竞争先抢架构话语权，后续提案采纳更关键。",
+      "signal": "6G抢基线",
+      "importance": "normal",
+      "source": "金京镇AI研究所",
+      "link": "https://kimkj.com/en/ai-board-en/?mod=document&uid=24931"
+    },
+    {
+      "fact": "<b>阿里</b>发布<b>Qwen-SVG</b>，单文件代码生成图、动画、文字与音频——多模态走向可编辑，可编辑性是核心卖点。",
+      "signal": "多模态代码化",
+      "importance": "normal",
+      "source": "金京镇AI研究所",
+      "link": "https://kimkj.com/en/ai-board-en/?mod=document&uid=24931"
+    },
+    {
+      "fact": "<b>比特币</b>约<b>4.84万美元</b>，ETF单周净流入<b>5.7亿美元</b>终结六周流出——后量子成新变量，资金信心尚未完全修复。",
+      "signal": "后量子定价",
+      "importance": "normal",
+      "source": "工商时报",
+      "link": "https://www.ctee.com.tw/news/20261213700011-430702"
+    },
+    {
+      "fact": "<b>DeepMind</b>的<b>CANOS</b>将电网过载压降<b>31%</b>、快百倍以上——先挖存量输电余量，真实调度验证仍缺席。",
+      "signal": "AI挖电网余量",
+      "importance": "normal",
+      "source": "AI信号日报",
+      "link": "https://signal.aihes.dev/news/2026-12-13/"
+    },
+    {
+      "fact": "据报道<b>SpaceX与特斯拉</b>约<b>3.5万亿美元</b>合并告吹，董事会<b>4比3</b>否决稀释——待核实，双方治理分歧是焦点。",
+      "signal": "合并告吹",
+      "importance": "normal",
+      "source": "TBB（待核实）",
+      "link": "https://tbb.ceo/ev/daily/2026-12-13"
+    },
+    {
+      "fact": "<b>软通动力</b>联合华为推<b>MindAgent一体机</b>，搭<b>昇腾950</b>预置行业场景——智能体整机交付，价格与客户数未披露。",
+      "signal": "智能体整机",
+      "importance": "normal",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/041/172.htm"
+    },
+    {
+      "fact": "<b>SharkNinja</b>购物智能体处理<b>28万次</b>对话、转化<b>11%</b>，已上线14国——对话开始成交，厂商口径需对照组验证。",
+      "signal": "对话促成交",
+      "importance": "normal",
+      "source": "PYMNTS",
+      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/sharkninja-uses-ai-to-track-social-chatter/"
+    },
+    {
+      "fact": "美国<b>TRACE法案</b>拟对部分开源模型下载<b>实名核验</b>，平台最高罚<b>5万美元</b>——尚未表决，立法进度决定实际影响。",
+      "signal": "开源实名化",
+      "importance": "normal",
+      "source": "AI信号日报",
+      "link": "https://signal.aihes.dev/news/2026-12-13/"
+    },
+    {
+      "fact": "<b>信通院</b>评测<b>30余款</b>模型，前沿探索推理仅<b>3%</b>——会做题不等于会开题，评测口径不等于业务表现。",
+      "signal": "原创推理弱",
+      "importance": "normal",
+      "source": "AI信号日报",
+      "link": "https://signal.aihes.dev/news/2026-12-13/"
+    },
+    {
+      "fact": "全球<b>纯电动车</b>11月卖<b>226万辆</b>创新高，欧洲增<b>34%</b>——增量重心向欧洲转移，区域结构比总量更重要。",
+      "signal": "电车欧洲拉",
+      "importance": "normal",
+      "source": "TBB EV Daily",
+      "link": "https://tbb.ceo/ev/daily/2026-12-13"
+    }
+  ],
+  "deepdive": {
+    "title": "为什么英伟达“以租代售”很重要？",
+    "summary": "芯片从一次性商品变成可追踪、可回收的租赁资产，英伟达同时握住所有权与部署数据。",
+    "points": [
+      {
+        "heading": "原理拆解",
+        "body": "区域云只拿到使用权，英伟达保留产权，以定期检查与Fleet Intelligence核验GPU身份、位置和最终用户，转售在合同与物理核验上都更难。"
+      },
+      {
+        "heading": "信息差在哪里",
+        "body": "市场只看到防转运，忽略收入节奏：分析师估算2028财年收入或少约246亿美元，租赁收入再逐步补回，现金流被拉长。"
+      },
+      {
+        "heading": "产业链影响",
+        "body": "新兴云采购与盈利模式被改写，融资方更看重客户质量；供应链则暴露于Nscale类项目暂停带来的订单风险。"
+      }
+    ],
+    "flow": [
+      {
+        "label": "芯片转运曝光",
+        "sub": "国会听证承压"
+      },
+      {
+        "label": "保留所有权",
+        "sub": "Vera Rubin率先适用"
+      },
+      {
+        "label": "核验部署",
+        "sub": "检查与位置追踪"
+      },
+      {
+        "label": "融资分化",
+        "sub": "新兴云承压"
+      }
+    ],
+    "compare": {
+      "a": {
+        "title": "此前",
+        "lines": [
+          "卖断整机",
+          "流向难追踪",
+          "收入一次确认"
+        ]
+      },
+      "b": {
+        "title": "之后",
+        "lines": [
+          "租赁使用",
+          "产权加核验",
+          "收入分期回收"
+        ]
+      }
+    },
+    "takeaway": "核心原理是所有权决定控制权：谁保留资产产权，谁就能核验流向并承担残值风险。关键变量是租赁定价、客户信用与芯片迭代速度。判断方法：看合同期限与回收条款，再对照新兴云融资成本，而非只看订单金额。"
+  }
+}
