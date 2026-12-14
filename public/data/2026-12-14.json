@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T10:59:42Z",
+  "items": [
+    {
+      "fact": "<b>华为</b>在昇腾开源大会称中国大模型迈向<b>10万亿参数</b>，<b>CANN</b>开源代码破3500万行、外部贡献过半——国芯生态拼软件。",
+      "signal": "国芯拼生态",
+      "importance": "high",
+      "source": "金京镇AI研究所",
+      "link": "https://kimkj.com/zh/daily-briefing-zh/?mod=document&uid=25083"
+    },
+    {
+      "fact": "<b>微软Azure</b>存储故障波及多区域，12月14日已恢复约<b>97.8%</b>受影响节点，根源指向<b>RDAgent内存损坏</b>——云韧性再受考验。",
+      "signal": "云韧性受考",
+      "importance": "high",
+      "source": "Neowin",
+      "link": "https://www.neowin.net/news/major-microsoft-azure-outage-takes-down-services-worldwide/"
+    },
+    {
+      "fact": "<b>三星</b>三季度<b>HBM</b>收入份额升至<b>35%</b>，与SK海力士44%的差距缩至9个百分点，美光占21%——存储双雄差距收窄。",
+      "signal": "HBM差距收窄",
+      "importance": "high",
+      "source": "KORInform",
+      "link": "https://www.korinform.com/business/2026-12-14/samsung-narrows-hbm-market-gap-with-sk-hynix"
+    },
+    {
+      "fact": "<b>法拉第未来</b>12月14日宣布放弃<b>整车制造</b>并出售相关资产，十二年投入近<b>40亿美元</b>——造车故事转向物理AI。",
+      "signal": "造车转机器人",
+      "importance": "high",
+      "source": "集微网",
+      "link": "https://ijiwei.com/n/1155883"
+    },
+    {
+      "fact": "<b>字节跳动</b>豆包手机<b>AI智能体</b>将于12月14日22时停服，此前微信、淘宝等应用已限制其代操作——入口之争先撞墙。",
+      "signal": "智能体撞墙",
+      "importance": "high",
+      "source": "EastFrontier",
+      "link": "https://eastfrontier.com/2026/12/14/"
+    },
+    {
+      "fact": "<b>腾讯云TokenHub</b>计划2027年初把海外节点从<b>3个增至9个</b>，聚合DeepSeek、Kimi等模型——中国模型出海卖Token。",
+      "signal": "国模出海卖量",
+      "importance": "high",
+      "source": "金京镇AI研究所",
+      "link": "https://kimkj.com/zh/daily-briefing-zh/?mod=document&uid=25083"
+    },
+    {
+      "fact": "<b>MiniMax</b>在M Plan订阅中自部署<b>DeepSeek Flash</b>，称较M4单独运行节省约<b>72%</b>成本——竞品模型进入同一货架。",
+      "signal": "模型上货架",
+      "importance": "normal",
+      "source": "IT之家",
+      "link": "https://news.17173.com/content/12142026/073042049.shtml"
+    },
+    {
+      "fact": "<b>金融时报</b>估算以AI芯片抵押的融资达<b>2320亿美元</b>，含SpaceX的440亿与博通为Anthropic安排的980亿——芯片成融资抵押品。",
+      "signal": "芯片变抵押品",
+      "importance": "high",
+      "source": "NightIndex",
+      "link": "https://chase-dream.cn/en/digests/ai-20261214-am/"
+    },
+    {
+      "fact": "<b>罗氏Gazyva</b>获FDA批准治疗中重度狼疮，52周应答率<b>76.7%</b>对安慰剂53.5%，复发风险降<b>42%</b>——自免赛道再添重磅。",
+      "signal": "自免药进阶",
+      "importance": "normal",
+      "source": "TradingView",
+      "link": "https://www.tradingview.com/news/tradingview:a812abf7fa818:0-weekly-recap-gazyva-approved-for-lupus-and-starglo-survival-gain-fda-crl/"
+    },
+    {
+      "fact": "<b>Ledger</b>称私钥缺陷波及硬件钱包<b>8款应用</b>，已约<b>11.5枚比特币</b>及价值约22枚比特币的Ordinals等被盗——自托管安全承压。",
+      "signal": "自托管承压",
+      "importance": "normal",
+      "source": "Bacoor News",
+      "link": "https://news.bacoor.io/market/2026-12-13/"
+    },
+    {
+      "fact": "<b>日本41家银行</b>计划2027年1月启动<b>代币化存款</b>银行间实盘结算，央行亦探索储备代币化——银行货币上链提速。",
+      "signal": "存款上链",
+      "importance": "normal",
+      "source": "Asia Stablecoin",
+      "link": "https://asiastablecoin.substack.com/p/japan-sets-a-timetable-for-tokenized"
+    },
+    {
+      "fact": "<b>Meta与亚马逊</b>在国会调查后松绑数据中心<b>保密协议</b>，谷歌、甲骨文尚未跟进——算力选址透明度成新门槛了。",
+      "signal": "选址要透明",
+      "importance": "normal",
+      "source": "Die Signal",
+      "link": "https://diesignal.com/articles/meta-and-amazon-drop-data-center-ndas-as-congress-probes-secrecy"
+    },
+    {
+      "fact": "<b>SpaceX</b>猎鹰9号北京时间12月14日发射<b>USSF-321</b>任务，系太空军空中目标追踪星座第四次飞行——军用星座加速组网。",
+      "signal": "军星加速组网",
+      "importance": "normal",
+      "source": "Spaceflight Now",
+      "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/"
+    },
+    {
+      "fact": "<b>OECD</b>调查62国逾7万人，仅<b>6%</b>成年人每天在工作中用生成式AI，用于核心任务者约<b>五分之一</b>——普及不等于生产力。",
+      "signal": "普及未变现",
+      "importance": "normal",
+      "source": "娱乐资本论",
+      "link": "https://wav.pub/e/WPTK_GqjDVJzj2WZV3KfW"
+    },
+    {
+      "fact": "<b>中国</b>前11个月货物进出口<b>49.8万亿元</b>、增20.8%，集成电路与3D打印机出口倍增——高技术产品拉动外贸。",
+      "signal": "高技术拉外贸",
+      "importance": "normal",
+      "source": "经济参考报",
+      "link": "https://www.cinic.org.cn/xw/cjxw/1666248.html"
+    },
+    {
+      "fact": "<b>信通院</b>数据显示11月国内手机出货<b>2090.3万部</b>、同比降<b>30.7%</b>，存储涨价与消费低迷叠加——终端换机周期拉长。",
+      "signal": "换机周期拉长",
+      "importance": "normal",
+      "source": "IT之家",
+      "link": "https://news.17173.com/content/12142026/073042049.shtml"
+    },
+    {
+      "fact": "报告称从<b>腾讯、阿里</b>等六家中国实验室模型权重验出<b>Blackwell指纹</b>，相关说法待核实——算力溯源进入权重层。",
+      "signal": "权重可溯源",
+      "importance": "normal",
+      "source": "数位时代",
+      "link": "https://www.bnext.com.tw/article/93487/china-ai-labs-nvidia-blackwell-fingerprint"
+    },
+    {
+      "fact": "<b>2026年贺岁档</b>总票房突破<b>7亿元</b>，超70部影片定档、观影人次逾1000万——档期供给回暖，单片分化待看。",
+      "signal": "档期供给回暖",
+      "importance": "normal",
+      "source": "娱乐资本论",
+      "link": "https://wav.pub/e/WPTK_GqjDVJzj2WZV3KfW"
+    },
+    {
+      "fact": "<b>微信</b>内测打通小程序与<b>微信小店</b>，品牌商品可进搜索等公域场景，用户点击直达小程序——私域商家借公域流量。",
+      "signal": "私域借公域",
+      "importance": "normal",
+      "source": "亿邦动力",
+      "link": "https://www.ebrun.com/20261212/728413.shtml"
+    },
+    {
+      "fact": "据报道<b>微软</b>评估暂停釜山<b>125兆瓦</b>数据中心扩建，因电网容量与监管受阻，现有两站点约85兆瓦——电力决定算力落地。",
+      "signal": "电力卡算力",
+      "importance": "normal",
+      "source": "NightIndex",
+      "link": "https://chase-dream.cn/en/digests/ai-20261214-am/"
+    }
+  ],
+  "deepdive": {
+    "title": "为什么AI芯片抵押融资很重要？",
+    "summary": "当芯片本身成为抵押品，AI扩张的约束就从技术订单变成资产残值与借款人信用。",
+    "points": [
+      {
+        "heading": "原理拆解",
+        "body": "借款方以GPU等芯片作抵押融资，贷款人看重芯片可转售价值与租赁现金流；2320亿美元规模说明算力资产已被金融化定价。"
+      },
+      {
+        "heading": "信息差在哪里",
+        "body": "市场盯订单金额，忽略抵押率与迭代贬值：新一代芯片上市会压低旧卡残值，融资期限越长，抵押品覆盖越容易缩水。"
+      },
+      {
+        "heading": "产业链影响",
+        "body": "芯片商、云厂商与贷款机构被绑在同一资产负债表上；项目暂停或电网受阻时，风险会从建设端传导到融资端。"
+      }
+    ],
+    "flow": [
+      {
+        "label": "芯片紧缺",
+        "sub": "订单排队"
+      },
+      {
+        "label": "抵押融资",
+        "sub": "规模达2320亿美元"
+      },
+      {
+        "label": "租赁部署",
+        "sub": "现金流偿债"
+      },
+      {
+        "label": "残值考验",
+        "sub": "迭代与电网"
+      }
+    ],
+    "compare": {
+      "a": {
+        "title": "此前",
+        "lines": [
+          "自有资金买卡",
+          "风险在买方",
+          "资产不金融化"
+        ]
+      },
+      "b": {
+        "title": "之后",
+        "lines": [
+          "抵押借钱买卡",
+          "风险传导贷款人",
+          "残值决定额度"
+        ]
+      }
+    },
+    "takeaway": "核心原理是抵押品价值决定融资能力，芯片迭代速度决定残值。关键变量是抵押率、租赁价格与借款人信用。判断方法：看融资期限是否短于芯片有效寿命，再对照项目电力与客户合同，而非只看融资总额。"
+  }
+}
