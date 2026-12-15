@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T10:59:07Z",
+  "items": [
+    {
+      "fact": "<b>英伟达</b>据报暂停向中国交付<b>L20、RTX Pro 5000/6000D</b>等合规AI芯片，并取消12月<b>RTX Pro 5500</b>小批量出货——合规线内也停供。",
+      "signal": "合规芯片停供",
+      "importance": "high",
+      "source": "TipRanks",
+      "link": "https://www.tipranks.com/news/nvidia-halts-china-deliveries-of-export-compliant-ai-chips-as-u-s-scrutiny-mounts"
+    },
+    {
+      "fact": "<b>海光</b>发布<b>深算四号DCU-4G</b>，多芯粒架构支持FP8与MXFP4，<b>192卡超节点</b>FP4算力达<b>1.2EFLOPS</b>、统一显存55.3TB。",
+      "signal": "国产卡拼超节点",
+      "importance": "high",
+      "source": "新浪新闻",
+      "link": "https://news.sina.cn/gn/2026-12-15/detail-inkeezzi2585059.d.html"
+    },
+    {
+      "fact": "<b>阿斯利康</b>拟以每股<b>128美元</b>现金收购<b>Rhythm</b>，首付约<b>101亿美元</b>，另有最高14美元/股里程碑付款，总价最高112亿美元。",
+      "signal": "罕见肥胖药并购",
+      "importance": "high",
+      "source": "Unbiased Headlines",
+      "link": "https://unbiasedheadlines.com/article/astrazeneca-agrees-to-buy-rhythm-pharmaceuticals-for-up-to-112-billion"
+    },
+    {
+      "fact": "<b>苹果Apple智能</b>12月15日登陆中国，<b>iOS 27.3</b>等三端同步，Siri与写作工具接入<b>阿里千问</b>，但不含新一代Siri AI。",
+      "signal": "系统入口接国模",
+      "importance": "high",
+      "source": "GrowthEngineer",
+      "link": "https://growthengineer.ai/news/apple-intelligence-launches-in-china-with-alibabas-qwen"
+    },
+    {
+      "fact": "<b>DeepSeek-V4.1-Flash-1214</b>首次披露由<b>英伟达GPU</b>与<b>华为昇腾950DT</b>联合训练，Terminal-Bench升至<b>61.1</b>，权重MIT开源。",
+      "signal": "双芯训一模",
+      "importance": "high",
+      "source": "ITmedia",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/"
+    },
+    {
+      "fact": "<b>OpenAI</b>推出<b>Skydive</b>实时桌面操作，屏幕视频流直入模型，OSWorld任务耗时由约<b>11分钟降至约2分钟</b>，响应快17倍。",
+      "signal": "智能体实时操控",
+      "importance": "high",
+      "source": "StackFutures",
+      "link": "https://stackfutures.com/blog/openai-skydive-live-desktop-video-17x-faster-response-osworld-2-1-two-minutes-vs-eleven-dec-2026/"
+    },
+    {
+      "fact": "<b>Anthropic</b>签约整租悉尼<b>55兆瓦</b>数据中心<b>15年</b>，交易额逾<b>30亿澳元</b>，首期7兆瓦预计2027年6月开始计费。",
+      "signal": "长租锁算力",
+      "importance": "high",
+      "source": "Reuters",
+      "link": "https://wtbx.com/2026/12/14/australias-macquarie-technology-signs-anthropic-lease-for-709-5-million-data-centre/"
+    },
+    {
+      "fact": "<b>国家统计局</b>11月<b>高技术制造业</b>增加值增<b>18.3%</b>、工业机器人产量增17.2%，但社零仅增<b>0.5%</b>、前11月固投降8.9%。",
+      "signal": "生产强消费弱",
+      "importance": "high",
+      "source": "时义枢",
+      "link": "https://www.bizviews.cn/news/1650"
+    },
+    {
+      "fact": "<b>谷歌</b>推出<b>Gemini智能体</b>，先在美加澳韩免费上线，可连Gmail与日历、经<b>UCP</b>下单，并代打电话询价预约。",
+      "signal": "智能体进购物",
+      "importance": "normal",
+      "source": "Dataconomy",
+      "link": "https://dataconomy.com/2026/12/15/google-launches-gemini-agent-with-app-access-and-shopping/"
+    },
+    {
+      "fact": "<b>亚马逊全球开店</b>发布“<b>开售即全球</b>”战略，20余项举措支持一次上架多站销售，中国卖家新兴站销售额增超<b>35%</b>。",
+      "signal": "一次上架卖全球",
+      "importance": "normal",
+      "source": "富途牛牛",
+      "link": "https://news.futunn.com/post/1007392574"
+    },
+    {
+      "fact": "<b>中国</b>11月动力电池装车<b>123.3GWh</b>首破百、增<b>31.8%</b>，磷酸铁锂占<b>88.2%</b>，宁德时代份额42.74%居首。",
+      "signal": "铁锂统治装车",
+      "importance": "normal",
+      "source": "CarNewsChina",
+      "link": "https://carnewschina.com/2026/12/15/chinas-monthly-ev-battery-installations-top-100-gwh-for-first-time-as-byd-loses-ground/"
+    },
+    {
+      "fact": "<b>美国OCC</b>开始受理<b>支付稳定币</b>发行许可与豁免申请，<b>2027年1月18日</b>起发行人须获批——牌照窗口正式打开。",
+      "signal": "稳定币进牌照期",
+      "importance": "normal",
+      "source": "Crypto.world",
+      "link": "https://crypto.world/daily/2026-12-15"
+    },
+    {
+      "fact": "<b>诺华Khondaya</b>获<b>FDA批准</b>治疗成人重度干燥综合征，称其为美国首个针对该病的<b>靶向治疗</b>，并继续拓展其他自免适应症。",
+      "signal": "自免靶向首药",
+      "importance": "normal",
+      "source": "Morningstar",
+      "link": "https://www.morningstar.com/news/dow-jones/20261215397/novartis-gets-us-approval-for-autoimmune-disease-drug"
+    },
+    {
+      "fact": "<b>美国</b>量子与半导体出口管制12月15日生效，<b>大型氦制冷、低温EDA、超稳定谐振腔与背面供电</b>技术全球需许可。",
+      "signal": "管制伸向底层",
+      "importance": "normal",
+      "source": "Federal Register",
+      "link": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
+    },
+    {
+      "fact": "<b>甲骨文</b>云订单积压由<b>6640亿</b>降至<b>6380亿美元</b>，因按美国芯片规则剔除涉华云合同，同期新签云合同420亿美元。",
+      "signal": "订单也要合规",
+      "importance": "normal",
+      "source": "EastFrontier",
+      "link": "https://eastfrontier.com/2026/12/15/"
+    },
+    {
+      "fact": "<b>赛力斯</b>发布物理AI品牌<b>AIROB</b>，人形机器人已进超级工厂质检，消费级<b>四足机器人</b>定于12月17日亮相。",
+      "signal": "车企造机器人",
+      "importance": "normal",
+      "source": "EastFrontier",
+      "link": "https://eastfrontier.com/2026/12/15/"
+    },
+    {
+      "fact": "<b>蔚来ES9</b>获上海、合肥<b>L3路测牌照</b>，可在高速与快速路以最高<b>120公里/小时</b>测试，量产仍待法规与准入。",
+      "signal": "L3上高速实测",
+      "importance": "normal",
+      "source": "CnEVPost",
+      "link": "https://cnevpost.com/2026/12/15/nio-es9-cleared-l3-tests-maximum-highway-speed-limit/"
+    },
+    {
+      "fact": "据报道<b>SK海力士</b>拟在日本宫城建<b>后段封装厂</b>，投资<b>数千亿日元</b>、目标2027年宣布，公司称尚未敲定，选址意在贴近材料设备供应商。",
+      "signal": "封装贴近材料",
+      "importance": "normal",
+      "source": "TrendForce",
+      "link": "https://www.trendforce.com/news/2026/12/15/news-sk-hynix-reportedly-eyes-first-japan-chip-plant-for-back-end-processing-targets-2027-announcement/"
+    },
+    {
+      "fact": "<b>迈威生物9MW2821</b>联合放化疗治局部晚期宫颈癌获批<b>II期临床</b>，该ADC累计入组超<b>2300例</b>、4项III期在研。",
+      "signal": "ADC扩适应症",
+      "importance": "normal",
+      "source": "晨曦Finance",
+      "link": "https://www.newsmission.cn/article/5e0503d7842341c8ba8c"
+    },
+    {
+      "fact": "<b>商汤SenseNova 6.9 Flash</b>适配<b>摩尔线程、寒武纪与沐曦</b>三家国产芯片，API输入每百万Token <b>1元</b>、输出4元。",
+      "signal": "一模配三芯",
+      "importance": "normal",
+      "source": "EastFrontier",
+      "link": "https://eastfrontier.com/2026/12/15/"
+    }
+  ],
+  "deepdive": {
+    "title": "为什么合规芯片停供很重要？",
+    "summary": "当连规则允许的芯片也暂停交付，约束就从出口清单变成厂商的风险偏好与审查预期。",
+    "points": [
+      {
+        "heading": "原理拆解",
+        "body": "英伟达暂停L20、RTX Pro 5000/6000D等合规推理芯片，并取消RTX Pro 5500小批量出货；合规产品本是为绕开限制设计，停供说明合规本身不再等于可交付。"
+      },
+      {
+        "heading": "信息差在哪里",
+        "body": "市场盯禁令清单，忽略许可证审查与最终用户核验的成本：参议员已要求暂停审查相关许可，厂商可能先自保停供，等待规则明朗。"
+      },
+      {
+        "heading": "产业链影响",
+        "body": "国内推理算力供给收紧，国产加速卡与模型适配的价值上升；海光深算四号、商汤一模配三芯同日出现，正是供给替代的另一面。"
+      }
+    ],
+    "flow": [
+      {
+        "label": "合规芯片",
+        "sub": "为中国市场设计"
+      },
+      {
+        "label": "审查加压",
+        "sub": "许可复核呼声"
+      },
+      {
+        "label": "厂商停供",
+        "sub": "连合规款也暂停"
+      },
+      {
+        "label": "国产替代",
+        "sub": "深算四号与适配"
+      }
+    ],
+    "compare": {
+      "a": {
+        "title": "此前",
+        "lines": [
+          "合规即可交付",
+          "清单决定边界",
+          "推理靠进口卡"
+        ]
+      },
+      "b": {
+        "title": "之后",
+        "lines": [
+          "合规也要审查",
+          "预期决定交付",
+          "国产卡补推理"
+        ]
+      }
+    },
+    "takeaway": "核心原理是可交付性由规则、审查预期与厂商风险偏好共同决定。关键变量是许可证复核范围、停供时长与国产卡实际交付。判断方法：看合规产品是否恢复出货，再对照国产超节点订单与模型适配清单。"
+  }
+}
