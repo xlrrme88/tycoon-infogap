@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T11:00:15Z",
+  "items": [
+    {
+      "fact": "<b>字节跳动</b>披露大模型业务<b>ARR破500亿元</b>，豆包日均<b>Token调用超400万亿</b>、同比增6倍，并发布<b>Seedance 2.6</b>——推理量开始变现。",
+      "signal": "Token量价齐升",
+      "importance": "high",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/042/950.htm"
+    },
+    {
+      "fact": "<b>甲骨文</b>因美国<b>远程访问先进芯片</b>新规取消合同，将退还客户预付款<b>133亿美元</b>——海外租算力也被纳入出口管制。",
+      "signal": "算力租赁算出口",
+      "importance": "high",
+      "source": "Khaleej AI",
+      "link": "https://khaleejai.news/en/news/oracle-refunds-prepayments-us-chip-rule/"
+    },
+    {
+      "fact": "<b>GRAIL</b>的<b>Galleri</b>获FDA批准，成为首个<b>多癌种血液检测</b>，面向50岁以上人群，自费价降至<b>799美元</b>。",
+      "signal": "一管血查多癌",
+      "importance": "high",
+      "source": "BioSpectrum Asia",
+      "link": "https://biospectrumasia.com/news/27/28814/us-fda-approves-grails-galleri-as-first-and-only-approved-multi-cancer-detection-test.html"
+    },
+    {
+      "fact": "<b>长鑫科技</b>拟回购<b>25亿—50亿元</b>、最高40亿元注销；前三季净利润<b>1320.40亿元</b>——<b>DRAM</b>量价齐升兑现。",
+      "signal": "存储景气兑现",
+      "importance": "high",
+      "source": "环球商财网",
+      "link": "https://www.econews.cn/kjyw/202612/15932.html"
+    },
+    {
+      "fact": "<b>谷歌Gemini Decision 2</b>毫秒级做是非判断，输入价<b>0.10美元/百万Token</b>；<b>英伟达</b>同步开源决策模型——智能体分工细化。",
+      "signal": "小模型做判断",
+      "importance": "high",
+      "source": "Pondero",
+      "link": "https://pondero.ai/news/2026-12-16-daily-brief/"
+    },
+    {
+      "fact": "<b>苹果</b>开始在<b>休斯顿</b>组装<b>Mac mini</b>并出货，首批下周抵达美国客户——终端总装继续向美国回流，该机型总装首次落到美国本土。",
+      "signal": "终端制造回流",
+      "importance": "normal",
+      "source": "The CODEW",
+      "link": "https://www.thecodew.com/2026/12/daily-tech-briefing-december-16-2026.html"
+    },
+    {
+      "fact": "<b>默沙东tulisokibart</b>三期第52周缓解率<b>22.2%—24.1%</b>，安慰剂仅<b>7.5%</b>，拟推进上市申报。",
+      "signal": "TL1A赛道验证",
+      "importance": "normal",
+      "source": "MSD",
+      "link": "https://www.msd.com/news/msds-tulisokibart-met-primary-and-ranked-secondary-endpoints-in-phase-3-atlas-uc-induction-and-maintenance-study-in-patients-with-moderately-to-severely-active-ulcerative-colitis-uc/"
+    },
+    {
+      "fact": "<b>Cloudflare</b>签<b>七年超86亿美元</b>协议，<b>79亿美元</b>买CPU算力——智能体瓶颈从GPU扩散到通用计算。",
+      "signal": "智能体抢CPU",
+      "importance": "high",
+      "source": "Cloudflare",
+      "link": "https://cloudflare.net/news/news-details/2026/Cloudflare-Announces-8-6-Billion-Agreement-with-Leading-AI-Company/default.aspx"
+    },
+    {
+      "fact": "<b>致真存储</b>完成<b>过亿元A轮</b>融资，投向<b>8英寸MRAM产线</b>量产与12英寸工艺研发，国产磁存储从器件验证走向规模制造。",
+      "signal": "磁存储进产线",
+      "importance": "normal",
+      "source": "投资界",
+      "link": "https://news.pedaily.cn/202612/573288.shtml"
+    },
+    {
+      "fact": "<b>Anthropic</b>内部同时运行约<b>4.3万个智能体</b>，员工约<b>5300人</b>，72%以10个以上团队协作——组织形态先被改写。",
+      "signal": "智能体成劳力",
+      "importance": "high",
+      "source": "The Hindu BusinessLine",
+      "link": "https://www.thehindubusinessline.com/info-tech/anthropic-says-ai-agents-now-outnumber-employees-by-81/article71821258.ece"
+    },
+    {
+      "fact": "<b>SK海力士</b>提出<b>STCO</b>一体化AI存储平台，I/O速度最高提升<b>15%</b>、设计周期缩短<b>35%</b>，竞争从容量密度转向整机数据供给效率。",
+      "signal": "存储拼系统级",
+      "importance": "normal",
+      "source": "极客范",
+      "link": "https://www.geekfan.net/news/1216429204.html"
+    },
+    {
+      "fact": "<b>富兰克林邓普顿</b>申报<b>稳定币储备货币基金</b>，99.5%投政府证券与回购，份额上<b>Stellar</b>记录，稳定币储备开始以代币化基金形态运作。",
+      "signal": "储备资产上链",
+      "importance": "normal",
+      "source": "TokenCrib",
+      "link": "https://www.tokencrib.org/news/2026-12-16-franklin-templeton-onchain-stablecoin-reserves-money-market-fund-filing"
+    },
+    {
+      "fact": "<b>问界新M7</b>以<b>28.98万元</b>起上市，1小时大定破<b>5800台</b>，全系标配<b>ADS 5</b>——为L3预埋冗余，品牌累计交付已超126万辆。",
+      "signal": "智驾预埋L3",
+      "importance": "normal",
+      "source": "中文科技资讯",
+      "link": "https://www.cwx.com.cn/technews/202612/125483.html"
+    },
+    {
+      "fact": "<b>Sunshare</b>发布户用储能，单机<b>5.024kWh</b>、并联扩至<b>90kWh</b>，配AI能源管理，2027年登陆欧洲。",
+      "signal": "户储模块扩容",
+      "importance": "normal",
+      "source": "pv-magazine",
+      "link": "https://www.pv-magazine.com/2026/12/16/sunshare-unveils-5-kwh-batteries-for-residential-pv-applications/"
+    },
+    {
+      "fact": "<b>Meta</b>在法国被罚<b>2.75亿欧元</b>，因限制独立广告验证商接入——平台数据开放成监管焦点，广告验证生态的数据公平成新战场。",
+      "signal": "平台数据受罚",
+      "importance": "normal",
+      "source": "法国竞争管理局",
+      "link": "https://www.autoritedelaconcurrence.fr/en/press-release/online-advertising-autorite-fines-meta-eu275-million-abusive-practices-against"
+    },
+    {
+      "fact": "新入围银行<b>数字人民币</b>系统进入收尾并启动<b>白名单内测</b>，预计2027年1月起分批上线，春节后预计迎来集中开户推广。",
+      "signal": "数币扩容落地",
+      "importance": "normal",
+      "source": "上海证券报",
+      "link": "http://stock.10jqka.com.cn/20261216/c682918086.shtml"
+    },
+    {
+      "fact": "<b>Genmo Mochi 2</b>以<b>450亿参数</b>零样本控制机器人，基准成功率<b>59.6%</b>——视频预测变动作策略。",
+      "signal": "视频模型控机",
+      "importance": "normal",
+      "source": "MarkTechPost",
+      "link": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/"
+    },
+    {
+      "fact": "纽约联储称明年或需进一步紧缩，美国11月<b>PPI同比5.7%</b>，市场押注1月加息概率超<b>80%</b>，融资成本高位对科技估值持续施压。",
+      "signal": "高利率维持久",
+      "importance": "normal",
+      "source": "CCFGroup",
+      "link": "https://cnc.ccfgroup.com/newscenter/newsview.php?Class_ID=800000&Info_ID=2026121630018"
+    },
+    {
+      "fact": "<b>《复仇者联盟5》</b>内地提前上映且独占<b>IMAX版本</b>，预售破<b>3亿元</b>——中国窗口价值再被定价，好莱坞大片仍把中国当首发市场。",
+      "signal": "中国窗口优先",
+      "importance": "normal",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/042/534.htm"
+    },
+    {
+      "fact": "<b>1688商人节</b>返场，主打<b>每满200减20</b>与<b>1元拿样</b>——B2B采购也走向大促化运营，批发采购的线上化渗透继续加深。",
+      "signal": "B2B采购大促化",
+      "importance": "normal",
+      "source": "亿邦动力",
+      "link": "https://www.ebrun.com/20261212/728413.shtml"
+    }
+  ],
+  "deepdive": {
+    "title": "为什么“远程访问算力也算出口”很重要？",
+    "summary": "管制从芯片卖到哪里，扩展到谁在远程使用芯片，海外租算力同样需要许可。",
+    "points": [
+      {
+        "heading": "原理拆解",
+        "body": "新规按客户总部所在地认定风险：数据中心无论建在何处，向受限地区总部企业提供大规模先进算力即触发许可，已签合同只有90天过渡期。"
+      },
+      {
+        "heading": "信息差在哪里",
+        "body": "东南亚租算力曾被视为绕开芯片禁令的合规通道，新规堵住“芯片不出境、算力出境”，预付款从收入保障变成退款风险。"
+      },
+      {
+        "heading": "产业链影响",
+        "body": "云厂商海外订单质量与预付款融资模式要重估；受限客户转向国产算力，需求真实但受交付能力约束。"
+      }
+    ],
+    "flow": [
+      {
+        "label": "11月新规生效",
+        "sub": "远程访问纳入管制"
+      },
+      {
+        "label": "90天过渡期",
+        "sub": "存量合同申请许可"
+      },
+      {
+        "label": "甲骨文取消合同",
+        "sub": "计提133亿美元退款"
+      },
+      {
+        "label": "2027年2月17日",
+        "sub": "过渡期截止看获批"
+      }
+    ],
+    "compare": {
+      "a": {
+        "title": "此前",
+        "lines": [
+          "芯片不出境即合规",
+          "海外租算力是通道",
+          "预付款锁定收入"
+        ]
+      },
+      "b": {
+        "title": "之后",
+        "lines": [
+          "使用者归属决定合规",
+          "租算力也要许可",
+          "预付款可能退款"
+        ]
+      },
+      "takeaway": "判断算力合规不能只看芯片产地与机房位置，核心变量是最终使用者的总部归属与算力规模；合同预付款越依赖受限客户，政策变化时退款与订单剔除风险越大，先查客户结构再看 backlog 总量。"
+    }
+  }
+}
