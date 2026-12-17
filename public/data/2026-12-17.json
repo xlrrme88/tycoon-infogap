@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T10:58:53Z",
+  "items": [
+    {
+      "fact": "<b>字节跳动</b>发布<b>Seedance 2.6</b>与世界模型<b>Seed-World</b>，大模型业务<b>ARR破500亿元</b>——视频生成开始卖交互世界。",
+      "signal": "世界模型商业化",
+      "importance": "high",
+      "source": "亿邦动力/证券日报",
+      "link": "https://www.guoshuaifu.cn/archives/AI-2026-12-17.html"
+    },
+    {
+      "fact": "<b>台湾央行</b>加息<b>0.125个百分点</b>至<b>2.125%</b>，AI出口拉动下2026年增长预测上修至<b>13.50%</b>，后续交付节奏是验证关键。",
+      "signal": "AI繁荣推高利率",
+      "importance": "high",
+      "source": "台湾央行",
+      "link": "https://www.cbc.gov.tw/tw/cp-971-197348-21d56-1.html"
+    },
+    {
+      "fact": "<b>三星</b>将美国芯片投资承诺升至<b>1330亿美元</b>，拟在得州新增<b>三座晶圆厂</b>——产能选址成地缘筹码，产业影响将逐步显现。",
+      "signal": "芯片产能赴美加速",
+      "importance": "high",
+      "source": "BusinessLine等",
+      "link": "https://www.vizmaya.fyi/ai-daily/doom-v-boom/2026-12-17"
+    },
+    {
+      "fact": "<b>谷歌</b>发布网络防御模型<b>Gemini Titanium</b>，Chromium验证漏洞数为竞品<b>五倍</b>，仅向审核伙伴开放。",
+      "signal": "AI攻防前沿化",
+      "importance": "high",
+      "source": "Google DeepMind",
+      "link": "https://ai.zhudong.net/en/2026-12-17.html"
+    },
+    {
+      "fact": "<b>Anthropic</b>洽谈约<b>170亿美元</b>融资购买<b>英伟达芯片</b>，高盛等牵头——算力扩张靠债务接力，产业链信号值得持续跟踪。",
+      "signal": "算力融资债务化",
+      "importance": "high",
+      "source": "Reuters",
+      "link": "https://ai.zhudong.net/en/2026-12-17.html"
+    },
+    {
+      "fact": "<b>苹果</b>与<b>美光</b>达成<b>85亿美元</b>存储协议，弗吉尼亚工厂<b>2028年</b>投产——终端巨头提前锁产能，后续交付节奏是验证关键。",
+      "signal": "存储长单锁定产能",
+      "importance": "high",
+      "source": "Longbridge/经济日报",
+      "link": "https://longbridge.com/en/news/309026814"
+    },
+    {
+      "fact": "<b>吉林大学</b>在《自然》报告<b>270K以上</b>超导，压力约<b>195 GPa</b>，距室温仅<b>23度</b>，产业影响将逐步显现，值得纳入长期观察清单。",
+      "signal": "超导逼近室温",
+      "importance": "high",
+      "source": "Nature/新华社",
+      "link": "https://pulse.z-rex.net/zh/article/270k-la-sc-h-room-temp-superconductor"
+    },
+    {
+      "fact": "<b>英伟达</b>暂停部分对华AI芯片出货并取消机架系统，涉及订单逾<b>350亿美元</b>——国产替代窗口再打开，值得纳入长期观察清单。",
+      "signal": "出口管制再收紧",
+      "importance": "high",
+      "source": "Caixin等",
+      "link": "https://thekstate.com/frontier/ai-frontier-daily/ai-frontier-daily-2026-12-17"
+    },
+    {
+      "fact": "<b>Meta</b>发布<b>Muse Video 2</b>，生成最长<b>30秒</b>有声视频，API<b>每秒0.08美元</b>并进入社交应用，产业链信号值得持续跟踪。",
+      "signal": "视频生成按秒计价",
+      "importance": "normal",
+      "source": "Meta/TechCrunch",
+      "link": "https://news.apps.myallies.com/article/659890/meta-unveils-muse-video-2-and-muse-image-2-for-generative-media-creation"
+    },
+    {
+      "fact": "<b>海光</b>深算四号与<b>曙光scaleX</b>超节点发布，单柜<b>192卡</b>全互连——国产算力拼整柜，后续交付节奏是验证关键。",
+      "signal": "超节点整柜交付",
+      "importance": "normal",
+      "source": "中证网/新华财经",
+      "link": "https://www.arjcart.com/2026/12/17/yx-daily-brief-20261217-arjcart/"
+    },
+    {
+      "fact": "<b>中国移动</b>超节点集采达<b>52160卡</b>，为首批<b>2.55倍</b>，候选人均为<b>昇腾伙伴</b>，产业影响将逐步显现，值得纳入长期观察清单。",
+      "signal": "运营商集采放量",
+      "importance": "normal",
+      "source": "每日经济新闻/中证网",
+      "link": "https://www.arjcart.com/2026/12/17/yx-daily-brief-20261217-arjcart/"
+    },
+    {
+      "fact": "<b>发改委、能源局</b>将钢铁水泥与新建算力纳入绿电考核，算力目标<b>80%</b>——绿电成算力门票，值得纳入长期观察清单。",
+      "signal": "算力须配绿电",
+      "importance": "normal",
+      "source": "发改办能源〔2026〕841号",
+      "link": "https://www.bizviews.cn/news/1654"
+    },
+    {
+      "fact": "<b>礼来</b>口服GLP-1 <b>orforglipron</b>获欧盟体重管理与糖尿病<b>双批准</b>——减重药从注射走向口服，产业链信号值得持续跟踪。",
+      "signal": "口服减重药扩围",
+      "importance": "normal",
+      "source": "European Commission",
+      "link": "https://medroutego.com/daily-brief"
+    },
+    {
+      "fact": "<b>中国生物制药</b>CLDN18.2 ADC <b>LM-302</b>获CDE突破性疗法认定，指向一线胰腺癌，后续交付节奏是验证关键。",
+      "signal": "ADC向一线推进",
+      "importance": "normal",
+      "source": "NMPA CDE",
+      "link": "https://medroutego.com/daily-brief"
+    },
+    {
+      "fact": "<b>美国OCC</b>开放支付稳定币牌照申请，GENIUS法案<b>2027年1月18日</b>生效，要求<b>1:1储备</b>，产业影响将逐步显现。",
+      "signal": "稳定币牌照落地",
+      "importance": "normal",
+      "source": "OCC/Payments30",
+      "link": "https://payments30.com/news/occ-stablecoin-licensing-2027"
+    },
+    {
+      "fact": "<b>Perplexity</b>开源<b>321B MoE</b>研究模型<b>Hydra 1 Flash</b>，多智能体检索与沙箱执行一体。",
+      "signal": "开源智能体降本",
+      "importance": "normal",
+      "source": "AIDaily",
+      "link": "https://www.arjcart.com/2026/12/17/yx-daily-brief-20261217-arjcart/"
+    },
+    {
+      "fact": "<b>亚马逊</b>跨境峰会在厦门收官，发布<b>20多个</b>新方案，主打<b>“开售即全球”</b>与AI运营，产业链信号值得持续跟踪，后续交付节奏是验证关键。",
+      "signal": "跨境开售即全球",
+      "importance": "normal",
+      "source": "厦门日报/亚马逊",
+      "link": "https://www.investxiamen.org.cn/detail/14107.html"
+    },
+    {
+      "fact": "<b>海天瑞声</b>称头部机器人公司明年或采购<b>千万小时级</b>数据——具身智能先买数据，后续交付节奏是验证关键，产业影响将逐步显现。",
+      "signal": "具身数据成刚需",
+      "importance": "normal",
+      "source": "证券日报",
+      "link": "https://www.guoshuaifu.cn/archives/AI-2026-12-17.html"
+    },
+    {
+      "fact": "<b>联电</b>与<b>Silicon Box</b>合作面板级封装，为AI芯粒提供<b>CoWoS替代</b>产能路径，产业影响将逐步显现，值得纳入长期观察清单。",
+      "signal": "封装瓶颈新解法",
+      "importance": "normal",
+      "source": "The CODEW",
+      "link": "https://www.thecodew.com/2026/12/daily-news-coverage-december-17-202.html"
+    },
+    {
+      "fact": "<b>印度SECI</b>招标<b>1.2GW</b>光伏配<b>4.8GWh</b>储能，每兆瓦强制配储——光储一体成标配，值得纳入长期观察清单。",
+      "signal": "光伏强制配储",
+      "importance": "normal",
+      "source": "TaiyangNews/SECI",
+      "link": "https://taiyangnews.info/tenders/seci-tenders-12-gw-solar-48-gwh-storage-ladakh"
+    }
+  ],
+  "deepdive": {
+    "title": "为什么超节点整柜交付很重要？",
+    "summary": "AI竞争从单卡参数转向整柜互连、供电与散热的系统工程，192卡单柜是国产算力规模化的计量单位。",
+    "points": [
+      {
+        "heading": "原理拆解",
+        "body": "大模型训练需卡间高频交换梯度，互连带宽与延迟决定有效算力；超节点把更多卡放进低延迟域，减少跨柜通信损耗。"
+      },
+      {
+        "heading": "信息差在哪里",
+        "body": "市场盯单卡峰值算力，真正的瓶颈在互连、整机交付与集群利用率；中国移动52160卡集采说明买方已按整柜验收。"
+      },
+      {
+        "heading": "产业链影响",
+        "body": "利好高速互连、液冷、电源与整机集成，单卡厂商须绑定生态伙伴；绿电80%考核又把供电结构纳入算力成本。"
+      }
+    ],
+    "flow": [
+      {
+        "label": "单卡发布",
+        "sub": "深算四号等芯片迭代"
+      },
+      {
+        "label": "整柜互连",
+        "sub": "单柜192卡全互连"
+      },
+      {
+        "label": "运营商集采",
+        "sub": "中国移动52160卡"
+      },
+      {
+        "label": "绿电约束",
+        "sub": "新建算力80%绿电"
+      }
+    ],
+    "compare": {
+      "a": {
+        "title": "此前",
+        "lines": [
+          "比单卡峰值算力",
+          "跨柜通信损耗大",
+          "采购按卡计价"
+        ]
+      },
+      "b": {
+        "title": "之后",
+        "lines": [
+          "比整柜有效算力",
+          "低延迟域内训练",
+          "按集群利用率验收"
+        ]
+      }
+    },
+    "takeaway": "核心原理是有效算力等于单卡性能乘以集群利用率，关键变量是互连带宽、交付规模与绿电比例；判断国产算力进展，不看发布会参数，看整柜集采量、点亮集群与真实训练负载。"
+  }
+}
