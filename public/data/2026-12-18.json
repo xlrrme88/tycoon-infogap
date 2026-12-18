@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T11:00:08Z",
+  "items": [
+    {
+      "fact": "<b>美光</b>一季度营收<b>636.1亿美元</b>、同比增<b>366%</b>，<b>2027年HBM产能已售罄</b>——存储成算力扩张的硬瓶颈，后续兑现节奏值得持续跟踪。",
+      "signal": "存储紧缺长期化",
+      "importance": "high",
+      "source": "智通财经",
+      "link": "https://www.zhitongcaijing.com/content/detail/1539637.html"
+    },
+    {
+      "fact": "<b>Mistral</b>联合<b>英伟达</b>发布<b>Mistral 5 Nano与Flash</b>，95B模型激活仅7B、单卡可跑——开源拼能效。",
+      "signal": "开源模型能效竞速",
+      "importance": "high",
+      "source": "AI信号日报",
+      "link": "https://signal.aihes.dev/news/2026-12-18/"
+    },
+    {
+      "fact": "<b>华为</b>2027年AI芯片规划指引<b>超200万颗</b>，约为今年两倍，但<b>HBM短缺</b>成达标最大变量，值得纳入长期观察清单持续跟踪。",
+      "signal": "国产算力受制内存",
+      "importance": "high",
+      "source": "Reuters",
+      "link": "https://insidetelecom.com/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal/"
+    },
+    {
+      "fact": "<b>日本央行</b>加息<b>25个基点</b>至<b>1.5%</b>，创31年新高、年内第三次——全球资金成本仍在抬升，后续兑现节奏值得持续跟踪。",
+      "signal": "全球紧缩未结束",
+      "importance": "high",
+      "source": "新浪财经",
+      "link": "https://finance.sina.cn/usstock/mggd/2026-12-18/detail-inkepnwu0654463.d.html"
+    },
+    {
+      "fact": "<b>Anthropic</b>开源<b>Claude Conjectures</b>生物学目录，设最高<b>1亿美元</b>资助——AI提假设、实验室来验真。",
+      "signal": "AI发现待验真",
+      "importance": "high",
+      "source": "AI信号日报",
+      "link": "https://signal.aihes.dev/news/2026-12-18/"
+    },
+    {
+      "fact": "<b>美国商务部</b>拟要求受限芯片加类<b>GPS定位</b>软件，入华即<b>自动变砖</b>——管控从海关伸进固件，值得纳入长期观察清单持续跟踪。",
+      "signal": "芯片管控软件化",
+      "importance": "high",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+    },
+    {
+      "fact": "<b>工信部等九部门</b>印发人形机器人标准指南，<b>2028年</b>前完成至少<b>100项</b>关键标准——先立规矩再放量，后续兑现节奏值得持续跟踪。",
+      "signal": "机器人先立标准",
+      "importance": "high",
+      "source": "时义枢",
+      "link": "https://www.bizviews.cn/news/1656"
+    },
+    {
+      "fact": "<b>地平线</b>推出物理AI原生架构<b>BPU黎曼</b>，首搭<b>征程7P</b>、全精度覆盖——车载算力转向具身场景，产业影响将逐步显现，值得持续跟踪。",
+      "signal": "物理AI芯片竞速",
+      "importance": "high",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/043/914.htm"
+    },
+    {
+      "fact": "<b>云顶新耀</b>个性化mRNA肿瘤疫苗<b>EVM16</b>获<b>FDA临床批准</b>，进全球多中心I期——术后防复发成新战场，值得纳入长期观察清单持续跟踪。",
+      "signal": "个性化疫苗进临床",
+      "importance": "normal",
+      "source": "TradingView/格隆汇",
+      "link": "https://cn.tradingview.com/news/gelonghui:8857f1fb3e3f9:0/"
+    },
+    {
+      "fact": "<b>英国央行</b>保留单只稳定币<b>400亿英镑</b>上限，储备<b>30%</b>放央行、24小时赎回——先控规模再放行，后续兑现节奏值得持续跟踪。",
+      "signal": "稳定币监管定型",
+      "importance": "normal",
+      "source": "TokenPost",
+      "link": "https://www.tokenpost.com/news/regulation/77942"
+    },
+    {
+      "fact": "据报<b>日本三大银行</b>将获稳定币登记，联合发行<b>日元稳定币</b>、目标明年3月商用——银行成发行主力，产业影响将逐步显现，值得持续跟踪。",
+      "signal": "银行下场发稳定币",
+      "importance": "normal",
+      "source": "Crypto Bulletin",
+      "link": "https://cryptobulletin.info/japan-megabanks-stablecoin-approval-mufg-mizuho-smbc-dec-18/"
+    },
+    {
+      "fact": "<b>金融壹账通</b>联合<b>亚马逊云科技</b>出海，输出核心银行与支付方案——卖的是软件加合规云整包，值得纳入长期观察清单持续跟踪。",
+      "signal": "金融科技打包出海",
+      "importance": "normal",
+      "source": "新浪财经",
+      "link": "https://www.gtuanb.com/kjyw/202612/3579466.html"
+    },
+    {
+      "fact": "<b>苏宁易购</b>联合超<b>100家</b>企业成立出海联盟，串起渠道、物流与售后——出海从卖货转向卖体系，后续兑现节奏值得持续跟踪。",
+      "signal": "零售能力整套出海",
+      "importance": "normal",
+      "source": "中金在线",
+      "link": "https://news.cnfol.com/chanyejingji/20261218/32449759.shtml"
+    },
+    {
+      "fact": "<b>商务部</b>召开跨境电商综试区推进会，强调发挥<b>创新高地</b>作用——政策继续为出海清障，产业影响将逐步显现，值得持续跟踪。",
+      "signal": "跨境电商政策加码",
+      "importance": "normal",
+      "source": "商务部",
+      "link": "http://www.mofcom.gov.cn/syxwfb/art/2026/art_43abba5e2b5b4158b108b4aa65d643c0.html"
+    },
+    {
+      "fact": "<b>香港“1+”机制</b>再批<b>7款</b>新药、累计<b>30款</b>——凭一份海外批准加速引进创新药，值得纳入长期观察清单持续跟踪。",
+      "signal": "香港加速引创新药",
+      "importance": "normal",
+      "source": "香港特区政府",
+      "link": "https://www.info.gov.hk/gia/general/202612/18/P2026121800296.htm"
+    },
+    {
+      "fact": "<b>鹿明机器人</b>完成<b>数亿元A+轮</b>、累计超10亿元，百万小时数据在手——技能数据成量产资产，后续兑现节奏值得持续跟踪。",
+      "signal": "具身数据成资产",
+      "importance": "normal",
+      "source": "AI联播网",
+      "link": "https://www.ailianbo.cn/7797.html"
+    },
+    {
+      "fact": "<b>两部门</b>明确<b>2027年</b>起核发核电零碳证书，<b>1证对应1000千瓦时</b>——核电低碳价值开始计价，产业影响将逐步显现，值得持续跟踪。",
+      "signal": "核电低碳身份证",
+      "importance": "normal",
+      "source": "国家发改委",
+      "link": "http://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261217_1410678.html"
+    },
+    {
+      "fact": "<b>中国游戏产业年会</b>发布年度报告，嘉年华汇集<b>300余款</b>游戏向公众售票——行业从闭门走向开放，值得纳入长期观察清单持续跟踪。",
+      "signal": "游戏年会走向公众",
+      "importance": "normal",
+      "source": "品乐科技",
+      "link": "https://www.pinlekeji.com/news/2026-12-17-3-china-game-industry-annual-conference-2026.html"
+    },
+    {
+      "fact": "<b>太空原点</b>完成近<b>1亿元</b>种子轮，攻二级可回收火箭<b>蓝星一号</b>——复用从一级走向整箭，后续兑现节奏值得持续跟踪。",
+      "signal": "回收火箭攻二级",
+      "importance": "normal",
+      "source": "Dealroom",
+      "link": "https://dealroom-landing-page.pages.dev/news/183235-china-s-space-origin-raises-14-9m-seed-to-build-reusable-rocket/"
+    },
+    {
+      "fact": "<b>德展健康</b>创新药<b>WYY026B</b>获批开展卒中临床试验，中美双报——国产1类药加速出海验证，产业影响将逐步显现，值得持续跟踪。",
+      "signal": "卒中创新药双报",
+      "importance": "normal",
+      "source": "中国基金报",
+      "link": "https://bau.com.hk/web/article/1583523237194985472/web/content_1583523237194985472.html"
+    }
+  ],
+  "deepdive": {
+    "title": "为什么存储（HBM）成了AI算力的真正瓶颈？",
+    "summary": "AI芯片算得再快也要等数据喂进来，HBM缺货时昂贵的GPU只能空转，存储成了算力扩张的硬瓶颈。",
+    "points": [
+      {
+        "heading": "原理拆解",
+        "body": "模型越大、上下文越长，每次推理搬运的数据越多。HBM以3D堆叠贴在计算芯片旁高速供数，但占3—5倍于普通DRAM的晶圆产能，扩产受洁净室与先进封装制约，供给弹性极低。"
+      },
+      {
+        "heading": "信息差在哪里",
+        "body": "多数人盯GPU出货量，定价权却在存储：美光2027年HBM已售罄、毛利率87%，华为200万颗芯片目标卡在HBM。谁先锁住内存产能，谁的算力才落得了地。"
+      },
+      {
+        "heading": "产业链影响",
+        "body": "存储涨价挤压手机与PC成本，云厂商被迫签长单锁产能，国产AI芯片的胜负手从设计转向内存配套与封装产能。下一步看HBM4量产、存储厂资本开支与国产HBM良率。"
+      }
+    ],
+    "flow": [
+      {
+        "label": "模型变大",
+        "sub": "上下文与智能体推高数据搬运"
+      },
+      {
+        "label": "HBM吃紧",
+        "sub": "占产能3—5倍、扩产慢"
+      },
+      {
+        "label": "长单锁仓",
+        "sub": "2027年产能提前售罄"
+      },
+      {
+        "label": "算力打折",
+        "sub": "芯片目标受制于内存"
+      }
+    ],
+    "compare": {
+      "a": {
+        "title": "此前",
+        "lines": [
+          "拼GPU算力参数",
+          "内存是配角、随买随到",
+          "芯片设计决定胜负"
+        ]
+      },
+      "b": {
+        "title": "之后",
+        "lines": [
+          "拼内存带宽与产能",
+          "HBM长单提前一年锁仓",
+          "封装与配套决定落地"
+        ]
+      }
+    },
+    "takeaway": "判断AI基础设施先看瓶颈件而非明星件：核心原理是系统产能由最短板决定，关键变量是HBM产能、封装良率与长单覆盖率，判断方法是把芯片出货目标与内存可得量对照——对不上，目标就要打折。"
+  }
+}
