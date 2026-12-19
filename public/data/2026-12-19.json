@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T11:00:00Z",
+  "items": [
+    {
+      "fact": "<b>美国商务部</b>将<b>47家实体</b>列入出口管制清单，覆盖12个目的地、含Megaspeed印尼子公司——远程租算力也被堵。",
+      "signal": "算力转运全面封堵",
+      "importance": "high",
+      "source": "Chip Dispatch",
+      "link": "https://chipdispatch.com/articles/lutnick-under-fire-as-bis-targets-megaspeed-network-in-47-entry-rule"
+    },
+    {
+      "fact": "<b>谷歌</b>发布<b>Gemini Helium</b>，输入每百万Token <b>1.50美元</b>、上下文100万——智能体先拼省Token。",
+      "signal": "模型拼效率",
+      "importance": "high",
+      "source": "IHA Cloud",
+      "link": "https://ihacloud.co/blog/ai-model-news-19-december-2026"
+    },
+    {
+      "fact": "<b>诺和诺德</b>双机制减重药<b>Glemway</b>获FDA批准，68周平均减重<b>22.7%</b>——减重赛道升至双靶点竞争，值得持续跟踪。",
+      "signal": "减重进双靶点",
+      "importance": "high",
+      "source": "Indian Pharma Post",
+      "link": "https://www.indianpharmapost.com/regulatory/lite/novo-nordisk-wins-fda-approval-for-glemway-22684"
+    },
+    {
+      "fact": "<b>北京人形</b>发布<b>5年30亿元</b>共生计划与量产机器人<b>天轶3.0</b>，首年1000台本体进高校——拼生态底座，值得持续跟踪。",
+      "signal": "具身拼生态底座",
+      "importance": "high",
+      "source": "机器人大讲堂",
+      "link": "https://www.leaderobot.com/news/11567"
+    },
+    {
+      "fact": "<b>OpenAI</b>发布<b>GPT-Live-1.2</b>，支持<b>全双工视频</b>、边看边听边说——语音助手长出了眼睛，值得持续跟踪。",
+      "signal": "语音长出眼睛",
+      "importance": "high",
+      "source": "SiliconANGLE",
+      "link": "https://siliconangle.com/2026/12/18/google-openai-and-meta-release-new-ai-models/"
+    },
+    {
+      "fact": "<b>Anthropic</b>宣布下一代Opus起封锁<b>预训练研究</b>，大预训练推迟<b>至少六周</b>——前沿模型踩刹车，值得持续跟踪。",
+      "signal": "前沿模型踩刹车",
+      "importance": "high",
+      "source": "Sulat AI News",
+      "link": "https://news.sulat.com/2026/12/19/anthropic-research-safeguards/"
+    },
+    {
+      "fact": "<b>纽约联储</b>主席称<b>AI投资</b>形成需求冲击推高物价，利率或需<b>更高</b>——算力繁荣先付通胀账，值得持续跟踪，值得持续跟踪。",
+      "signal": "AI基建通胀账",
+      "importance": "high",
+      "source": "资讯社金融日报",
+      "link": "https://hisavannahz.com/news/2026-12-19/finance-daily/"
+    },
+    {
+      "fact": "<b>Meta</b>开源<b>300亿参数</b>模型<b>Muse Glimmer 1.5</b>，单张消费显卡本地跑智能体——开源下沉到桌面。",
+      "signal": "开源下沉本地",
+      "importance": "normal",
+      "source": "Medium AI Roundup",
+      "link": "https://medium.com/@tazakhabar24pk/ai-news-roundup-19-december-2026-gemini-helium-chatgpt-live-video-muse-glimmer-2bf44a0ed116"
+    },
+    {
+      "fact": "<b>英伟达</b>发布<b>SuperSONIC</b>统一人形控制，宇树G1未见房间导航<b>97%</b>成功——一个策略管全身，值得持续跟踪。",
+      "signal": "人形统一控制",
+      "importance": "normal",
+      "source": "i10X News",
+      "link": "https://i10x.ai/news/nvidia-supersonic-humanoid-robot-model-unitree-g1-benchmarks-open-source"
+    },
+    {
+      "fact": "<b>OpenAI</b>与<b>Etched</b>让模型自动调芯片代码，DeepSeek-V3.1解码提速<b>116%</b>——软件反哺硬件。",
+      "signal": "模型开始优化硬件",
+      "importance": "normal",
+      "source": "IT之家（经Newshot）",
+      "link": "https://newshot.cc/article/20261219/openai-teams-up-with-etched-chips-to-boost-deepseek-v3-1-ai-decoding-speed-by"
+    },
+    {
+      "fact": "<b>美国FDA</b>拟近<b>40年</b>首次大改临床试验规则，选<b>9对</b>机构试点加速首次人体试验——监管拼速度，值得持续跟踪，值得持续跟踪。",
+      "signal": "临床再提速",
+      "importance": "normal",
+      "source": "美国卫生与公众服务部",
+      "link": "https://akaprod-www.hhs.gov/press-room/fda-proposes-first-major-clinical-trial-regulatory-overhaul-in-40-years-operation-trialblazer.html"
+    },
+    {
+      "fact": "<b>云顶新耀</b>个性化mRNA疗法<b>EVM16</b>获FDA许可进全球一期，含<b>30个</b>新抗原——疫苗按人定制，值得持续跟踪。",
+      "signal": "疫苗按人定制",
+      "importance": "normal",
+      "source": "BioPharm International",
+      "link": "https://www.biopharminternational.com/view/the-biopharm-brief-glemway-personalized-mrna-and-pediatric-csu"
+    },
+    {
+      "fact": "<b>ADS-TEC Energy</b>德国<b>1GW/4GWh</b>储能项目获建设许可，目标2029年建成——欧洲储能进吉瓦级。",
+      "signal": "储能进吉瓦级",
+      "importance": "normal",
+      "source": "EQS News",
+      "link": "https://futures.tradingcharts.com/news/futures/EQS_News__ADS_TEC_Energy_Secures_Building_Permit_for_One_of_Europe___s_Largest_Battery_Storage_Projects_1004549723.html"
+    },
+    {
+      "fact": "<b>蔚来</b>全新<b>ET5T</b>今日亮相，<b>900V</b>架构、首次推单电机后驱——高端品牌也开始拼性价比，值得持续跟踪，值得持续跟踪。",
+      "signal": "高端车拼性价比",
+      "importance": "normal",
+      "source": "CnEVPost",
+      "link": "https://cnevpost.com/2026/12/18/nio-3-trims-new-et5t-final-prices-dec-19/"
+    },
+    {
+      "fact": "<b>Hyperscale Data</b>密歇根首期<b>20MW</b> AI数据中心获批完工，2027年二季度全量运行——电力先行。",
+      "signal": "算力卡在电力",
+      "importance": "normal",
+      "source": "PR Newswire",
+      "link": "http://rapidticker.com/news/gpus-hyperscale-datas-alliance-cloud-services-488df5"
+    },
+    {
+      "fact": "<b>Circle</b>或因稳定币储备<b>40%</b>上限搬移约<b>310亿美元</b>，新规2027年1月生效——储备不能一家独大，值得持续跟踪。",
+      "signal": "储备被迫分散",
+      "importance": "normal",
+      "source": "Finobird",
+      "link": "https://finobird.com/news/article/53319e3d-1073-406d-bc74-34a088e4623f/"
+    },
+    {
+      "fact": "<b>抖音商城</b>年货节纳入<b>红果</b>与<b>豆包</b>，AI助手介入选品下单——货架前站了个导购，值得持续跟踪，值得持续跟踪，值得持续跟踪。",
+      "signal": "AI站到货架前",
+      "importance": "normal",
+      "source": "亿邦动力",
+      "link": "https://www.ebrun.com/20261219/729938.shtml"
+    },
+    {
+      "fact": "<b>Xbox</b>与<b>Skydance</b>开发<b>《光环》</b>电影与<b>《魔兽》</b>剧集，手握4个游戏影视IP——IP批量变现，值得持续跟踪。",
+      "signal": "游戏IP影视化",
+      "importance": "normal",
+      "source": "Industry Wired",
+      "link": "https://industrywired.com/gaming/skydance-bets-on-gaming-franchises-with-new-halo-and-warcraft-adaptations-12927934/amp"
+    },
+    {
+      "fact": "<b>NASA</b>首次在飞机与地面间传<b>单光子</b>，为<b>QUARC</b>三阶段计划第一步——量子网络飞上天空，值得持续跟踪，值得持续跟踪。",
+      "signal": "量子网络上天",
+      "importance": "normal",
+      "source": "Space and Sky",
+      "link": "https://spaceandsky.com/nasa-quantum-communications-aircraft-ground-photons/"
+    },
+    {
+      "fact": "<b>摩根大通</b>为<b>10893名</b>顾问配<b>25个以上</b>智能体，管5.01万亿美元资产——银行AI成建制上岗，值得持续跟踪。",
+      "signal": "银行智能体上岗",
+      "importance": "normal",
+      "source": "The Exchange",
+      "link": "https://theexchange.tech/articles/jpmorgan-lets-outside-agents-onto-its-advisors-platform-but-not-into-clients-accounts-the-difference-is-who-writes-the-rules"
+    }
+  ],
+  "deepdive": {
+    "title": "为什么“远程算力”也被列入出口管制很重要？",
+    "summary": "管制从卖芯片扩展到卖算力服务，租海外云端GPU也可能被视为变相获得受限算力。",
+    "points": [
+      {
+        "heading": "原理拆解",
+        "body": "47家实体中多家是云服务商，规则把向受关注远程用户提供大量算力列为转运风险，许可推定拒绝。"
+      },
+      {
+        "heading": "信息差在哪里",
+        "body": "算力可经云服务跨境交付，绕道第三国租卡的合规成本陡增，云厂商必须审查下游客户。"
+      },
+      {
+        "heading": "产业链影响",
+        "body": "东南亚云数据中心承压，国产算力替代与合规审查工具受益，供给格局更碎片化。"
+      }
+    ],
+    "flow": [
+      {
+        "label": "芯片限售",
+        "sub": "先卡硬件出货"
+      },
+      {
+        "label": "转运拉黑",
+        "sub": "47家实体入清单"
+      },
+      {
+        "label": "远程算力入围",
+        "sub": "租卡也被点名"
+      },
+      {
+        "label": "客户审查",
+        "sub": "云厂商查下游"
+      }
+    ],
+    "compare": {
+      "a": {
+        "title": "此前",
+        "lines": [
+          "只管芯片卖给谁",
+          "租云端算力是灰区",
+          "第三国转运难追"
+        ]
+      },
+      "b": {
+        "title": "之后",
+        "lines": [
+          "算力服务也被管",
+          "云厂商审查客户",
+          "国产替代加速"
+        ]
+      }
+    },
+    "takeaway": "核心原理：管制从硬件所有权延伸到算力使用权。关键变量：清单扩围、客户审查强度、国产算力与HBM供给。判断方法：先分清卖芯片、服务器还是算力服务，再看许可口径。"
+  }
+}
