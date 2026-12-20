@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T11:00:00Z",
+  "items": [
+    {
+      "fact": "<b>世界人工智能合作组织</b>在上海开首届理事会，<b>300多人</b>参会、陈杰任首任秘书长——中国开始打包输出<b>主权大模型</b>。",
+      "signal": "主权AI组团出海",
+      "importance": "high",
+      "source": "Data Phoenix",
+      "link": "https://dataphoenix.info/news/world-ai-cooperation-organization-begins-operations"
+    },
+    {
+      "fact": "<b>韩文秀</b>定调：隐性债务<b>2028年底清零</b>、融资平台2027年6月退出，中间品出口约占<b>50%</b>——化债进入倒计时。",
+      "signal": "化债给出硬期限",
+      "importance": "high",
+      "source": "新浪财经（人民财讯）",
+      "link": "https://finance.sina.cn/2026-12-20/detail-inketzcv8290936.d.html"
+    },
+    {
+      "fact": "<b>华为昇腾650</b>首拆：<b>14U</b>机箱装<b>8颗950PR</b>、单卡HBM 112GB——国产算力从卖芯片走向卖整机。",
+      "signal": "国产算力整机交付",
+      "importance": "high",
+      "source": "AI123",
+      "link": "https://ai123.com/newshub/21302"
+    },
+    {
+      "fact": "<b>DeepSeek</b>开源<b>3FS vnext</b>：日均超<b>100万亿Token</b>、缓存命中率97.6%——推理成本拼的是存储。",
+      "signal": "缓存决定推理成本",
+      "importance": "high",
+      "source": "AI Frontier Post",
+      "link": "https://aifrontierpost.com/articles/deepseek-3fs-vnext-exbibyte-kvcache-dec19/"
+    },
+    {
+      "fact": "<b>英伟达</b>要求云厂商持续审查<b>客户的客户</b>并报告疑似违规，定位工具覆盖超<b>10万颗GPU</b>——租算力也要实名审查。",
+      "signal": "租卡也要实名审查",
+      "importance": "high",
+      "source": "Breakline（引CNBC）",
+      "link": "https://breakline.news/story/nvidia-asks-ai-clouds-to-check-who-rents-its-gpus-cnbc-reports"
+    },
+    {
+      "fact": "<b>特斯拉</b>Terafab研发厂造价升至<b>80亿美元</b>，较4月估算高<b>167%</b>——车企自建芯片厂先过造价失控的烧钱关。",
+      "signal": "自建芯片厂烧钱",
+      "importance": "high",
+      "source": "Chip Dispatch",
+      "link": "https://chipdispatch.com/articles/tesla-s-austin-chip-fab-budget-jumps-167-to-8-billion"
+    },
+    {
+      "fact": "<b>Shopify</b>推出<b>消费预授权</b>：设好周月额度后，AI智能体<b>免逐单批准</b>直接下单——批准从每单确认变成预算规则。",
+      "signal": "智能体开始花钱",
+      "importance": "high",
+      "source": "Shopifreaks",
+      "link": "https://www.shopifreaks.com/shopify-launches-spend-permissions-that-let-shoppers-preapprove-ai-agent-purchases-starting-with-openais-dots-in-chatgpt/"
+    },
+    {
+      "fact": "全球代币化基金规模突破<b>401亿美元</b>，国债与信贷合计约占<b>62%</b>——国债打头阵，上链的先是<b>生息资产</b>，不是股票。",
+      "signal": "国债先上链",
+      "importance": "high",
+      "source": "Medium RWA简报",
+      "link": "https://medium.com/@bidream/market-rwa-brief-dec-20-2026-bitcoins-47k-short-squeeze-tokenized-funds-top-40-1b-1f72e9b05ea7"
+    },
+    {
+      "fact": "<b>东航</b>空地互联版<b>C919</b>首航沪澳，国产相控阵卫星通信与免费Wi-Fi上机、机队达<b>20架</b>——万米高空不再是信息孤岛。",
+      "signal": "国产飞机连上卫星",
+      "importance": "normal",
+      "source": "新浪财经（贝壳财经）",
+      "link": "https://finance.sina.cn/stock/jdts/2026-12-19/detail-inkestks4061916.d.html"
+    },
+    {
+      "fact": "<b>诺华Khondaya</b>获FDA批准，成重度干燥综合征患者<b>首款靶向药</b>——长期无药可治的罕见病开始逐个破冰。",
+      "signal": "罕见病靶向破冰",
+      "importance": "normal",
+      "source": "Atebaa（引NeurologyLive）",
+      "link": "https://atebaa.com/2026/12/20/fda-clears-trio-of-landmark-neurology-and-autoimmune-therapies-in-rapid-fire-year-end-approvals/"
+    },
+    {
+      "fact": "<b>Prime Group</b>与微软要把<b>347座</b>自助仓储改成小数据中心——大园区建不动，就把算力<b>拆碎了下沉到社区</b>。",
+      "signal": "数据中心钻进仓储",
+      "importance": "normal",
+      "source": "The Gist",
+      "link": "https://www.aigist.co/stories/the-data-centre-power-crunch"
+    },
+    {
+      "fact": "<b>Temu</b>与<b>TikTok Shop</b>挤进美国电商前五，交易额<b>305亿</b>与267亿美元——跨境平台改写美国货架。",
+      "signal": "中国平台进前五",
+      "importance": "normal",
+      "source": "EcomGuru",
+      "link": "https://ecomguru.services/blog/ecommerce-news-roundup-december-20-2026/"
+    },
+    {
+      "fact": "<b>微软</b>把抗量子加密期限提前到<b>2027年底</b>，理由是AI能找经典密码的新攻击——真正的威胁先于量子计算机到来。",
+      "signal": "AI逼加密换代",
+      "importance": "normal",
+      "source": "Quantum Research Center",
+      "link": "https://quantumresearch.center/news/articles/microsoft-pqc-transition-end-2027/index.html"
+    },
+    {
+      "fact": "<b>证监会</b>拟罚没<b>3.9亿元</b>：中昊芯英一年虚增收入占比高达<b>96%</b>——借AI芯片概念炒壳、虚增收入的账开始清算。",
+      "signal": "AI概念造假被罚",
+      "importance": "normal",
+      "source": "亚太财经周刊（引界面新闻）",
+      "link": "https://ytcjzk.com/article/13386"
+    },
+    {
+      "fact": "<b>蔚来</b>充换电站达<b>10097座</b>、累计服务超<b>2.4亿次</b>，明年再增1000座换电站——补能网络从成本项变成护城河。",
+      "signal": "补能网络成护城河",
+      "importance": "normal",
+      "source": "EV and Robot News",
+      "link": "https://dev.clinkhostels.com/nio-10097-simbe-tally-dhl-13-million-ev-robot-news-december-2026/"
+    },
+    {
+      "fact": "<b>众擎T800</b>身高173厘米，原地连翻<b>三周1080°</b>（公司宣称首例）——人形竞争从走稳升级到<b>全身爆发力</b>。",
+      "signal": "人形拼全身控制",
+      "importance": "normal",
+      "source": "The Robotics Media",
+      "link": "https://theroboticsmedia.com/article/engineai-t800-triple-backflip-frontflip"
+    },
+    {
+      "fact": "节日微短剧用AI请回已故影星<b>克拉克·盖博</b>、遗产方亲自授权参与——逝者肖像正变成可<b>批量出租的IP资产</b>。",
+      "signal": "逝者肖像成资产",
+      "importance": "normal",
+      "source": "Make Your Mind Up",
+      "link": "https://www.makeyourmindup.ai/edition/2026-12-20"
+    },
+    {
+      "fact": "<b>Alembic</b>五规格利奥西呱仿制药获FDA最终批准，累计ANDA达<b>249个</b>——仿制药拼的是<b>批文储备</b>。",
+      "signal": "仿制药拼批文储备",
+      "importance": "normal",
+      "source": "Medical Dialogues",
+      "link": "https://medicaldialogues.in/news/industry/pharma/alembic-pharma-secures-usfda-final-approval-for-generic-adempas-riociguat-tablets-185643"
+    },
+    {
+      "fact": "<b>谷歌</b>开源<b>SpannerCG</b>：大仓库里编码智能体Token最高省<b>50%</b>——省钱靠先给整个代码库建地图。",
+      "signal": "先建图再写代码",
+      "importance": "normal",
+      "source": "Google Cloud Blog",
+      "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+    },
+    {
+      "fact": "印度<b>KP Group</b>在古吉拉特邦开建<b>20GWh</b>电池园区、电芯与储能各半——电池产能开始<b>多国备份</b>布局。",
+      "signal": "印度补电池产能",
+      "importance": "normal",
+      "source": "EV and Robot News",
+      "link": "https://dev.clinkhostels.com/kp-group-20gwh-battery-park-bharuch-corvus-abb-ferry-13-2mwh-weihang-aoqin-firefighting-drone-ev-robot-news-december-2026/"
+    }
+  ],
+  "deepdive": {
+    "title": "为什么智能体“先批预算、再自动花钱”很重要？",
+    "summary": "批准从每一单点确认，前移到先定额度与规则，智能体在预算内直接下单。",
+    "points": [
+      {
+        "heading": "原理拆解",
+        "body": "用户预设周/月额度、单笔上限与可用卡，智能体限额内结账、超额才确认；花出即扣减，退款不回补。"
+      },
+      {
+        "heading": "信息差在哪里",
+        "body": "变量不在智能体会不会买，而在授权粒度：额度、品类、单笔上限与误购责任决定它能替你花多少。"
+      },
+      {
+        "heading": "产业链影响",
+        "body": "电商入口从货架转向智能体任务，平台争默认授权与支付通道，商家争被规则选中。"
+      }
+    ],
+    "flow": [
+      {
+        "label": "逐单确认",
+        "sub": "每单都要点批准"
+      },
+      {
+        "label": "预设预算",
+        "sub": "额度与单笔上限"
+      },
+      {
+        "label": "智能体下单",
+        "sub": "限额内自动结账"
+      },
+      {
+        "label": "责任划定",
+        "sub": "误购谁来买单"
+      }
+    ],
+    "compare": {
+      "a": {
+        "title": "此前",
+        "lines": [
+          "每单手动确认",
+          "入口是搜索货架",
+          "责任在点击者"
+        ]
+      },
+      "b": {
+        "title": "之后",
+        "lines": [
+          "预算内自动买",
+          "入口是智能体任务",
+          "责任看授权规则"
+        ]
+      }
+    },
+    "takeaway": "核心原理：智能体经济的关键是授权规则——额度、范围、单笔上限与责任归属。关键变量：预授权渗透、误购判责、默认通道。判断方法：先问它能动多少钱、谁批准、错了谁赔。"
+  }
+}
