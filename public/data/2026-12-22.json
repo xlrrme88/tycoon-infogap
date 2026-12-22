@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T11:00:00Z",
+ "items": [
+  {
+   "fact": "美国众议院以<b>331比0</b>通过<b>出口管制现代化法案</b>，含芯片位置核验、盟友设备限售与蒸馏限制，送交总统签署——管制从行政命令升级为法律。",
+   "signal": "算力管制入法",
+   "importance": "high",
+   "source": "The CODEW",
+   "link": "https://www.thecodew.com/2026/12/the-newsroom-december-22-2026.html"
+  },
+  {
+   "fact": "<b>OpenAI</b>推出<b>Voyager</b>计划，向受邀企业开放未公开模型<b>GPT-Ada</b>，首批伙伴含AMD、Shopify与Epic——前沿智能开始按客户分层出售。",
+   "signal": "前沿智能分层出售",
+   "importance": "high",
+   "source": "OpenAI开发者社区",
+   "link": "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596"
+  },
+  {
+   "fact": "<b>Anthropic</b>发布<b>Claude Opus 5.6</b>与<b>Sonnet 5.6</b>，价格不变、Sonnet成免费版默认，敏感请求转交旧模型——同价更强与安全分流并行。",
+   "signal": "同价更强安全分流",
+   "importance": "high",
+   "source": "The Diary of AI",
+   "link": "https://thediaryofai.com/models-releases/claude-opus-5-6-sonnet-5-6/"
+  },
+  {
+   "fact": "路透社引知情人士称，<b>英特尔</b>获字节、阿里、腾讯等逾<b>200万颗</b>Crescent Island芯片采购承诺，尚无正式订单——英伟达受限留下的空位被抢占。",
+   "signal": "国产云抢替代芯片",
+   "importance": "high",
+   "source": "Reuters（MWC转载）",
+   "link": "https://cpanel.mwcradio.com/news/articles/2026/dec/22/exclusive-intel-wins-major-china-ai-chip-commitments-as-nvidia-falters/1563982/?refer-section=technology"
+  },
+  {
+   "fact": "<b>SpaceX星舰16</b>北京时间清晨发射，塔架成功回收<b>V3助推器</b>并部署24颗星链V3卫星，飞船回收待尝试——双回收只差最后一步。",
+   "signal": "星舰双回收临门",
+   "importance": "high",
+   "source": "NASASpaceFlight",
+   "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/"
+  },
+  {
+   "fact": "<b>艾伯维</b>授权引进<b>众生睿创</b>GLP-1/GIP双靶点药<b>RAY1225</b>大中华区外权益，首付款<b>1.5亿美元</b>、里程碑最高20.5亿美元——中国减肥药出海再下一城。",
+   "signal": "中国减肥药出海",
+   "importance": "high",
+   "source": "ChinaBizInsider",
+   "link": "https://chinabizinsider.com/abbvie-licenses-raynovent-obesity-drug-ray1225-outside-china-for-150-million-upfront/"
+  },
+  {
+   "fact": "<b>SAP</b>与<b>Pigment</b>进入独家谈判，拟收购这家AI原生企业规划平台，预计2027年上半年交割——企业软件巨头抢占智能体规划入口。",
+   "signal": "规划软件智能体化",
+   "importance": "high",
+   "source": "TradingView（PR Newswire）",
+   "link": "https://www.tradingview.com/news/prnewswire:886917a79ad97:0-entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning/"
+  },
+  {
+   "fact": "据韩媒报道，<b>三星电子</b>拟投资逾<b>20万亿韩元</b>扩建<b>HBM4E</b>产线，目标月产能16万片，公司尚未确认——HBM龙头之争转向拼产能。",
+   "signal": "HBM拼产能定价",
+   "importance": "high",
+   "source": "Aju Press",
+   "link": "https://m.ajupress.com/view/20261222162622116"
+  },
+  {
+   "fact": "<b>中电信人工智能公司</b>完成<b>二轮增资引战</b>，国调基金二期领投并注入天翼爱音乐股权，星辰大模型加速国产化——央企大模型引入多元资本。",
+   "signal": "央企大模型引战",
+   "importance": "normal",
+   "source": "中国电信",
+   "link": "https://www.chinatelecom.com.cn/ct/news/jtxw/170077.html"
+  },
+  {
+   "fact": "<b>MoonPay</b>推出<b>MoonPay Cards</b>，为钱包与薪酬平台提供稳定币驱动的<b>Visa卡</b>，首批伙伴含Flutterwave——稳定币从交易走向日常消费。",
+   "signal": "稳定币走进消费",
+   "importance": "normal",
+   "source": "Morningstar（PR Newswire）",
+   "link": "https://www.morningstar.com/news/pr-newswire/20261221ny22471/moonpay-launches-moonpay-cards-adding-stablecoin-card-programs-to-its-full-payments-stack"
+  },
+  {
+   "fact": "<b>零一万物</b>将<b>万策AI</b>升级为企业AI操作系统，以全天候AI PMO与组织记忆推进目标闭环——企业AI从单点工具转向组织级底座。",
+   "signal": "企业AI组织底座",
+   "importance": "normal",
+   "source": "同花顺",
+   "link": "https://field.10jqka.com.cn/20261222/c683139056.shtml"
+  },
+  {
+   "fact": "<b>摩根士丹利</b>预计2027年全球<b>AI相关举债</b>增40%至<b>9400亿美元</b>，融资重心转向购置芯片——算力扩张越来越靠借钱。",
+   "signal": "算力扩张靠举债",
+   "importance": "normal",
+   "source": "StockAnalysis（引Bloomberg）",
+   "link": "https://stockanalysis.com/news/ai-debt-forecast-940-billion-2027/"
+  },
+  {
+   "fact": "<b>美时</b>取得第三代肺癌靶向药<b>adonertinib</b>在泰越菲的商业化权利，交易潜在价值<b>4000万美元</b>——东南亚创新药渠道价值凸显。",
+   "signal": "东南亚渠道变现",
+   "importance": "normal",
+   "source": "工商时报",
+   "link": "https://www.ctee.com.tw/news/20261222701405-430504"
+  },
+  {
+   "fact": "<b>士泽生物</b>完成逾<b>3亿元</b>D轮融资，推进iPSC衍生神经细胞新药确证临床与规模化生产——细胞治疗进入关键临床阶段。",
+   "signal": "细胞药进确证临床",
+   "importance": "normal",
+   "source": "启明创投",
+   "link": "https://www.qimingvc.com/cn/node/7723"
+  },
+  {
+   "fact": "<b>EDP</b>与<b>MET Group</b>签署波兰两座电池储能长期包销协议，合计逾<b>166MW/660MWh</b>——储能收益靠长期合同锁定。",
+   "signal": "储能收益合同化",
+   "importance": "normal",
+   "source": "4C Offshore",
+   "link": "https://eeegr.4coffshore.com/edp-and-met-group-sign-tolling-agreement-for-battery-storage-projects-in-poland-nid33655.html"
+  },
+  {
+   "fact": "<b>Shopee</b>新加坡、马来西亚等站今日执行升级版<b>SIP</b>，受邀卖家可开附属店并同步库存——跨境平台把运营托管做成标配。",
+   "signal": "跨境托管成标配",
+   "importance": "normal",
+   "source": "外贸跨境电商早报",
+   "link": "https://www.hebeiwaimao.com/news/215"
+  },
+  {
+   "fact": "<b>Stacks</b>称需<b>抗量子密钥</b>与常规钱包密钥双签的金库已在测试网运行，审计版主网目标2027年2月——数字资产提前防量子攻击。",
+   "signal": "钱包提前防量子",
+   "importance": "normal",
+   "source": "Crypto.world",
+   "link": "https://crypto.world/daily/2026-12-22"
+  },
+  {
+   "fact": "<b>QQ音乐</b>首页上线互动影游<b>《虚我的男友是顶流》</b>，第一章免费、第二章6元解锁——音乐平台在听歌之外开辟付费内容场景。",
+   "signal": "音乐平台卖剧情",
+   "importance": "normal",
+   "source": "娱乐资本论",
+   "link": "https://wav.pub/e/WPTK_wlcSCN2eyel393sP"
+  },
+  {
+   "fact": "<b>快舟一号甲</b>凌晨在酒泉发射，将<b>微厘空间低轨卫星系统07组</b>两星送入轨道，为北斗提供厘米级增强——低轨导航增强加速组网。",
+   "signal": "北斗增强低轨组网",
+   "importance": "normal",
+   "source": "ITBEAR",
+   "link": "https://m.itbear.com.cn/html/2026-12/1638429.html"
+  },
+  {
+   "fact": "<b>阿里</b>发布开源编码智能体<b>Qwen Code v0.31.0</b>，新增MySQL托管与多聊天渠道适配——开源编码工具向企业部署靠拢。",
+   "signal": "开源编码进企业",
+   "importance": "normal",
+   "source": "VibeCoding",
+   "link": "https://vibecoding.inc/articles/qwen-code-cli-v0-31-0-adds-mysql-support-and-stricter-approval"
+  }
+ ],
+ "deepdive": {
+  "title": "为什么前沿模型开始“分层出售”很重要？",
+  "summary": "同一天，一边把最强模型只给受邀客户，一边同价开放给所有人，竞争从谁更强变成谁能用。",
+  "points": [
+   {
+    "heading": "原理拆解",
+    "body": "能力越强，安全风险与算力成本越高。分层出售先卖给能付费、能共担风险的大客户打磨，再逐步下放；同价开放用规模换份额。"
+   },
+   {
+    "heading": "信息差在哪里",
+    "body": "变量不是跑分，而是准入：谁被邀请、价格如何、何时下放。被挡在门外的企业，可用智能与头部客户拉开代差。"
+   },
+   {
+    "heading": "产业链影响",
+    "body": "芯片设计与软件工程先被重构，云与企业软件争夺分发入口，中小企业更依赖开源与同价开放模型追赶。"
+   }
+  ],
+  "flow": [
+   {
+    "label": "受邀开放",
+    "sub": "Voyager首批伙伴"
+   },
+   {
+    "label": "真实任务打磨",
+    "sub": "芯片与软件工程"
+   },
+   {
+    "label": "定价与扩围",
+    "sub": "准入条件明朗"
+   },
+   {
+    "label": "能力下放",
+    "sub": "公开模型跟进"
+   }
+  ],
+  "compare": {
+   "a": {
+    "title": "此前",
+    "lines": [
+     "发布即全民可用",
+     "跑分定胜负",
+     "价格公开透明"
+    ]
+   },
+   "b": {
+    "title": "之后",
+    "lines": [
+     "最强能力先邀约",
+     "准入定代差",
+     "价格按客户谈"
+    ]
+   }
+  },
+  "takeaway": "核心原理是前沿智能从公共品变成有准入的资产；关键变量是准入、价格与下放节奏；判断方法看谁能用、多少钱、何时普及，三者决定真实代差，而非发布会跑分。"
+ }
+}
