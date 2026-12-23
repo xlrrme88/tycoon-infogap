@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T11:01:18Z",
+ "items": [
+  {
+   "fact": "<b>SpaceX星舰</b>飞船S43北京时间凌晨3时45分被同一发射塔机械臂捕获，与此前回收的助推器完成首次轨道火箭<b>两级全回收</b>，马斯克称两级<b>都将复飞</b>。",
+   "signal": "两级全回收时代",
+   "importance": "high",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/006.htm"
+  },
+  {
+   "fact": "<b>三星电子</b>与<b>SK海力士</b>据报把存储长约最长期限由5年延至<b>7年</b>，科技巨头锁定HBM与DRAM供应至2033年，美光长约亦延至7年。",
+   "signal": "存储长约延至七年",
+   "importance": "high",
+   "source": "IT之家（引首尔经济日报）",
+   "link": "https://www.ithome.com/1/046/402.htm"
+  },
+  {
+   "fact": "<b>上海</b>发布OPC政策，每家AI初创微企每月最高<b>5000元</b>、累计最高<b>5万元</b>词元补贴，社区年奖最高500万元，免申即享、即用即补。",
+   "signal": "政府补贴词元用量",
+   "importance": "high",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/096.htm"
+  },
+  {
+   "fact": "<b>阿里达摩院</b>披露，西湖大学团队用虚拟干细胞模型<b>“启元”</b>筛选的帕金森细胞药<b>ALC01</b>已获FDA临床许可，模型以1900万个细胞数据训练。",
+   "signal": "虚拟细胞走进临床",
+   "importance": "high",
+   "source": "同花顺",
+   "link": "https://news.10jqka.com.cn/20261223/c683176484.shtml"
+  },
+  {
+   "fact": "<b>标普</b>把<b>英伟达</b>长期信用评级由AA下调至<b>AA-</b>、展望负面，理由是高管监督与内控缺陷及出口管制调查，股价当日跌4.6%。",
+   "signal": "治理风险压低评级",
+   "importance": "high",
+   "source": "TradingView（CNBC TV18）",
+   "link": "https://www.tradingview.com/news/cnbctv:0c0f86711094b:0/"
+  },
+  {
+   "fact": "<b>成都先导</b>与<b>辉瑞</b>达成多靶点诱导邻近疗法合作，单项目潜在付款逾<b>2.5亿美元</b>，辉瑞接管临床、生产与商业化，首付款未披露。",
+   "signal": "分子胶平台出海",
+   "importance": "high",
+   "source": "PR Newswire",
+   "link": "https://persportaal.anp.nl/artikel/CSN-231226006/hitgen-enters-into-strategic-multi-target-collaboration-with-pfizer-to-advance-induced-proximity-therapeutics"
+  },
+  {
+   "fact": "<b>京东</b>注资<b>追觅</b>后上线清仓专区，注资金额未披露；追觅股权冻结<b>57条</b>、名义总额约49.51亿元，近八成营收来自海外。",
+   "signal": "渠道巨头纾困品牌",
+   "importance": "high",
+   "source": "同花顺",
+   "link": "https://news.10jqka.com.cn/20261223/c683196368.shtml"
+  },
+  {
+   "fact": "<b>面壁智能</b>发布<b>MiniCPM-o 5.5</b>全模态智能体，MoE总参数<b>350亿</b>、激活约30亿，官方流式评测75.1分，后续将开源。",
+   "signal": "全模态智能体开源",
+   "importance": "high",
+   "source": "节点空间",
+   "link": "https://node-space.space/post/379.html"
+  },
+  {
+   "fact": "<b>蔚来</b>与<b>宁德时代</b>深化合作，<b>大圆柱电池</b>成重点，计划2027年四季度起投产、2028年三元电池全转大圆柱，成本有望降约10%。",
+   "signal": "大圆柱成降本抓手",
+   "importance": "normal",
+   "source": "每日经济新闻",
+   "link": "https://www.nbd.com.cn/articles/2026-12-23/4685267.html"
+  },
+  {
+   "fact": "<b>Circle</b>承诺投入<b>3亿美元</b>与<b>Variational</b>合作，其中1亿美元入股其B轮，Omni衍生品平台将迁至Arc链，预计带入逾2亿美元USDC。",
+   "signal": "稳定币链抢衍生品",
+   "importance": "normal",
+   "source": "Circle",
+   "link": "https://www.circle.com/pressroom/variational-and-circle-announce-strategic-partnership-to-bring-derivatives-trading-to-arc"
+  },
+  {
+   "fact": "<b>Waymo</b>披露全无人商业服务由5城扩至<b>15城</b>，车队逾<b>7000辆</b>，上周完成逾92.5万单，累计全无人里程逾4.2亿英里。",
+   "signal": "无人驾驶规模兑现",
+   "importance": "normal",
+   "source": "Waymo",
+   "link": "https://waymo.com/blog/2026/12/2026-year-in-review/"
+  },
+  {
+   "fact": "<b>Figure</b>开放<b>The Loop</b>设施，<b>400台</b>F.03人形机器人全天候练洗碗，每5分钟上传成败记录，微调后策略OTA下发全舰队。",
+   "signal": "机器人舰队学技能",
+   "importance": "normal",
+   "source": "Deep Tech Post",
+   "link": "https://deeptechpost.com/story/figure-ai-unveils-the-loop-400-humanoids-fleet-scale-real-world-rl"
+  },
+  {
+   "fact": "<b>Viatris</b>非阿片止痛药<b>KLADGLO</b>获FDA批准治中重度急性疼痛，两项III期共<b>989人</b>，预计2027年一季度初在美上市。",
+   "signal": "非阿片止痛扩围",
+   "importance": "normal",
+   "source": "PR Newswire",
+   "link": "https://www.prnewswire.com/news-releases/viatris-receives-fda-approval-of-kladglo-for-adults-with-moderate-to-severe-acute-pain-strengthening-its-leadership-position-in-non-opioid-pain-management-302973990.html"
+  },
+  {
+   "fact": "<b>Perplexity</b>为Computer接入<b>Modal</b>按需云GPU，Max用户可在智能体任务内挂载算力做微调与仿真，按<b>credits</b>计费。",
+   "signal": "算力随任务租用",
+   "importance": "normal",
+   "source": "AICrier",
+   "link": "https://aicrier.com/post/uevvaybnftv12mh41uhm"
+  },
+  {
+   "fact": "<b>VanEck</b>推出代币化货币基金<b>VLTXX</b>，投现金与美国政府证券，最低<b>1000美元</b>、管理费0.20%，瞄准稳定币储备需求。",
+   "signal": "储备资产上链生息",
+   "importance": "normal",
+   "source": "VanEck",
+   "link": "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge"
+  },
+  {
+   "fact": "<b>TikTok Shop</b>美区直邮商家基础保证金今日由1500美元翻倍至<b>3000美元</b>，存量商家须<b>12月28日</b>前补足，逾期撤销直邮权限。",
+   "signal": "跨境直邮门槛抬高",
+   "importance": "normal",
+   "source": "外贸跨境电商早报",
+   "link": "https://www.hebeiwaimao.com/news/216"
+  },
+  {
+   "fact": "<b>Rocket Lab</b>电子号第<b>104次</b>飞行将NASA的<b>LOXSAT</b>送入450公里轨道，开展9个月微重力液氧管理试验，为在轨补给铺路。",
+   "signal": "在轨补给先行验证",
+   "importance": "normal",
+   "source": "GlobeNewswire",
+   "link": "https://www.globenewswire.com/news-release/2026/12/23/3426569/0/en/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-mission-for-eta-space-nasa.html"
+  },
+  {
+   "fact": "<b>Cognition</b>的AI编程智能体<b>Devin</b>登陆iPhone与iPad，云端会话可手机启动、审查合并PR，公司估值达<b>780亿美元</b>。",
+   "signal": "编程智能体上手机",
+   "importance": "normal",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+  },
+  {
+   "fact": "<b>哔哩哔哩</b>《<b>三体短篇集：平行之境</b>》今日11时独播，<b>6个短片</b>围绕冬眠、思想钢印与黑暗森林，近百位创作者参与。",
+   "signal": "科幻IP短篇化",
+   "importance": "normal",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/721.htm"
+  },
+  {
+   "fact": "<b>深港</b>与<b>粤澳</b>跨境数据验证平台接通，覆盖大湾区<b>11城</b>，银行一点接入验证数据，深港平台已促成26亿港元贷款。",
+   "signal": "跨境数据一点验证",
+   "importance": "normal",
+   "source": "香港金融管理局",
+   "link": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261223-4/"
+  }
+ ],
+ "deepdive": {
+  "title": "为什么火箭“两级全回收”很重要？",
+  "summary": "助推器和飞船同一次任务都回到发射塔，火箭从一次性耗材变成可复飞资产，成本结构被改写。",
+  "points": [
+   {
+    "heading": "原理拆解",
+    "body": "过去二级飞船有去无回、助推器多在海上回收；塔架捕获让两级都落回出发地，省去着陆腿与海上打捞，检修后可再次加注起飞。"
+   },
+   {
+    "heading": "信息差在哪里",
+    "body": "关键不在“接住”本身，而在复飞间隔与翻修成本：两级状态、隔热瓦损耗、发动机复用次数，决定单次发射成本能降到什么量级。"
+   },
+   {
+    "heading": "产业链影响",
+    "body": "发射便宜后，星链组网、太空数据中心、在轨补给与深空任务的账都重算；竞争对手被迫跟进可复用设计，卫星制造与地面站需求同步放大。"
+   }
+  ],
+  "flow": [
+   {
+    "label": "助推器回塔",
+    "sub": "发射后约6分半"
+   },
+   {
+    "label": "飞船绕地14圈",
+    "sub": "部署24颗星链V3"
+   },
+   {
+    "label": "飞船回塔",
+    "sub": "北京时间3时45分"
+   },
+   {
+    "label": "两级复飞",
+    "sub": "马斯克称状态良好"
+   }
+  ],
+  "compare": {
+   "a": {
+    "title": "此前",
+    "lines": [
+     "二级飞船有去无回",
+     "助推器海上回收",
+     "每飞一枚新火箭"
+    ]
+   },
+   "b": {
+    "title": "之后",
+    "lines": [
+     "两级同塔回收",
+     "落回出发地检修",
+     "复飞摊薄成本"
+    ]
+   }
+  },
+  "takeaway": "核心原理是把火箭从耗材变资产；关键变量是复飞间隔、翻修成本与两级损耗；判断方法看三件事——多久再飞、修多少钱、能飞几次，三者决定发射成本的真实降幅。"
+ }
+}
