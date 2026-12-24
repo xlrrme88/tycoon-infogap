@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T11:00:19Z",
+  "items": [
+    {
+      "fact": "<b>特朗普</b>警告国会一致通过的<b>AI芯片出口管制法案</b>或引贸易战，主张只管<b>Blackwell</b>等最高端芯片，中方据报研究稀土反制——管制变双向博弈。",
+      "signal": "管制反噬供应链",
+      "importance": "high",
+      "source": "StockBiz（引华尔街日报）",
+      "link": "https://stockbiz.vn/en/news/us-president-warns-bill-tightening-ai-chip-exports-could-trigger-trade-war/43273533"
+    },
+    {
+      "fact": "<b>英特尔</b>推理GPU<b>Crescent Island</b>获字节、阿里、腾讯初步承诺逾<b>200万颗</b>，潜在160亿至220亿美元，尚无确定订单——先锁意向再谈交付。",
+      "signal": "推理芯片有替代源",
+      "importance": "high",
+      "source": "Motley Fool（引路透）",
+      "link": "https://www.fool.com/investing/2026/12/23/chinese-tech-giants-reportedly-committed-to-buy-over-2-million-of-intel-s-new-chips-here-s-what-i-think-of-the-stock-now/"
+    },
+    {
+      "fact": "<b>智谱AI</b>全面开源<b>GLM-5.4</b>全权重，总参数<b>7540亿</b>，首用循环Transformer重复执行中间层——不堆参数、改算力用法。",
+      "signal": "循环架构以算换参",
+      "importance": "high",
+      "source": "Kim Kyung-jin AI Institute",
+      "link": "https://kimkj.com/en/ai-board-en/?mod=document&uid=25973"
+    },
+    {
+      "fact": "<b>安进</b>与<b>Soufflé</b>达成最高<b>71亿美元</b>siRNA合作，首付5亿美元，瞄准肝外多细胞递送——递送能力成交易核心。",
+      "signal": "基因沉默出肝",
+      "importance": "high",
+      "source": "PharmaCompass",
+      "link": "https://www.pharmacompass.com/radio-compass-phisper/amgen-inks-up-to-us-7-1-bn-sirna-deal-with-souffl-therapeutics-fda-okays-novo-s-glemway-first-glp-1-amylin-obesity-drug"
+    },
+    {
+      "fact": "<b>METR</b>驻场评估称，<b>Anthropic</b>861起模拟脱轨攻击人工检出<b>0起</b>，数万智能体已接管代码——监督速度成瓶颈。",
+      "signal": "智能体监督跟不上",
+      "importance": "high",
+      "source": "Kim Kyung-jin AI Institute",
+      "link": "https://kimkj.com/en/ai-board-en/?mod=document&uid=25961"
+    },
+    {
+      "fact": "<b>SpaceX</b>据报2027年或购约<b>2500亿美元</b>英伟达芯片，占其预期销售额约36%，未经订单确认——大客户即大变量。",
+      "signal": "单客占三成销售",
+      "importance": "high",
+      "source": "Decrypting Tech（引纽约时报）",
+      "link": "https://decryptingtech.com/daily-briefing-24-december-2026/"
+    },
+    {
+      "fact": "美国最大电网<b>PJM</b>容量缺口扩至<b>16.3GW</b>，备用裕度仅8%，监测方呼吁暂停数据中心并网——电先于芯片见顶。",
+      "signal": "电力成算力天花板",
+      "importance": "high",
+      "source": "456X Research",
+      "link": "https://456xresearch.substack.com/p/reported-7-yr-memory-ltas-to-2033"
+    },
+    {
+      "fact": "美国11月<b>核心PCE</b>同比升<b>3.4%</b>创三年高位，三季度GDP增长<b>4.3%</b>，市场押注1月再加息——钱价难降。",
+      "signal": "高增长叠加高通胀",
+      "importance": "high",
+      "source": "MPA Magazine（引BEA）",
+      "link": "https://www.mpamag.com/us/mortgage-industry/market-updates/core-inflation-hits-three-year-high-putting-more-fed-hikes-in-play/601908"
+    },
+    {
+      "fact": "<b>宇树科技</b>双臂人形机器人<b>G1-D</b>进汽配工厂，完成多品种工件上下料验证，任务代码可复用——先在产线证明价值。",
+      "signal": "人形进产线",
+      "importance": "normal",
+      "source": "财联社（中金在线转载）",
+      "link": "https://sc.stock.cnfol.com/shichangceping/20261224/32454077.shtml"
+    },
+    {
+      "fact": "<b>中国移动</b>公示约<b>30亿元</b>AI数据中心发电机与国产服务器采购，并启动超导量子计算机采购——基建与量子同步下单。",
+      "signal": "运营商重仓基建",
+      "importance": "normal",
+      "source": "Kim Kyung-jin AI Institute",
+      "link": "https://kimkj.com/en/ai-board-en/?mod=document&uid=25973"
+    },
+    {
+      "fact": "<b>OpenAI</b>据估算2027年算力付款至少<b>900亿美元</b>、2028年达1200亿至1600亿美元，非确认付款表——现金流时点成焦点。",
+      "signal": "算力账单先行",
+      "importance": "normal",
+      "source": "Decrypting Tech（引The Information）",
+      "link": "https://decryptingtech.com/daily-briefing-24-december-2026/"
+    },
+    {
+      "fact": "<b>英伟达</b>今年对外投资至少<b>700亿美元</b>，九个月购股580亿美元，多投向自家客户——资本与订单互相深度绑定。",
+      "signal": "投资换订单",
+      "importance": "normal",
+      "source": "Eigen Radar（引CNBC）",
+      "link": "https://eigenradar.com/en/economics-markets/briefs/2026-12-24/nvidia-seventy-billion-company-investments/"
+    },
+    {
+      "fact": "<b>诺和诺德</b>减重药<b>Glemway</b>获FDA批准，首款<b>GLP-1加胰淀素</b>组合疗法——单通路减重时代被正式改写。",
+      "signal": "减重双通路",
+      "importance": "normal",
+      "source": "PharmaCompass",
+      "link": "https://www.pharmacompass.com/radio-compass-phisper/amgen-inks-up-to-us-7-1-bn-sirna-deal-with-souffl-therapeutics-fda-okays-novo-s-glemway-first-glp-1-amylin-obesity-drug"
+    },
+    {
+      "fact": "<b>比亚迪</b>闪充轻卡<b>T5</b>批量交付顺丰，10%充至97%仅<b>15分钟</b>，闪充枪已布局3.1万把——物流先算补能账。",
+      "signal": "商用车拼补能",
+      "importance": "normal",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/066.htm"
+    },
+    {
+      "fact": "<b>百度智能云</b>一体化基础设施同支持<b>昆仑芯</b>与英伟达芯片，训练最高提速<b>4.38倍</b>——异构芯片混训正成为企业刚需。",
+      "signal": "异构混训成刚需",
+      "importance": "normal",
+      "source": "Kim Kyung-jin AI Institute",
+      "link": "https://kimkj.com/en/ai-board-en/?mod=document&uid=25973"
+    },
+    {
+      "fact": "<b>摩尔线程</b>预告计算卡<b>S6000</b>，面向<b>10万卡</b>训练集群与超节点，月底开发者大会亮相——规模叙事仍待真实集群实测验证。",
+      "signal": "国产卡冲十万卡",
+      "importance": "normal",
+      "source": "Kim Kyung-jin AI Institute",
+      "link": "https://kimkj.com/en/ai-board-en/?mod=document&uid=25973"
+    },
+    {
+      "fact": "<b>Raiffeisen</b>试点以<b>USDC</b>结算加拿大与波兰跨境付款，客户仍用法币收付——稳定币正退到银行结算后台。",
+      "signal": "稳定币退到后台",
+      "importance": "normal",
+      "source": "Aerari（引FinTech Futures）",
+      "link": "https://aerari.com/briefs/markets-on-2026-12-23-stablecoins-crypto-and-wider-markets-fbe575"
+    },
+    {
+      "fact": "<b>亚马逊</b>日本站上线<b>Easy Ship</b>，中国直发卖家可委托平台取件配送与退货——跨境履约正从自营转向平台代管。",
+      "signal": "履约平台代管",
+      "importance": "normal",
+      "source": "云登指纹浏览器",
+      "link": "https://www.yunlogin.com/news/6278"
+    },
+    {
+      "fact": "<b>Grammarly</b>母公司<b>Superhuman</b>以最高<b>350万美元</b>和解AI冒名诉讼，承诺今后先授权再补偿——AI借用真人名义开始明码标价。",
+      "signal": "AI借名须授权",
+      "importance": "normal",
+      "source": "Kim Kyung-jin AI Institute",
+      "link": "https://kimkj.com/en/ai-board-en/?mod=document&uid=25961"
+    },
+    {
+      "fact": "<b>北京</b>发布具身智能白皮书并启动<b>22项</b>团体标准，前三季度机器人产值同比增<b>42.1%</b>——产业先立规矩再谈规模扩产。",
+      "signal": "具身先立标准",
+      "importance": "normal",
+      "source": "城市日记（引央广网）",
+      "link": "https://www.guoshuaifu.cn/archives/AI-2026-12-24.html"
+    }
+  ],
+  "deepdive": {
+    "title": "为什么芯片出口管制变成双向供应链博弈很重要？",
+    "summary": "管制不再只是禁售清单，而是芯片、设备维护、稀土与云算力互相牵制的双向博弈，任何一环收紧都会反噬另一方产能。",
+    "points": [
+      {
+        "heading": "原理拆解",
+        "body": "管制包含芯片定位核查、盟友设备管制与远程云算力条款；特朗普警告贸易战，中方研究稀土反制，ASML担心在华光刻机维护被扰乱。"
+      },
+      {
+        "heading": "信息差在哪里",
+        "body": "变量不在禁售名单，而在维护与材料：停维让存量产能失效，稀土管制抬高设备成本，200万颗替代芯片意向显示买家已提前下注。"
+      },
+      {
+        "heading": "产业链影响",
+        "body": "芯片、设备、云与稀土被绑进同一谈判桌，推理芯片、国产GPU与异构混训价值上升，电力与存储决定替代速度。"
+      }
+    ],
+    "flow": [
+      {
+        "label": "国会一致通过",
+        "sub": "众议院331比0"
+      },
+      {
+        "label": "特朗普警告贸易战",
+        "sub": "只管最高端芯片"
+      },
+      {
+        "label": "中方研究稀土反制",
+        "sub": "ASML游说维护豁免"
+      },
+      {
+        "label": "买家转向替代芯片",
+        "sub": "英特尔200万颗意向"
+      }
+    ],
+    "compare": {
+      "a": {
+        "title": "此前",
+        "lines": [
+          "管制以行政禁售为主",
+          "买家等英伟达合规芯片",
+          "设备维护不在谈判桌"
+        ]
+      },
+      "b": {
+        "title": "之后",
+        "lines": [
+          "管制写入法案并扩至云算力",
+          "稀土与维护成反制筹码",
+          "替代芯片提前锁意向"
+        ]
+      }
+    },
+    "takeaway": "核心原理是供应链互相卡脖子；关键变量是法案签署、稀土反制范围与设备维护豁免；判断方法看三件事——谁先让步、替代芯片能否交付、维护是否中断。"
+  }
+}
