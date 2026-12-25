@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T11:00:30Z",
+  "items": [
+    {
+      "fact": "<b>特朗普</b>确认签署<b>S.6088芯片管制法案</b>、不行使否决权，封堵云端远程算力并引入芯片位置核验，中方警告反制——休战与封锁并行。",
+      "signal": "关税休战技术封锁",
+      "importance": "high",
+      "source": "DropsTab News（引Cryptopolitan）",
+      "link": "https://news.dropstab.com/aggregator/ex3qbhyi-trump-to-sign-sweeping-semiconductor-export-bill-as-beijing-warns-of-countermeasures"
+    },
+    {
+      "fact": "<b>腾讯混元</b>开源<b>Hy4.1 flash</b>，总参数2200亿、每Token仅激活<b>120亿</b>，计算机操作成功率74.9%——便宜先行。",
+      "signal": "小激活大能力",
+      "importance": "high",
+      "source": "金京鎭AI研究所",
+      "link": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=26060"
+    },
+    {
+      "fact": "<b>羲禾科技</b>科创板首日收涨<b>197%</b>、市值约343亿元，硅光集成芯片全球份额约<b>13%</b>——光互联成AI算力刚需。",
+      "signal": "硅光互联上台面",
+      "importance": "high",
+      "source": "AI最前沿",
+      "link": "https://aiforefront.cn/article/cn-huxiu-4916964"
+    },
+    {
+      "fact": "<b>SK海力士</b>2027年分季投入<b>100亿美元</b>设外部管理<b>AI半导体基金</b>，为其年内第二个百亿级AI投资承诺。",
+      "signal": "内存利润变资本",
+      "importance": "high",
+      "source": "VLSI.kr（引DART披露）",
+      "link": "https://www.vlsi.kr/en/sk-hynix-ai-fund-10b-en/"
+    },
+    {
+      "fact": "<b>纽约州</b>将<b>36MW</b>以上数据中心暂停延至2027年底，20MW以上取消税收优惠、2040年<b>70%绿电</b>——选址先算政治账。",
+      "signal": "建机房先过社区关",
+      "importance": "high",
+      "source": "纽约州州长办公室",
+      "link": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law"
+    },
+    {
+      "fact": "<b>荷兰法院</b>叫停<b>Meta智能眼镜</b>销售并禁其录像用于AI训练，每日罚款<b>10万欧元</b>——隐私设计决定能否上架。",
+      "signal": "隐私成硬件门槛",
+      "importance": "high",
+      "source": "KRRO（引路透）",
+      "link": "https://krro.com/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands/"
+    },
+    {
+      "fact": "<b>分子之心MMFold</b>抗体-抗原预测Top-1成功率<b>82.0%</b>登顶，并整合为<b>MoleculeOS</b>——预测开始对接实验。",
+      "signal": "结构预测进湿实验",
+      "importance": "high",
+      "source": "金京鎭AI研究所",
+      "link": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=26060"
+    },
+    {
+      "fact": "<b>亮源新创LightManip-0</b>宣称零样本跨本体操作，双臂任务成功率升至<b>75.1%</b>——换身体不再重采数据。",
+      "signal": "一模型多身体",
+      "importance": "high",
+      "source": "金京鎭AI研究所",
+      "link": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=26060"
+    },
+    {
+      "fact": "<b>源杰科技</b>再获<b>24.6亿元</b>激光器芯片订单，一个多月三单合计<b>59.84亿元</b>——产能爬坡与交付节奏成交付变量。",
+      "signal": "光源订单排队",
+      "importance": "normal",
+      "source": "金京鎭AI研究所",
+      "link": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=26060"
+    },
+    {
+      "fact": "<b>字节跳动豆包工作</b>整合短剧、营销、金融、游戏等<b>五大工作台</b>，对话即可生成专属流程——办公入口争夺战升级。",
+      "signal": "提示词变工作台",
+      "importance": "normal",
+      "source": "金京鎭AI研究所",
+      "link": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=26060"
+    },
+    {
+      "fact": "<b>江苏分布式光储</b>告别强制配储与固定峰谷套利，2030年装机目标<b>1.2亿千瓦</b>——收益改由电力市场交易决定。",
+      "signal": "光储靠运营赚钱",
+      "importance": "normal",
+      "source": "新华电讯（引碳索新能）",
+      "link": "http://www.xhtelecom.cn/caishang/140677.html"
+    },
+    {
+      "fact": "<b>南京大学与华为</b>称智能体从零写出<b>EDA工具</b>、14项测试超越商用流程，论文<b>未经同行评审</b>——先看独立复现结果。",
+      "signal": "智能体写设计工具",
+      "importance": "normal",
+      "source": "金京鎭AI研究所",
+      "link": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=26060"
+    },
+    {
+      "fact": "<b>潞晨科技</b>在昇腾48卡集群打通世界模型训练，自测单样本成本降约<b>65%</b>——国产算力竞争开始拼软件栈与生态。",
+      "signal": "国产卡降训练成本",
+      "importance": "normal",
+      "source": "金京鎭AI研究所",
+      "link": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=26060"
+    },
+    {
+      "fact": "<b>Palo Alto Networks</b>拟购<b>Terra Security</b>，以AI智能体持续攻击自家系统找漏洞，报道价约<b>5.5亿美元</b>。",
+      "signal": "攻防都用智能体",
+      "importance": "normal",
+      "source": "SecurityReview",
+      "link": "https://securityreview.com/news/palo-alto-networks-to-buy-terra-security-adding-continuous-ai-attack-testing-to"
+    },
+    {
+      "fact": "<b>央行与证监会</b>共议优化汇金类<b>“平准基金”</b>功能，12月25日开展<b>2000亿元MLF</b>——稳市机制建设重于口号。",
+      "signal": "稳市工具再强化",
+      "importance": "normal",
+      "source": "金融界",
+      "link": "https://m.jrj.com.cn/madapter/finance/2026/12/25083959642280.shtml"
+    },
+    {
+      "fact": "<b>商务部</b>称以旧换新带动销售超<b>2.4万亿元</b>、惠及超3亿人次，2027年优化机制并加快推广<b>智能产品</b>推广应用。",
+      "signal": "补贴转向智能产品",
+      "importance": "normal",
+      "source": "国务院新闻办公室（引新华社）",
+      "link": "http://english.scio.gov.cn/pressroom/2026-12/25/content_118827511.html"
+    },
+    {
+      "fact": "<b>DTCC</b>可代币化证券增至<b>100只以上</b>，日本央行测试区块链结算——代币化正从试点走向主流清算基础设施。",
+      "signal": "代币化进清算层",
+      "importance": "normal",
+      "source": "01 Capital",
+      "link": "https://www.01capital.co.uk/insights/tokenization-rails-broaden-as-bitcoin-rebounds-into-holiday-thin-liquidity-2026-12-25"
+    },
+    {
+      "fact": "<b>Compass Pathways</b>的<b>COMP360</b>获FDA优先审评，目标日期<b>2027年7月4日</b>——批准后还要过DEA关。",
+      "signal": "迷幻药进审评通道",
+      "importance": "normal",
+      "source": "Zacks",
+      "link": "https://www.zacks.com/stock/news/3050139/compass-pathways-comp360-nda-wins-fda-acceptance-for-priority-review"
+    },
+    {
+      "fact": "<b>行之途智能</b>融资超<b>6000万元</b>，社区配送日均18万单、锁定2027年约<b>3亿元订单</b>——先有复购订单再扩产扩线。",
+      "signal": "配送机器人有订单",
+      "importance": "normal",
+      "source": "金京鎭AI研究所",
+      "link": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=26060"
+    },
+    {
+      "fact": "<b>中国移动CIS-RAN</b>在基站内嵌国产算力芯片，已用于机器人创新中心——<b>通算智一体</b>把算力搬到网络边缘侧。",
+      "signal": "基站替机器人算",
+      "importance": "normal",
+      "source": "金京鎭AI研究所",
+      "link": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=26060"
+    }
+  ],
+  "deepdive": {
+    "title": "为什么芯片管制从“禁售”升级为“全链条封堵”很重要？",
+    "summary": "S.6088把管制从卖不卖芯片，扩到云端借算力、芯片去向核验、盟友设备与模型蒸馏，绕行成本被系统性抬高。",
+    "points": [
+      {
+        "heading": "原理拆解",
+        "body": "法案合并五项提案：国会监督出口许可、封堵海外云数据中心远程调用、芯片位置核验防走私、要求荷兰日本等盟友对等管制设备、惩治未经授权蒸馏美国闭源模型；民事罚款倍数翻倍，追诉时效由5年延至10年。"
+      },
+      {
+        "heading": "信息差在哪里",
+        "body": "中美关税休战延长至2027年7月10日，容易被读成全面缓和；但同一周特朗普确认签署S.6088，说明一般贸易与尖端技术被分而治之。看信号要分开看关税表和管制清单。"
+      },
+      {
+        "heading": "产业链影响",
+        "body": "云厂商的海外算力租赁、光模块与激光器订单、EDA与国产加速器的适配投入都会被重新定价；合规从查客户名单，变成查股权结构、最终用途与算力实际使用者。"
+      }
+    ],
+    "flow": [
+      {
+        "label": "国会一致通过",
+        "sub": "参议院全票、众议院331比0"
+      },
+      {
+        "label": "特朗普转态签署",
+        "sub": "由警告贸易战改为不行使否决权"
+      },
+      {
+        "label": "中方警告反制",
+        "sub": "外交部与贸促会表态，稀土评估据报进行"
+      },
+      {
+        "label": "细则落地待看",
+        "sub": "云算力规则与位置核验的执行口径"
+      }
+    ],
+    "compare": {
+      "a": {
+        "title": "此前",
+        "lines": [
+          "管制以禁售高端芯片为主",
+          "借道云端算力存在灰色空间",
+          "盟友设备管制靠个案协调"
+        ]
+      },
+      "b": {
+        "title": "之后",
+        "lines": [
+          "云端远程调用被纳入封堵",
+          "芯片位置核验与罚款翻倍",
+          "盟友对等管制写进法律框架"
+        ]
+      }
+    },
+    "takeaway": "收藏要点：判断管制强度不看口号，看三件事——管的对象从货物扩到服务没有、核验手段是否可执行、盟友是否被法律绑定；三者齐备，绕行成本才会真正上升，替代供应链的订单才有持续性。"
+  }
+}
