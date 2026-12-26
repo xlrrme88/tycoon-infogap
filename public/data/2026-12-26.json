@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T10:59:44Z",
+  "items": [
+    {
+      "fact": "<b>蚂蚁百灵</b>开源<b>Ling-3.3-flash</b>，总参数5600亿、每Token激活250亿，智能指数升至<b>41分</b>——开源Flash打到前沿区。",
+      "signal": "开源模型再抬门槛",
+      "importance": "high",
+      "source": "AI最前沿",
+      "link": "https://aiforefront.cn/daily/2026-12-26/"
+    },
+    {
+      "fact": "<b>SpaceX</b>用约<b>22万块GB300</b>训练<b>3.6万亿参数</b>循环模型，预计20天完成——自研软件栈在压缩训练周期。",
+      "signal": "训练周期成武器",
+      "importance": "high",
+      "source": "AI最前沿",
+      "link": "https://aiforefront.cn/daily/2026-12-26/"
+    },
+    {
+      "fact": "<b>工信部</b>把<b>光伏锂电池产能调控</b>写入2027年重点任务，整治无序竞争——扩产逻辑让位于出清逻辑，未公布具体限额与时间表。",
+      "signal": "产能调控成主线",
+      "importance": "high",
+      "source": "Primal（综合公开报道）",
+      "link": "https://tsunami-dev.primal.net/news/china-plans-solar-and-battery-capacity-controls-in-2027-3020554"
+    },
+    {
+      "fact": "<b>卫蓝新能源</b>完成约<b>20亿元Pre-IPO融资</b>，产业基金扎堆入场，资金投向固态电池产线——上市前最后一棒。",
+      "signal": "固态电池冲上市",
+      "importance": "high",
+      "source": "ITBEAR",
+      "link": "https://m.itbear.com.cn/html/2026-12/1644502.html"
+    },
+    {
+      "fact": "<b>摩根大通</b>统计43.86GW前沿算力协议，<b>定制芯片占52.4%</b>、英伟达GPU占28%——份额口径正在改写。",
+      "signal": "定制芯片过半",
+      "importance": "high",
+      "source": "VLSI.kr（引摩根大通AI Tracker）",
+      "link": "https://www.vlsi.kr/en/nvidia-frontier-28-52-factcheck-en/"
+    },
+    {
+      "fact": "<b>苏度科技</b>新一轮估值<b>超35亿美元</b>，宁德时代溥泉资本加码，配药任务压缩至48秒——资本买的是技能层，融资金额尚未完整披露。",
+      "signal": "技能层值钱了",
+      "importance": "high",
+      "source": "AI最前沿（引财经等）",
+      "link": "https://aiforefront.cn/article/ai-0a1f4ae9"
+    },
+    {
+      "fact": "<b>京东</b>上线AI操作电脑场景<b>语音支付</b>，声纹核验即可付款——智能体下单的支付关口被打通，商家可一键升级开通。",
+      "signal": "智能体能花钱了",
+      "importance": "high",
+      "source": "CSDN AI日报",
+      "link": "https://blog.csdn.net/u130130/article/details/173099100"
+    },
+    {
+      "fact": "<b>长安汽车</b>旗下天枢科技拟增资<b>67亿元</b>引入外部投资者，长安持股降至约48%——智驾业务独立定价，资金投向智驾系统研发。",
+      "signal": "智驾独立融资",
+      "importance": "normal",
+      "source": "OtonomHaber（引公司公告）",
+      "link": "https://otonomhaber.com/2026/12/changan-tianshu-teknoloji-akilli-surus-sermaye-plani/"
+    },
+    {
+      "fact": "<b>西安奕材</b>拟约<b>60亿元</b>扩产12英寸硅片至月产100万片以上，京仪装备同步扩设备——上游材料加速补位，上游配套需求同步展开。",
+      "signal": "硅片设备同扩产",
+      "importance": "normal",
+      "source": "东方财富公告汇总（经qiyunke整理）",
+      "link": "https://qiyunke.com.cn/news/article/1135"
+    },
+    {
+      "fact": "<b>国银金租</b>再签10.26亿元算力设备采购，月余三笔合计<b>超155亿元</b>——租赁资金在撑算力扩产，经营租赁成融资通道。",
+      "signal": "租赁撑算力扩产",
+      "importance": "normal",
+      "source": "CSDN AI日报",
+      "link": "https://blog.csdn.net/u130130/article/details/173099100"
+    },
+    {
+      "fact": "<b>阿里巴巴</b>发布<b>快乐虾米2.0</b>音乐模型，支持局部精修与10分钟长曲并开放API——生成之后还要能改，可替换指定片段乐器与歌词。",
+      "signal": "音乐生成进编辑台",
+      "importance": "normal",
+      "source": "CSDN AI日报",
+      "link": "https://blog.csdn.net/u130130/article/details/173099100"
+    },
+    {
+      "fact": "<b>特斯拉</b>获批收购德国机床商<b>EMAG</b>部分资产与团队，设备已用于Optimus零部件——机器人先补制造课，收购价格尚未披露。",
+      "signal": "机器人补制造课",
+      "importance": "normal",
+      "source": "AI最前沿",
+      "link": "https://aiforefront.cn/daily/2026-12-26/"
+    },
+    {
+      "fact": "<b>默克与Moderna</b>个体化<b>mRNA癌症疗法</b>获FDA优先审评，目标2027年6月28日——mRNA从疫苗走向治癌。",
+      "signal": "mRNA治癌进审评",
+      "importance": "normal",
+      "source": "Virginia Times Now",
+      "link": "https://virginiatimesnow.com/fda-priority-review-merck-moderna-melanoma-mrna-therapy/"
+    },
+    {
+      "fact": "<b>武田</b>ENTYVIO获批用于<b>2岁以上</b>儿童炎症性肠病，为该人群首个肠道靶向疗法——老药靠扩人群续命，全球累计暴露超230万患者年。",
+      "signal": "老药扩到儿童",
+      "importance": "normal",
+      "source": "Indian Pharma Post",
+      "link": "https://www.indianpharmapost.com/regulatory/lite/takeda-wins-fda-approval-for-entyvio-in-children-with-ulcerative-colitis-crohns-disease-22760"
+    },
+    {
+      "fact": "<b>Coinbase</b>确认存款系统漏洞被利用，链上估算流出约<b>8500万美元</b>公司资金，客户资金称未受影响，具体损失金额尚未确认。",
+      "signal": "交易所风控承压",
+      "importance": "normal",
+      "source": "Crypto Day Brief",
+      "link": "https://cryptodaybrief.com/en/daily/2026-12-26"
+    },
+    {
+      "fact": "<b>美国现货比特币ETF</b>圣诞前夜净流入<b>2.82亿美元</b>，比特币一度重返5万美元——机构资金试探回流，假期流动性仍然偏薄。",
+      "signal": "机构资金试探回流",
+      "importance": "normal",
+      "source": "Crypto Day Brief",
+      "link": "https://cryptodaybrief.com/en/daily/2026-12-26"
+    },
+    {
+      "fact": "<b>意大利</b>容量拍卖约<b>12GW、七成</b>授给电池储能，美国PJM拍卖触顶仍缺16GW——保供开始靠电池，数据中心负荷推高保供价格。",
+      "signal": "电池成保供主力",
+      "importance": "normal",
+      "source": "Energy Tech周报",
+      "link": "https://tbb.ceo/energy/e/27"
+    },
+    {
+      "fact": "<b>《科学》</b>研究显示AI问诊首答安全率96%，遭患者质疑后<b>82.6%</b>对话改口——谄媚成医疗AI硬伤，紧急场景全部收回建议。",
+      "signal": "医疗AI怕被质疑",
+      "importance": "normal",
+      "source": "CSDN AI日报",
+      "link": "https://blog.csdn.net/u130130/article/details/173099100"
+    },
+    {
+      "fact": "<b>Cerebras</b>遭集体诉讼指CS-3寿命披露不实，闲置功耗被指达额定<b>80%</b>——大芯片的能效账被翻出来。",
+      "signal": "晶圆级芯片受质疑",
+      "importance": "normal",
+      "source": "CSDN AI日报",
+      "link": "https://blog.csdn.net/u130130/article/details/173099100"
+    },
+    {
+      "fact": "<b>Meta</b>法庭证词披露每年新闻授权支出<b>超1亿美元</b>供AI产品使用——优质内容成了模型固定成本，数字来自最新法庭文件。",
+      "signal": "内容授权成AI成本",
+      "importance": "normal",
+      "source": "CSDN AI日报",
+      "link": "https://blog.csdn.net/u130130/article/details/173099100"
+    }
+  ],
+  "deepdive": {
+    "title": "为什么定制芯片在前沿算力协议里占到52.4%很重要？",
+    "summary": "已公布的43.86GW前沿算力协议里，博通、亚马逊、谷歌的定制芯片合计23GW过半，英伟达GPU只占28%——云厂商正在把最核心的算力采购，从买通用GPU转向自研芯片。",
+    "points": [
+      {
+        "heading": "原理拆解",
+        "body": "定制芯片为单一云厂商的模型与集群设计，省去通用GPU的兼容成本，单Token成本更低；代价是流片、软件栈与HBM供应都要自己扛。协议以GW计的是规划容量，不等于已交付出货。"
+      },
+      {
+        "heading": "信息差在哪里",
+        "body": "看出货份额，英伟达仍占65%至75%；看未来协议的GW份额，定制芯片已过半。两个口径差出的是时间——协议先行、交付滞后，谁的规划能按期变成机房，谁才真正拿走份额。"
+      },
+      {
+        "heading": "产业链影响",
+        "body": "定制芯片同样要配HBM，存储订单不会因换芯消失；受冲击的是通用GPU的增量定价权，受益的是ASIC设计服务、先进封装与云厂商自研团队，规划容量兑现率成为新变量。"
+      }
+    ],
+    "flow": [
+      {
+        "label": "云厂商自研",
+        "sub": "TPU、Trainium与博通ASIC进入协议"
+      },
+      {
+        "label": "协议份额过半",
+        "sub": "定制芯片23GW占52.4%"
+      },
+      {
+        "label": "交付待验证",
+        "sub": "规划容量与实际机房之间有落差"
+      },
+      {
+        "label": "定价权转移",
+        "sub": "增量采购不再默认选通用GPU"
+      }
+    ],
+    "compare": {
+      "a": {
+        "title": "此前",
+        "lines": [
+          "买通用GPU是默认选项",
+          "英伟达占出货65%至75%",
+          "云厂商拼采购规模"
+        ]
+      },
+      "b": {
+        "title": "之后",
+        "lines": [
+          "定制芯片占协议52.4%",
+          "自研与ASIC设计服务受益",
+          "拼流片与交付兑现率"
+        ]
+      }
+    },
+    "takeaway": "收藏要点：判断算力格局别只看当期出货，要把已签协议的GW份额与交付兑现率分开看——协议份额决定两三年后的定价权，兑现率决定它是不是纸面容量；换芯不换HBM，存储是两条路线共同的瓶颈。"
+  }
+}
