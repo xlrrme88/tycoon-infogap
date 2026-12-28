@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T11:00:00Z",
+  "items": [
+    {
+      "fact": "<b>全国人大常委会</b>12月28日起一审<b>人工智能法草案</b>，中国首部AI专门法进入立法程序，文本待审议后公开征求意见——部门规章将升级为法律框架。",
+      "signal": "AI立法提速",
+      "importance": "high",
+      "source": "The Observatory（引新华社）",
+      "link": "https://observatory.mgorsky.net/archive/797/"
+    },
+    {
+      "fact": "<b>英特尔</b>被曝获字节、阿里、腾讯逾<b>200万颗</b>Crescent Island推理芯片初步承诺，潜在价值逾<b>200亿美元</b>，尚无正式订单（待核实）。",
+      "signal": "推理芯片补位",
+      "importance": "high",
+      "source": "Chip Dispatch（引路透）",
+      "link": "https://chipdispatch.com/articles/intel-courts-bytedance-alibaba-and-tencent-with-2-million-ai-chips"
+    },
+    {
+      "fact": "<b>云顶新耀</b>独家引进神州细胞<b>SCT650C</b>大中华区权益，首付<b>2.2亿元</b>、里程碑最高41.6亿元——国产自免创新药授权再提价。",
+      "signal": "自免药授权加码",
+      "importance": "high",
+      "source": "证券时报网",
+      "link": "https://www.stcn.com/article/detail/4397934.html"
+    },
+    {
+      "fact": "<b>小鹏</b>推出芯片子公司极睿智芯，携<b>750 TOPS</b>图灵芯片与斯年智驾、均联智行开发重卡<b>L4</b>方案——自研芯片开始对外卖。",
+      "signal": "车芯对外供货",
+      "importance": "high",
+      "source": "Chip Dispatch",
+      "link": "https://chipdispatch.com/articles/xpeng-s-turing-chip-heads-into-heavy-trucks-via-three-way-deal"
+    },
+    {
+      "fact": "<b>Databricks</b>完成<b>40亿美元</b>融资、估值<b>2360亿美元</b>，并开源Unity Ontology语义层——智能体竞争下沉到数据本体。",
+      "signal": "数据本体开源",
+      "importance": "high",
+      "source": "Fobi Frontline",
+      "link": "https://www.fobi.com/longevity/frontline/2026-12-28"
+    },
+    {
+      "fact": "<b>维斯塔斯</b>新增<b>860兆瓦</b>美国风机订单，四季度接单回升、股价收涨<b>1.75%</b>——美国市场仍是风电增量主仓。",
+      "signal": "风电订单回补",
+      "importance": "normal",
+      "source": "Fobi Frontline",
+      "link": "https://www.fobi.com/longevity/frontline/2026-12-28"
+    },
+    {
+      "fact": "<b>Perplexity</b>向订阅用户免费开放<b>DeepSeek V4.1 Flash</b>与Amazon Ergo 1.0编排权限至<b>1月31日</b>，以免费token换使用量。",
+      "signal": "免费额度抢量",
+      "importance": "normal",
+      "source": "AGI狂热分子的每日AI观察",
+      "link": "https://www.diosapp.com.cn/ai%E6%97%A5%E6%8A%A5-2-5%E7%93%A6%E8%B7%91%E9%80%9A%E5%A4%A7%E6%A8%A1%E5%9E%8B-7%E4%B8%87%E5%8F%B0%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8A%A2%E6%BB%A9%E7%89%A9%E7%90%86ai/"
+    },
+    {
+      "fact": "<b>Hyperliquid</b>上线Stripe、Kraken、Kalshi的<b>IPO前合成敞口</b>交易，卖的是衍生品而非股份——未上市资产开始链上定价。",
+      "signal": "未上市资产上链",
+      "importance": "normal",
+      "source": "Fobi Frontline",
+      "link": "https://www.fobi.com/longevity/frontline/2026-12-28"
+    },
+    {
+      "fact": "<b>加州大学圣克鲁斯分校</b>在英特尔Loihi 2上以<b>2.5瓦</b>跑出每秒<b>100词元</b>，能耗比GPU低96%以上——推理开始离开机房。",
+      "signal": "端侧推理破局",
+      "importance": "high",
+      "source": "AGI狂热分子的每日AI观察",
+      "link": "https://www.diosapp.com.cn/ai%E6%97%A5%E6%8A%A5-2-5%E7%93%A6%E8%B7%91%E9%80%9A%E5%A4%A1%E6%A8%A1%E5%9E%8B-7%E4%B8%87%E5%8F%B0%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8A%A2%E6%BB%A9%E7%89%A9%E7%90%86ai/"
+    },
+    {
+      "fact": "<b>纽约州</b>签署数据中心严法，<b>36兆瓦</b>以上设施须听证并按每兆瓦出资至少<b>100万美元</b>——算力成本新增社区账。",
+      "signal": "算力合规计价",
+      "importance": "high",
+      "source": "AGI狂热分子的每日AI观察",
+      "link": "https://www.diosapp.com.cn/ai%E6%97%A5%E6%8A%A5-2-5%E7%93%A6%E8%B7%91%E9%80%9A%E5%A4%A1%E6%A8%A1%E5%9E%8B-7%E4%B8%87%E5%8F%B0%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8A%A2%E6%BB%A9%E7%89%A9%E7%90%86ai/"
+    },
+    {
+      "fact": "<b>甲骨文</b>AI云集齐<b>五种芯片架构</b>，含英伟达、谷歌TPU与Cerebras，TPU计划<b>2027年</b>上线——云厂商不再押注单一硅。",
+      "signal": "多云芯架构",
+      "importance": "normal",
+      "source": "The CODEW",
+      "link": "https://www.thecodew.com/2026/12/daily-tech-briefing-december-28-2026.html"
+    },
+    {
+      "fact": "<b>东京大学</b>IntMOSAIC无TSV堆叠实测<b>6.4Gb/s</b>、每比特<b>1.1皮焦</b>，仿真带宽3.1TB/s——HBM的成本结构或被改写。",
+      "signal": "内存堆叠降本",
+      "importance": "normal",
+      "source": "The CODEW",
+      "link": "https://www.thecodew.com/2026/12/daily-tech-briefing-december-28-2026.html"
+    },
+    {
+      "fact": "<b>MirroS</b>三轮累计融资超<b>1亿美元</b>，其EmbodiVerse基准让GPT-6.2 Astra百项任务仅完成<b>47.0%</b>——物理智能先缺一把尺。",
+      "signal": "具身基准立尺",
+      "importance": "normal",
+      "source": "36氪（经The Observatory）",
+      "link": "https://observatory.mgorsky.net/archive/797/"
+    },
+    {
+      "fact": "<b>央视</b>12月28日发布“央智闻”“央财通”“央智搜”<b>传媒智能体矩阵</b>，新闻财经搜索三大高时效场景先行公测。",
+      "signal": "传媒智能体落地",
+      "importance": "normal",
+      "source": "AGI狂热分子的每日AI观察",
+      "link": "https://www.diosapp.com.cn/ai%E6%97%A5%E6%8A%A5-2-5%E7%93%A6%E8%B7%91%E9%80%9A%E5%A4%A1%E6%A8%A1%E5%9E%8B-7%E4%B8%87%E5%8F%B0%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8A%A2%E6%BB%A9%E7%89%A9%E7%90%86ai/"
+    },
+    {
+      "fact": "<b>TikTok Shop</b>美区直邮保证金升至<b>3000美元</b>，新加坡站新佣金表默认<b>11.99%</b>同日生效——跨境卖家现金流先被重定价。",
+      "signal": "平台合规涨价",
+      "importance": "normal",
+      "source": "外贸跨境电商早报",
+      "link": "https://www.hebeiwaimao.com/news/221"
+    },
+    {
+      "fact": "<b>宁波</b>1—11月出口<b>1.02万亿元</b>，成中国第4座出口破万亿城市；前11月规上工业利润增<b>14.8%</b>，外需仍撑增长。",
+      "signal": "出口城市扩容",
+      "importance": "normal",
+      "source": "宁波日报（经外贸跨境电商早报）",
+      "link": "https://www.hebeiwaimao.com/news/221"
+    },
+    {
+      "fact": "<b>易如精智</b>完成数千万元<b>Pre-A轮</b>，穿刺手术机器人完成<b>148例</b>注册临床并申报，预计2027年一季度拿证。",
+      "signal": "手术机器人拿证",
+      "importance": "normal",
+      "source": "投资界",
+      "link": "https://news.pedaily.cn/202612/573762.shtml"
+    },
+    {
+      "fact": "<b>SK海力士</b>批准约<b>100亿美元</b>AI与半导体基金，把HBM红利转为产业链投资——存储厂商开始买未来产能。",
+      "signal": "存储红利再投资",
+      "importance": "normal",
+      "source": "The CODEW",
+      "link": "https://www.thecodew.com/2026/12/the-newsroom-december-28-2026.html"
+    },
+    {
+      "fact": "<b>IBM Quantum</b>发布<b>QDMI 1.2.0</b>接口，收紧硬件与外部工具接缝——量子竞争先在软件接口层定标准。",
+      "signal": "量子接口定标",
+      "importance": "normal",
+      "source": "Fobi Frontline",
+      "link": "https://www.fobi.com/longevity/frontline/2026-12-28"
+    },
+    {
+      "fact": "<b>上海农商银行</b>已为超<b>300家</b>AI企业授信超<b>400亿元</b>，算力贷覆盖智算中心到模型层——银行开始按算力链放贷。",
+      "signal": "算力金融扩围",
+      "importance": "normal",
+      "source": "经济观察网（同花顺转载）",
+      "link": "https://news.10jqka.com.cn/20261228/c683311506.shtml"
+    }
+  ],
+  "deepdive": {
+    "title": "为什么2.5瓦端侧推理很重要？",
+    "summary": "大模型推理第一次在2.5瓦功耗下跑出每秒100词元，能力的位置从机房挪回设备，成本与隐私的账要重算。",
+    "points": [
+      {
+        "heading": "原理拆解",
+        "body": "传统模型每生成一个词元都要做与参数量同量级的矩阵乘法。加州大学圣克鲁斯分校团队绕开矩阵乘法，用神经形态计算替代，并压缩存储与芯片间的数据搬运，再部署到英特尔Loihi 2上，3.7亿至27亿参数三档模型实现2.5瓦、每秒100词元。"
+      },
+      {
+        "heading": "信息差在哪里",
+        "body": "市场盯的是云端算力与参数规模，真正的变量是推理发生的位置：高频低价值任务一旦能在耳机、手表、手机本地完成，云端token需求结构、隐私合规成本与专用芯片软件栈的先发优势都会被重新定价，而这在云厂商的资本开支表里看不见。"
+      },
+      {
+        "heading": "产业链影响",
+        "body": "端侧协处理器先行、云端大模型兜底的混合架构会成为默认：神经形态与低功耗推理芯片、端侧模型压缩工具链、离线优先的应用设计受益；纯靠云端调用量计价的中间层，则要面对任务被本地截流的压力。"
+      }
+    ],
+    "flow": [
+      {
+        "label": "云端推理",
+        "sub": "词元在机房生成"
+      },
+      {
+        "label": "绕开矩阵乘法",
+        "sub": "神经形态计算替代"
+      },
+      {
+        "label": "2.5瓦跑通",
+        "sub": "每秒100词元"
+      },
+      {
+        "label": "端云混合",
+        "sub": "本地截流高频任务"
+      }
+    ],
+    "compare": {
+      "a": {
+        "title": "此前",
+        "lines": [
+          "推理全在云端机房",
+          "能耗随调用量线性涨",
+          "数据必须出设备"
+        ]
+      },
+      "b": {
+        "title": "之后",
+        "lines": [
+          "高频任务本地完成",
+          "2.5瓦跑出百词元",
+          "隐私与延迟同时改善"
+        ]
+      }
+    },
+    "takeaway": "核心原理是用计算方式换能耗、把推理搬回设备，关键变量是单位词元能耗与可本地完成的任务占比，判断方法看真实设备上的延迟、功耗与任务覆盖，而非只看参数规模。"
+  }
+}
