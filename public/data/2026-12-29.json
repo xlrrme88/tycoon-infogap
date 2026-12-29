@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T11:00:00Z",
+  "items": [
+    {
+      "fact": "<b>摩尔线程</b>发布旗舰GPU <b>MTT S6000</b>，算力达上一代<b>3倍</b>、显存144GB，并亮出十万卡集群——但新品尚无销售收入。",
+      "signal": "国产GPU系统战",
+      "importance": "high",
+      "source": "TechNode",
+      "link": "https://technode.com/2026/12/29/moore-threads-unveils-new-ai-training-and-inference-chips-alongside-100000-gpu-cluster/"
+    },
+    {
+      "fact": "<b>蚂蚁灵波</b>完成<b>60亿元A轮</b>融资，20余家机构参投，押注具身基础模型与机器人“通用大脑”商业化，成立仅两年便拿到具身赛道大额融资。",
+      "signal": "具身大脑吸金",
+      "importance": "high",
+      "source": "界面新闻（经EigenInfo）",
+      "link": "https://news.eigeninfo.com/venture/p/ef52ccfd-a189-4cca-b8be-78ddce07bc5c"
+    },
+    {
+      "fact": "<b>上海</b>发布“<b>模塑申城</b>”方案，目标2028年AI产业规模超<b>8500亿元</b>——城市竞争先给智能经济定盘子，智能经济成为城市产业主线。",
+      "signal": "城市AI定规模",
+      "importance": "high",
+      "source": "界面新闻（经EigenInfo）",
+      "link": "https://news.eigeninfo.com/venture/p/ef52ccfd-a189-4cca-b8be-78ddce07bc5c"
+    },
+    {
+      "fact": "<b>Compass Pathways</b>的<b>COMP360</b>获FDA受理并进入<b>优先审评</b>，难治性抑郁或迎首款经典迷幻药疗法。",
+      "signal": "迷幻药进审评",
+      "importance": "high",
+      "source": "Indian Pharma Post",
+      "link": "https://www.indianpharmapost.com/regulatory/lite/compass-pathways-wins-fda-acceptance-for-psychedelic-depression-drug-and-secures-priority-review-22783"
+    },
+    {
+      "fact": "<b>AWS</b>预览托管<b>OpenAI智能体</b>服务，Codex框架在云端权限内运行——企业买的不再是模型而是受控执行。",
+      "signal": "智能体托管化",
+      "importance": "high",
+      "source": "QualifiedPOC.ai",
+      "link": "https://qualifiedpoc.ai/research/en/daily-enterprise-tech-brief-29-december-2026"
+    },
+    {
+      "fact": "<b>海博思创</b>签约德国两大独立储能项目，总容量<b>7GWh</b>并包揽设计建设集成——储能出海从卖设备变交电站，整站集成能力成出海门槛。",
+      "signal": "储能出海放大单",
+      "importance": "high",
+      "source": "启明创投",
+      "link": "https://www.qimingvc.com/en/node/7726"
+    },
+    {
+      "fact": "<b>关税税则委员会</b>宣布2027年对<b>936项商品</b>降关税，燃料电池零部件、矿产与医疗产品在列，1月1日生效。",
+      "signal": "关税定向降本",
+      "importance": "normal",
+      "source": "金融界",
+      "link": "https://m.jrj.com.cn/madapter/finance/2026/12/29082359686555.shtml"
+    },
+    {
+      "fact": "<b>SK海力士</b>启动3D堆叠DRAM“<b>sHBM</b>”研发并装入实验设备——HBM之后，内存厂商先抢下一代堆叠路线。",
+      "signal": "内存堆叠再战",
+      "importance": "high",
+      "source": "金京鎭AI研究所",
+      "link": "https://kimkj.com/en/daily-briefing-en/?mod=document&uid=26459"
+    },
+    {
+      "fact": "<b>诺瓦聚变</b>“诺瓦一号”首次<b>等离子体点亮</b>，进入物理实验阶段——小型化聚变从图纸走进参数表，小型化分布式路线迈出第一步。",
+      "signal": "聚变进实验期",
+      "importance": "normal",
+      "source": "界面新闻（经EigenInfo）",
+      "link": "https://news.eigeninfo.com/venture/p/ef52ccfd-a189-4cca-b8be-78ddce07bc5c"
+    },
+    {
+      "fact": "<b>优必选</b>中标长三角群体智能核心标段，规模约<b>2.44亿元</b>——机器人订单从单机演示转向整场部署，设备采购与安装一并打包。",
+      "signal": "群体智能下单",
+      "importance": "normal",
+      "source": "界面新闻（经EigenInfo）",
+      "link": "https://news.eigeninfo.com/venture/p/ef52ccfd-a189-4cca-b8be-78ddce07bc5c"
+    },
+    {
+      "fact": "<b>强生TECVAYLI</b>获FDA批准用于更早线骨髓瘤，三期试验生存获益显著——双抗疗法继续向前线推进，治疗窗口继续向前推移。",
+      "signal": "双抗前移治疗线",
+      "importance": "normal",
+      "source": "Medical Update Online",
+      "link": "https://medicalupdateonline.com/2026/12/us-green-light-for-tecvayli-monotherapy-in-earlier-line-multiple-myeloma-johnson-johnson/"
+    },
+    {
+      "fact": "<b>文远知行</b>与Uber把Robotaxi合作拓展到<b>伦敦</b>并启动路测——中国自动驾驶出海再下一城，商业服务落地提上日程。",
+      "signal": "自动驾驶进伦敦",
+      "importance": "normal",
+      "source": "启明创投",
+      "link": "https://www.qimingvc.com/en/node/7726"
+    },
+    {
+      "fact": "<b>俄罗斯</b>将未注册加密挖矿<b>入刑</b>，2027年1月8日生效——挖矿从灰色用电变成持牌经营，未注册运营面临刑事责任。",
+      "signal": "挖矿合规入刑",
+      "importance": "normal",
+      "source": "BACOOR NEWS",
+      "link": "https://news.bacoor.io/market/2026-12-29-1700/"
+    },
+    {
+      "fact": "<b>成熟制程代工</b>明年一季度报价传涨约<b>20%</b>，AI电源芯片需求叠加8英寸产能收缩，力积电与联电受惠，功率器件景气传导至代工端。",
+      "signal": "成熟制程涨价",
+      "importance": "normal",
+      "source": "界面新闻（经EigenInfo）",
+      "link": "https://news.eigeninfo.com/venture/p/ef52ccfd-a189-4cca-b8be-78ddce07bc5c"
+    },
+    {
+      "fact": "<b>德琪医药</b>触发UCB授权<b>2000万美元</b>里程碑付款，首付款6000万美元已到账——创新药授权开始分段兑现，全球权益授权进入收获期。",
+      "signal": "授权里程碑兑现",
+      "importance": "normal",
+      "source": "启明创投",
+      "link": "https://www.qimingvc.com/en/node/7726"
+    },
+    {
+      "fact": "<b>因时科技</b>完成数亿元<b>C3轮</b>融资加码灵巧手与操作算法——具身智能的钱开始流向手部末端，22自由度产品已全球发售。",
+      "signal": "灵巧手再融资",
+      "importance": "normal",
+      "source": "启明创投",
+      "link": "https://www.qimingvc.com/en/node/7726"
+    },
+    {
+      "fact": "运营<b>22年</b>的“<b>游戏风云</b>”频道12月29日下线——游戏内容入口彻底从电视屏迁往直播与短视频，付费电视频道模式走到终点。",
+      "signal": "游戏电视频道谢幕",
+      "importance": "normal",
+      "source": "AI大模型免费资源导航",
+      "link": "https://aiym168.github.io/news/a/b65764a046be.html"
+    },
+    {
+      "fact": "<b>微软</b>预览SQL Server向<b>Azure Hyperscale</b>的引导式迁移——企业上云的最后一段路被做成向导，存量数据库迁移门槛再降低。",
+      "signal": "数据库上云提速",
+      "importance": "normal",
+      "source": "IHA Cloud",
+      "link": "https://ihacloud.co/blog/aws-azure-updates-29-december-2026"
+    },
+    {
+      "fact": "<b>昆仑新材</b>港交所挂牌盘中<b>破发</b>，跌破9.03港元发行价——锂电材料新股的定价权仍在买方手里，材料端估值仍处修复阶段。",
+      "signal": "电解液新股破发",
+      "importance": "normal",
+      "source": "界面新闻（经EigenInfo）",
+      "link": "https://news.eigeninfo.com/venture/p/ef52ccfd-a189-4cca-b8be-78ddce07bc5c"
+    },
+    {
+      "fact": "<b>追觅</b>多条扫地机器人产线传复工，主供欧洲与东南亚订单（待核实）——清洁机器人出海先看产线动向，海外订单成为复工主因。",
+      "signal": "清洁机器人复工",
+      "importance": "normal",
+      "source": "界面新闻（经EigenInfo）",
+      "link": "https://news.eigeninfo.com/venture/p/ef52ccfd-a189-4cca-b8be-78ddce07bc5c"
+    }
+  ],
+  "deepdive": {
+    "title": "为什么十万卡级国产GPU集群很重要？",
+    "summary": "单卡算力追赶只是入场券，摩尔线程把竞争推到十万卡系统层，真正的变量是互联、软件栈与客户订单能否同时兑现。",
+    "points": [
+      {
+        "heading": "原理拆解",
+        "body": "大模型训练的瓶颈早已不在单颗芯片，而在数万颗芯片之间的数据搬运与同步。摩尔线程MTT S6000算力达上一代3倍、显存144GB，再以256卡液冷超节点与十万卡集群方案把互联带宽、统一寻址内存和MUSA软件栈打包成系统，试图用整机与集群弥补单卡代差。"
+      },
+      {
+        "heading": "信息差在哪里",
+        "body": "市场容易盯着3倍算力与股价涨幅，忽略公司公告里的一句话：新产品尚处客户技术对接与订单沟通阶段、未形成销售收入。系统级方案的价值取决于真实客户集群的利用率、故障率与迁移成本，这些在发布会参数里看不见，却决定国产GPU能否从替代叙事变成复购订单。"
+      },
+      {
+        "heading": "产业链影响",
+        "body": "若十万卡集群跑通，受益的不只是GPU厂商，还包括液冷、光互联、服务器整机与国产软件生态；若订单迟迟不落地，压力会传导到先进封装产能预订与云厂商的国产化配比。芯片竞争的计价单位，正在从每颗芯片的算力切换到每个集群的有效训练吞吐。"
+      }
+    ],
+    "flow": [
+      {
+        "label": "单卡追赶",
+        "sub": "S6000算力3倍"
+      },
+      {
+        "label": "超节点互联",
+        "sub": "256卡液冷组网"
+      },
+      {
+        "label": "十万卡集群",
+        "sub": "系统级方案亮相"
+      },
+      {
+        "label": "订单验证",
+        "sub": "销售收入待兑现"
+      }
+    ],
+    "compare": {
+      "a": {
+        "title": "此前",
+        "lines": [
+          "比拼单卡算力参数",
+          "客户逐颗评估替代",
+          "软件栈各自为战"
+        ]
+      },
+      "b": {
+        "title": "之后",
+        "lines": [
+          "比拼集群有效吞吐",
+          "整机与集群打包交付",
+          "生态迁移成本定价"
+        ]
+      }
+    },
+    "takeaway": "核心原理是以系统互联与软件栈弥补单卡代差，关键变量是集群有效利用率与客户复购，判断方法看销售收入、真实集群规模与迁移成本，而非发布会参数。"
+  }
+}
