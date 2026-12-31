@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T11:00:00Z",
+  "items": [
+    {
+      "fact": "<b>美联储</b>12月纪要显示几乎所有官员认为<b>2027年仍需加息</b>，个别成员曾倾向一次加<b>50个基点</b>，数据中心建设被点名为通胀新来源——AI投资开始反噬融资成本。",
+      "signal": "加息周期延长",
+      "importance": "high",
+      "source": "财联社（经中金在线）",
+      "link": "https://news.cnfol.com/guojicaijing/20261231/32458235.shtml"
+    },
+    {
+      "fact": "<b>SpaceX</b>被曝一年多秘密用<b>Claude</b>回答训练<b>Grok</b>、计划收集<b>百万条样本</b>，Anthropic交涉后切断访问——模型蒸馏从潜规则变成公开冲突。",
+      "signal": "蒸馏红线收紧",
+      "importance": "high",
+      "source": "Guyang Daily（援引纽约时报）",
+      "link": "https://news.guyang.site/2026/12/31/"
+    },
+    {
+      "fact": "<b>众生药业</b>将<b>倍尔泊肽</b>大中华区外权益授权<b>艾伯维</b>，潜在总额<b>22亿美元</b>、首付1.5亿美元，国内减重上市申请同步获受理——国产减重药再下一城。",
+      "signal": "减重药出海加速",
+      "importance": "high",
+      "source": "华安证券研报（经TradingView）",
+      "link": "https://cn.tradingview.com/news/gelonghui:80fae2eb7e3f9:0/"
+    },
+    {
+      "fact": "<b>三星</b>据报对<b>苹果</b>手机内存涨价约<b>30%</b>且已被接受（待官方确认），小米卢伟冰称明年内存还会涨——AI挤占产能的账单递到手机厂商手里。",
+      "signal": "存储涨价传导终端",
+      "importance": "high",
+      "source": "金十数据",
+      "link": "https://flash.jin10.com/detail/20261231111255794800"
+    },
+    {
+      "fact": "<b>Anthropic</b>称挫败多起类似谷歌<b>Gemini代码被盗</b>的入侵，<b>模型权重</b>与客户数据均无恙——前沿模型的权重已成国家级攻击目标。",
+      "signal": "权重成攻击目标",
+      "importance": "high",
+      "source": "Guyang Daily（援引路透社）",
+      "link": "https://news.guyang.site/2026/12/31/"
+    },
+    {
+      "fact": "<b>摩尔线程</b>发布旗舰GPU <b>S6000</b>与256卡液冷系统，提出<b>10万卡</b>集群设计，但公告称新品尚无销售、未完成商业验证——参数先行，交付待考。",
+      "signal": "国产GPU冲集群",
+      "importance": "high",
+      "source": "AI Sectors Daily Update",
+      "link": "https://ainvesting.org/ai-sectors/updates/ai-sectors-daily-2026-12-31/"
+    },
+    {
+      "fact": "<b>英伟达</b>在华AI加速器份额跌至<b>34%</b>，<b>华为昇腾</b>升至28%，本土阵营合计约<b>三分之二</b>——竞争从单卡性能转向集群系统工程。",
+      "signal": "国产算力成主流",
+      "importance": "normal",
+      "source": "钛媒体",
+      "link": "https://www.tmtpost.com/8257356.html"
+    },
+    {
+      "fact": "中国光伏总装机<b>12.86亿千瓦</b>已超煤电，但1—11月新增<b>142吉瓦</b>、同比降约<b>48%</b>——规模登顶与增长熄火同时发生，行业被迫转向价值竞争。",
+      "signal": "光伏从扩产转价值",
+      "importance": "normal",
+      "source": "科技日报（经华财网）",
+      "link": "http://www.cnfina.com/kuaixun/20261231_233862.html"
+    },
+    {
+      "fact": "<b>TrendForce</b>预计2027年一季度<b>NAND</b>最多跌<b>8%</b>，DRAM与HBM涨幅放缓未转跌——存储采购迎来重新议价窗口，但AI相关品类仍紧。",
+      "signal": "存储价格分化",
+      "importance": "normal",
+      "source": "IC Sigma（援引TrendForce）",
+      "link": "https://icsigma.com/news/208"
+    },
+    {
+      "fact": "<b>特朗普</b>签署公告，2027年起对<b>精炼铜</b>征<b>15%关税</b>、2028年升至30%——数据中心与电网抢铜，关税再添一层成本。",
+      "signal": "铜成战略物资",
+      "importance": "normal",
+      "source": "SatoABC快讯（援引白宫）",
+      "link": "https://www.satoabc.com/zh/flash-news?category=macro"
+    },
+    {
+      "fact": "<b>美国财政部</b>发布《<b>GENIUS法案</b>》最终规则，<b>100亿美元</b>以下稳定币发行人可选州级监管并获最长12个月过渡期——合规路径正式成型。",
+      "signal": "稳定币监管落地",
+      "importance": "normal",
+      "source": "SatoABC快讯（援引美国财政部）",
+      "link": "https://www.satoabc.com/zh/flash-news?category=macro"
+    },
+    {
+      "fact": "<b>俄罗斯</b>明起取消200欧元以下小包免税，跨境商品统一征<b>22%增值税</b>由平台代扣——低价铺货模式在俄区基本终结，本地仓成必答题。",
+      "signal": "低价直邮红利终结",
+      "importance": "normal",
+      "source": "出海网",
+      "link": "https://www.chwang.com/daily/20261231"
+    },
+    {
+      "fact": "<b>央行</b>12月批次续展中<b>14家</b>机构获长期支付牌照，<b>PayPal、Payoneer</b>在列——监管从到期集中续展转向日常动态监管。",
+      "signal": "支付监管转日常",
+      "importance": "normal",
+      "source": "出海网",
+      "link": "https://www.chwang.com/daily/20261231"
+    },
+    {
+      "fact": "<b>伊朗央行</b>获<b>加密货币交易</b>独家监管权，交易平台须申领牌照——新兴市场对加密资产的态度从默许转向持牌管理。",
+      "signal": "加密监管收编",
+      "importance": "normal",
+      "source": "SatoABC快讯（援引伊朗央行）",
+      "link": "https://www.satoabc.com/zh/flash-news?category=macro"
+    },
+    {
+      "fact": "<b>Ellipsis Health</b>完成<b>7000万美元B轮</b>，由CVS与Salesforce领投——医疗AI买单方正从试点科室变成支付方与平台方。",
+      "signal": "医疗AI巨头下注",
+      "importance": "normal",
+      "source": "出海信号",
+      "link": "https://chuhai.thinkdrift.cloud/daily/2026-12-31/"
+    },
+    {
+      "fact": "<b>Databricks</b>的<b>Genie Migrate</b>正式可用，覆盖<b>七类</b>遗留数仓并生成可编辑迁移计划——企业软件的存量搬迁正被AI工具接管。",
+      "signal": "存量迁移AI化",
+      "importance": "normal",
+      "source": "QualifiedPOC.ai",
+      "link": "https://qualifiedpoc.ai/research/en/daily-enterprise-tech-brief-31-december-2026"
+    },
+    {
+      "fact": "<b>Cloudflare</b>在Access中测试<b>ML-DSA-44</b>后量子JWT签名——量子威胁未至，身份令牌的加密迁移已经先行。",
+      "signal": "后量子加密落地",
+      "importance": "normal",
+      "source": "QualifiedPOC.ai",
+      "link": "https://qualifiedpoc.ai/research/en/daily-enterprise-tech-brief-31-december-2026"
+    },
+    {
+      "fact": "<b>FDA</b>将<b>Cogent</b>新药bezuclastinib审评延长<b>三个月</b>至2027年3月30日以共建安全计划——上市时点的不确定性直接写进股价。",
+      "signal": "审评延期成常态",
+      "importance": "normal",
+      "source": "BioWeek",
+      "link": "https://bioweek.com/"
+    },
+    {
+      "fact": "儿童手表首部强制国标<b>GB 46859-2025</b>明起实施，<b>禁止开屏广告</b>并强化防沉迷与付费管控——儿童智能硬件告别野蛮生长。",
+      "signal": "儿童硬件强监管",
+      "importance": "normal",
+      "source": "快科技（经EigenInfo）",
+      "link": "https://news.eigeninfo.com/gadgets/p/55275876-760b-4446-9689-99db0ffdbaa5"
+    },
+    {
+      "fact": "<b>思特威</b>发布<b>6800万像素</b>方形传感器<b>SC612HS</b>，1:1画幅让前摄竖握拍横图——影像竞争从像素数转向画幅形态。",
+      "signal": "方形传感器破局",
+      "importance": "normal",
+      "source": "EigenInfo资讯",
+      "link": "https://news.eigeninfo.com/gadgets/p/55275876-760b-4446-9689-99db0ffdbaa5"
+    }
+  ],
+  "deepdive": {
+    "title": "为什么模型蒸馏从潜规则变成公开战争很重要？",
+    "summary": "蒸馏是拿强模型的回答当教材训练弱模型，成本极低；当各家模型差距收窄，教材本身成了核心资产，封锁与反封锁随之升级。",
+    "points": [
+      {
+        "heading": "原理拆解",
+        "body": "蒸馏不复制权重，只复制行为：用教师模型的输出（答案、推理链、偏好排序）训练学生模型。SpaceX被曝计划收集百万条Claude样本，量级远小于Grok约130万亿token的总训练量，但高质量推理样本对对齐与编码能力的边际价值极高。Anthropic的服务条款明确禁止用其输出训练竞品，检测手段包括账号行为指纹与输出水印。"
+      },
+      {
+        "heading": "信息差在哪里",
+        "body": "多数人以为模型竞争拼的是算力与参数，实际上前沿实验室最怕的是被白嫖数据飞轮：教师模型每一次回答都在为对手生成训练数据。谷歌Gemini代码被盗、Anthropic挫败入侵、蒸馏封锁同周出现，说明攻防焦点已从芯片转向权重与输出两类资产。谁先建立输出审计与溯源，谁就守住定价权。"
+      },
+      {
+        "heading": "产业链影响",
+        "body": "API定价将分层：普通调用便宜，批量生成训练数据的调用被限流或加价；企业客户面临更严的用途审查与数据保留政策。开源模型与合成数据管线受益，因为自生成教材不受条款约束。安全与合规工具（输出水印、蒸馏检测、代理授权）成为新的企业软件预算项。"
+      }
+    ],
+    "flow": [
+      {
+        "label": "教师模型输出",
+        "sub": "高质量答案与推理链"
+      },
+      {
+        "label": "批量采集",
+        "sub": "百万级样本入训练集"
+      },
+      {
+        "label": "条款与检测",
+        "sub": "封号、切断访问"
+      },
+      {
+        "label": "自建数据飞轮",
+        "sub": "合成数据与开源替代"
+      }
+    ],
+    "compare": {
+      "a": {
+        "title": "此前",
+        "lines": [
+          "蒸馏是行业潜规则",
+          "API随便调用生成数据",
+          "竞争拼算力与参数"
+        ]
+      },
+      "b": {
+        "title": "之后",
+        "lines": [
+          "蒸馏被公开追责封锁",
+          "输出审计与用途审查",
+          "竞争拼数据飞轮守卫"
+        ]
+      }
+    },
+    "takeaway": "判断一家模型公司的护城河，先看三件事：权重与输出的防护等级、合成数据自给率、API条款对训练用途的约束强度。教材守得住，模型溢价才守得住；守不住，领先只剩一个版本周期。"
+  }
+}
