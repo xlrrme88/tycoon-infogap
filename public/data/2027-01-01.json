@@ -1,0 +1,201 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T10:57:34Z",
+  "items": [
+    {
+      "fact": "<b>腾讯</b>披露<b>混元</b>日均Token调用破<b>100万亿</b>，<b>WorkBuddy</b>居行业第1——办公智能体进入规模战，入口价值重估。",
+      "signal": "办公智能体规模战",
+      "importance": "high",
+      "source": "金京鎭AI研究所",
+      "link": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=26912"
+    },
+    {
+      "fact": "美国<b>出口管制法</b>1月1日生效，<b>三星</b>与<b>SK海力士</b>在华工厂设备许可跨年失效——维保转入逐案审批，扩产节奏受制。",
+      "signal": "设备许可逐案化",
+      "importance": "high",
+      "source": "金京鎭AI研究所",
+      "link": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=26903"
+    },
+    {
+      "fact": "<b>Xcel Energy</b>签<b>20年</b>AI供电协议，新增<b>4.4吉瓦</b>电源、投资约<b>80亿美元</b>——电力成算力前置资产。",
+      "signal": "电力前置锁定",
+      "importance": "high",
+      "source": "新浪财经",
+      "link": "https://news.sina.cn/bignews/summary/2027-01-01/detail-inkhawas0583845.d.html"
+    },
+    {
+      "fact": "<b>中国电信</b>开源<b>2850亿参数</b>模型，用<b>8192颗昇腾910C</b>训练、上下文<b>100万Token</b>——国产算力闭环提速。",
+      "signal": "国产算力闭环",
+      "importance": "high",
+      "source": "AI.info",
+      "link": "https://ai.info/daily/2027-01-01"
+    },
+    {
+      "fact": "<b>阿里巴巴</b>发布<b>Qwen-Audio-4</b>三款语音模型，后训练大规模用自研<b>真武</b>芯片——模型与芯片互相喂养，闭环加速。",
+      "signal": "模型芯片互喂",
+      "importance": "high",
+      "source": "金京鎭AI研究所",
+      "link": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=26903"
+    },
+    {
+      "fact": "<b>华为</b>昇腾<b>Atlas 650E</b>单卡解码破<b>每秒5000 Token</b>，提速最高<b>81.4%</b>——推理效率成国产算力卖点。",
+      "signal": "推理效率跃升",
+      "importance": "high",
+      "source": "金京鎭AI研究所",
+      "link": "https://kimkj.com/en/ai-board-en/?mod=document&uid=26911"
+    },
+    {
+      "fact": "<b>流形空间</b>完成超<b>3亿元</b>A1轮，估值破<b>10亿美元</b>成独角兽——机器人资本向现场部署与付费复购能力集中，演示项目退潮。",
+      "signal": "具身资本集中",
+      "importance": "high",
+      "source": "中国证券报（经简报转述）",
+      "link": "https://ai.info/daily/2027-01-01"
+    },
+    {
+      "fact": "<b>谷歌</b>1月1日起<b>Gemini Flash</b>付费API<b>价格翻倍</b>，输入涨至<b>每百万1.50美元</b>——低价推理时代松动。",
+      "signal": "推理价格上行",
+      "importance": "high",
+      "source": "TrustLoud",
+      "link": "https://trustloud.com/ai-news-this-week-dec-28-2026-jan-3-2027/"
+    },
+    {
+      "fact": "<b>OpenAI</b>用自有模型验芯片，<b>Jalapeño</b>周期缩至约<b>9个月</b>，不排除自建晶圆厂——垂直整合再深一层，供给自控。",
+      "signal": "芯片垂直整合",
+      "importance": "normal",
+      "source": "金京鎭AI研究所",
+      "link": "https://kimkj.com/en/daily-briefing-en/?mod=document&uid=26929"
+    },
+    {
+      "fact": "<b>君实生物</b>将<b>JS203双抗</b>大中华区权利授权复星，首付<b>2.18亿元</b>、里程碑最高<b>16.377亿元</b>，另含双位数销售提成。",
+      "signal": "创新药授权变现",
+      "importance": "normal",
+      "source": "平度网（据上市公司公告）",
+      "link": "https://www.pingdu.co/shangxun/18150.html"
+    },
+    {
+      "fact": "<b>TikTok Shop</b>开放官方<b>MCP</b>，美墨商家全量可用<b>154个工具</b>——店铺运营开始交给智能体执行，人工转审核。",
+      "signal": "电商智能体运营",
+      "importance": "normal",
+      "source": "出海网",
+      "link": "https://www.chwang.com/daily/20270101"
+    },
+    {
+      "fact": "<b>中金数据</b>发行<b>36.52亿元</b>算力REITs，险资领投<b>15亿元</b>——重资产算力找到长钱出口，回收期与险资久期相匹配。",
+      "signal": "算力资产证券化",
+      "importance": "normal",
+      "source": "同花顺iNews",
+      "link": "https://news.10jqka.com.cn/20270101/c683496142.shtml"
+    },
+    {
+      "fact": "<b>蔚来</b>2027年拟新增<b>1000座换电站</b>，累计已建<b>4530座</b>——补能网络继续向县域与极寒地区下沉，县县通推进。",
+      "signal": "换电网络下沉",
+      "importance": "normal",
+      "source": "ITBEAR",
+      "link": "https://m.itbear.com.cn/html/2027-01/1652537.html"
+    },
+    {
+      "fact": "<b>普渡机器人</b>融资约<b>1.5亿美元</b>、估值破<b>20亿美元</b>，累计出货超<b>15万台</b>——量产与全球供应链能力成为估值锚。",
+      "signal": "机器人量产为锚",
+      "importance": "normal",
+      "source": "金京鎭AI研究所",
+      "link": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=26912"
+    },
+    {
+      "fact": "<b>越南</b>发首张加密牌照，<b>SCEX</b>1月5日上线<b>16种资产</b>——东南亚数字资产进入持牌交易阶段，合规与托管先行。",
+      "signal": "数字资产持牌化",
+      "importance": "normal",
+      "source": "出海网",
+      "link": "https://www.chwang.com/daily/20270101"
+    },
+    {
+      "fact": "<b>中国移动</b>拟采购<b>1375台</b>服务器搭载<b>1.1万颗</b>平头哥PPU——运营商成为国产AI卡的万卡级大买家，份额待揭晓。",
+      "signal": "运营商买国产卡",
+      "importance": "normal",
+      "source": "IT之家（经AI Pulse转述）",
+      "link": "https://ai.zhiliao168.com/en/article/2027/01/china-mobile-11000-t-head-ppu-15-cards-ai-server-tender/"
+    },
+    {
+      "fact": "<b>Alembic</b>帕博西尼仿制药获<b>FDA暂定批准</b>，原研市场约<b>30.45亿美元</b>——专利悬崖进入倒计时，仿制竞争临近。",
+      "signal": "专利悬崖倒计时",
+      "importance": "normal",
+      "source": "CNBC-TV18",
+      "link": "https://www.tradingview.com/news/cnbctv:6ede221e2094b:0/"
+    },
+    {
+      "fact": "美国五机构点名淘汰<b>P-256、Ed25519</b>等算法，禁令提前至<b>2027年底</b>——后量子迁移从规划变成明确排期。",
+      "signal": "后量子迁移排期",
+      "importance": "normal",
+      "source": "金京鎭AI研究所",
+      "link": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=26903"
+    },
+    {
+      "fact": "中国12月<b>制造业PMI 49.5</b>，<b>大型企业50.8</b>重回扩张、<b>高技术制造50.4</b>——景气修复先大后小。",
+      "signal": "景气先大后小",
+      "importance": "normal",
+      "source": "EastFrontier（据国家统计局）",
+      "link": "https://eastfrontier.com/2027/01/01/chinas-factory-pmi-rises-to-49-5-while-high-tech-manufacturing-slows-to-50-4/"
+    },
+    {
+      "fact": "<b>爱奇艺</b>跨年晚会多位艺人以<b>数字人</b>同台，<b>敦煌数字人</b>活化壁画——AIGC进入主流内容舞台，IP运营方式随之重构。",
+      "signal": "AIGC上舞台",
+      "importance": "normal",
+      "source": "China Meta Guide",
+      "link": "https://china.meta-guide.com/the-news/weibo/2027-01-01"
+    }
+  ],
+  "deepdive": {
+    "title": "为什么国产AI芯片训推闭环很重要？",
+    "summary": "国产AI芯片正从能跑演示进入承担生产负载并拿到外部订单的闭环阶段，模型、芯片与客户开始互相喂养。",
+    "points": [
+      {
+        "heading": "原理拆解",
+        "body": "瓶颈不在单颗峰值算力，而在显存、互联与软件栈的共同适配；华为单卡解码破5000 Token/秒靠软硬协同，真实负载数据再反哺下一代芯片架构。"
+      },
+      {
+        "heading": "信息差在哪里",
+        "body": "别只看参数与跑分，要看谁在为国产算力付费：运营商1.1万颗招标、云厂商后训练、办公智能体生产负载，比发布会指标更能验证可用性。"
+      },
+      {
+        "heading": "产业链影响",
+        "body": "上游看先进封装、HBM与光模块配套，下游看云与运营商采购份额；软件栈黏性决定复购，单位Token成本成为核心竞争变量。"
+      }
+    ],
+    "flow": [
+      {
+        "label": "自研芯片",
+        "sub": "真武、昇腾进入生产"
+      },
+      {
+        "label": "模型适配",
+        "sub": "后训练与推理跑通"
+      },
+      {
+        "label": "外部订单",
+        "sub": "运营商万卡级采购"
+      },
+      {
+        "label": "数据反哺",
+        "sub": "负载指导架构迭代"
+      }
+    ],
+    "compare": {
+      "a": {
+        "title": "此前",
+        "lines": [
+          "国产卡多停留在演示验证",
+          "模型适配滞后于海外新模型",
+          "采购靠政策与试点驱动"
+        ]
+      },
+      "b": {
+        "title": "之后",
+        "lines": [
+          "后训练与推理承担生产负载",
+          "单卡吞吐持续优化可复现",
+          "运营商与云厂商外部复购"
+        ]
+      }
+    },
+    "takeaway": "核心原理是模型、芯片与客户三方互喂：自研芯片跑通后训练与推理，真实负载反哺芯片迭代，运营商订单提供规模。关键变量是单位Token成本与吞吐。判断方法看三件事：是否进入生产负载、是否有外部大客户复购、性能提升是否可复现。"
+  }
+}
