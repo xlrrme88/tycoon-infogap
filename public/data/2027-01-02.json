@@ -1,0 +1,201 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T10:58:55Z",
+  "items": [
+    {
+      "fact": "<b>全国人大</b>公布<b>AI法草案81条</b>征求意见，极端风险最高罚<b>1000万元</b>并可责令关闭销毁，<b>Token</b>成法定计量单位——AI治理进入条文时代。",
+      "signal": "词元入法计量",
+      "importance": "high",
+      "source": "金京鎭AI研究所",
+      "link": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=27009"
+    },
+    {
+      "fact": "美国对华<b>AI芯片出口管制法</b>未经签署自动成法，企业须建<b>芯片追踪机制</b>，盟友设备出口同步收紧——管制从许可走向全程溯源。",
+      "signal": "芯片追踪成法",
+      "importance": "high",
+      "source": "IWN News",
+      "link": "https://iwnnews.com/story/us-restricts-china-access-ai-chips-export-control-law-2027"
+    },
+    {
+      "fact": "<b>爱思科技</b>开源<b>Agnes 3.1</b>，1980亿参数、百万Token上下文，69分钟自主完成<b>110步编程</b>——长程智能体进入开源竞争。",
+      "signal": "长程编程开源",
+      "importance": "high",
+      "source": "金京鎭AI研究所",
+      "link": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=27009"
+    },
+    {
+      "fact": "<b>CES 2027</b>机器人展区中国内地企业<b>243家</b>居首，<b>银河通用</b>获最佳创新奖——中国机器人供应链站上舞台中央。",
+      "signal": "机器人供应链出海",
+      "importance": "high",
+      "source": "金京鎭AI研究所",
+      "link": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=27009"
+    },
+    {
+      "fact": "<b>中国联通</b>上线<b>“元铢”</b>Token计费，1元约合80万Token、月费10元起直连<b>WorkBuddy</b>——Token开始像流量一样卖。",
+      "signal": "词元套餐计费",
+      "importance": "high",
+      "source": "金京鎭AI研究所",
+      "link": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=27009"
+    },
+    {
+      "fact": "<b>蔡磊</b>宣布启动<b>24小时全自动AI新药探索</b>，已研判6万余条药物证据，部分靶点进入动物实验——科研智能体走向全自动。",
+      "signal": "AI自动找药",
+      "importance": "high",
+      "source": "金京鎭AI研究所",
+      "link": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=27009"
+    },
+    {
+      "fact": "<b>是石科技</b>开源推理引擎<b>Meta-Infer</b>及559项补丁，普通PCIe集群卡间通信量最高削减<b>75%</b>——存量算力被软件榨出增量。",
+      "signal": "推理引擎开源",
+      "importance": "normal",
+      "source": "金京鎭AI研究所",
+      "link": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=27009"
+    },
+    {
+      "fact": "<b>自变量机器人</b>开放具身模型<b>MaaS</b>，世界模型移植第三方四足机器人，变电站巡检缩至<b>40分钟</b>——大脑与本体开始分工。",
+      "signal": "具身大脑出租",
+      "importance": "normal",
+      "source": "金京鎭AI研究所",
+      "link": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=27009"
+    },
+    {
+      "fact": "<b>IDC</b>预测2027年半导体市场增65%至<b>2.9万亿美元</b>，定制<b>ASIC</b>出货首次超过GPU——AI算力结构正在换挡。",
+      "signal": "定制芯片超GPU",
+      "importance": "normal",
+      "source": "No Cold Media（IDC预测）",
+      "link": "https://www.buxuleng.com/en/article/idc-2027-semiconductor-market-2-9-trillion-asic-tsmc"
+    },
+    {
+      "fact": "大厂AI办公从卖席位转向验<b>Token消耗与续约</b>，<b>WorkBuddy</b>次月留存约减半——智能体收入要过真实使用关。",
+      "signal": "办公AI验留存",
+      "importance": "normal",
+      "source": "金京鎭AI研究所",
+      "link": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=27009"
+    },
+    {
+      "fact": "<b>锂电池出口退税</b>1月1日起归零，两年多从13%降至0；中国企业全球装车份额<b>73.6%</b>——价格战失去政策缓冲。",
+      "signal": "退税归零拼内功",
+      "importance": "normal",
+      "source": "香港风火时报（观察者网）",
+      "link": "https://www.flamingwheels.online/news-view.html?_FgID=aKE9AHMwCRcy"
+    },
+    {
+      "fact": "<b>CAR-T</b>进医保首单落地，患者个人负担<b>9.86万元</b>，药价从129万元降至28.86万元——细胞治疗进入可及阶段。",
+      "signal": "天价药进医保",
+      "importance": "normal",
+      "source": "央视新闻（川观新闻转载）",
+      "link": "https://cbgc.scol.com.cn/news/8275539"
+    },
+    {
+      "fact": "<b>Adani</b>拟投<b>1000亿美元</b>建5吉瓦绿电AI数据中心群，并布局10吉瓦核电——算力竞争拼到能源底座实力。",
+      "signal": "绿电算力长投",
+      "importance": "normal",
+      "source": "CTC Decoded（据Mint）",
+      "link": "https://ctcdecoded.com/blog/adani-100-billion-5gw-ai-data-centres-nuclear-2035-2027"
+    },
+    {
+      "fact": "美国暂停<b>小额包裹免税</b>，800美元以下须正式报关；国内试点按销售额<b>1%预缴所得税</b>——跨境低价直邮模式重算成本。",
+      "signal": "小包免税终结",
+      "importance": "normal",
+      "source": "AltoSea跨境日报",
+      "link": "https://aitosea.ai/daily-reports/2027-01-02"
+    },
+    {
+      "fact": "<b>BridgeBio</b>的<b>Welgemda</b>获FDA批准，成为肢带型肌营养不良<b>首个疗法</b>——罕见病小分子再添独占市场。",
+      "signal": "罕见病首药获批",
+      "importance": "normal",
+      "source": "Pharma Focus America",
+      "link": "https://www.pharmafocusamerica.com/technotrends/bridgebio-brings-first-and-only-treatment"
+    },
+    {
+      "fact": "人民币2026年对美元升值超<b>4.5%</b>，结售汇顺差<b>5857亿美元</b>创纪录——宽货币下汇率约束明显放松不少。",
+      "signal": "人民币逆势升值",
+      "importance": "normal",
+      "source": "中国宏观追踪",
+      "link": "https://sembr.live/digests/cn-macro-20270102/"
+    },
+    {
+      "fact": "<b>小鹏YOYO</b>在广州公开运营，纯视觉<b>VLA模型</b>不用激光雷达与高精地图——Robotaxi成本路线再分化。",
+      "signal": "纯视觉无人车",
+      "importance": "normal",
+      "source": "DigitalMotores",
+      "link": "https://digitalmotores.com/robotaxi-autonomo-com-base-na-inteligencia-artificial/"
+    },
+    {
+      "fact": "<b>微信鸿蒙版</b>累计安装破<b>1亿次</b>，成首个达标的非华为应用，纯血鸿蒙终端此前已破1亿台——国产系统生态跨过规模拐点。",
+      "signal": "鸿蒙生态过亿",
+      "importance": "normal",
+      "source": "金京鎭AI研究所",
+      "link": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=27009"
+    },
+    {
+      "fact": "<b>Xbox</b> CEO称AI让游戏供给爆发、<b>发现机制崩坏</b>，Steam新游约68%带AI披露——内容竞争转向分发与筛选。",
+      "signal": "游戏供给过剩",
+      "importance": "normal",
+      "source": "Scene Gamers",
+      "link": "https://www.scenegamers.com/en/artikel/xbox-ceo-asha-sharma-on-ai-gaming-will-get-much-bigger-but-finding-games-gets.html"
+    },
+    {
+      "fact": "欧盟以<b>2500万欧元</b>签约微卫星演示<b>量子密钥分发</b>，纳入IRIS²星座——量子安全通信正式进入在轨验证阶段。",
+      "signal": "量子通信上星",
+      "importance": "normal",
+      "source": "SpaceMagz",
+      "link": "https://spacemagz.com/european-commission-awards-e25-million-contract-for-space-based-quantum-communication-test/"
+    }
+  ],
+  "deepdive": {
+    "title": "为什么Token成为法定计量单位很重要？",
+    "summary": "Token正从技术参数变成产业结算货币：入法计量、运营商套餐计费与办公AI用量验证在同一天汇合，计量口径开始决定定价权。",
+    "points": [
+      {
+        "heading": "原理拆解",
+        "body": "不同模型分词、缓存与推理强度差异巨大，同一任务Token数不可直接比较；法定定义与统一折算相当于给AI服务定度量衡，让采购、补贴与跨模型比价有共同标尺。"
+      },
+      {
+        "heading": "信息差在哪里",
+        "body": "别只看席位销量，要看真实消耗：WorkBuddy次月留存约减半、Token单价一年跌84%。谁把成本、留存与续约做成可核验账本，谁就掌握智能体定价权。"
+      },
+      {
+        "heading": "产业链影响",
+        "body": "上游芯片与推理引擎按单位Token成本竞争，中游云与运营商争夺计量结算入口，下游企业软件从按席位收费转向按用量与结果收费，政策补贴也将以Token为单位发放。"
+      }
+    ],
+    "flow": [
+      {
+        "label": "入法计量",
+        "sub": "AI法草案定义词元"
+      },
+      {
+        "label": "套餐计费",
+        "sub": "联通元铢10元月费"
+      },
+      {
+        "label": "用量验证",
+        "sub": "办公AI验消耗留存"
+      },
+      {
+        "label": "按量结算",
+        "sub": "席位制转向用量制"
+      }
+    ],
+    "compare": {
+      "a": {
+        "title": "此前",
+        "lines": [
+          "Token只是技术参数",
+          "AI办公按席位卖收入",
+          "跨模型用量不可比价"
+        ]
+      },
+      "b": {
+        "title": "之后",
+        "lines": [
+          "Token成法定计量单位",
+          "运营商套餐按量核减",
+          "消耗留存决定续约价值"
+        ]
+      }
+    },
+    "takeaway": "核心原理是计量决定结算：Token被写进法律与套餐后，AI服务有了可比价、可审计的共同单位。关键变量是单位Token成本与真实消耗留存。判断方法看三件事：计量口径是否统一、用量是否持续复购、价格下降是否被用量增长覆盖。"
+  }
+}
